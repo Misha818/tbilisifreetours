@@ -1,0 +1,875 @@
+[20-05-2014 08:35:47 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in /var/www/html/language/tokernel.framework/lib/html.lib.php on line 309
+[20-05-2014 10:23:33 http] Parse Error: syntax error, unexpected '<' in /var/www/html/language/tokernel.framework/lib/html.lib.php(302) : eval()'d code on line 1
+[20-05-2014 10:23:38 http] Parse Error: syntax error, unexpected '<' in /var/www/html/language/tokernel.framework/lib/html.lib.php(302) : eval()'d code on line 1
+[20-05-2014 10:32:30 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in /var/www/html/language/application/templates/frontend/anipas/animal_group_registration.tpl.php on line 1
+[20-05-2014 11:22:11 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:23:49 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:27:51 http] User Error: Application instance is empty (html_lib) in /var/www/html/language/tokernel.framework/lib/html.lib.php on line 569
+[20-05-2014 11:27:53 http] User Error: Application instance is empty (html_lib) in /var/www/html/language/tokernel.framework/lib/html.lib.php on line 569
+[20-05-2014 11:42:34 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:10 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:11 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:12 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/language/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 12:00:11 http] Fatal Error: Call to a member function id() on a non-object in /var/www/html/language/tokernel.framework/lib/html.lib.php on line 567
+[29-05-2014 06:55:23 http] User Error: There are no view file `style/styles.view.php` for addon `sysadmin`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[29-05-2014 06:59:10 http] User Error: There are no view file `style/styles.view.php` for addon `sysadmin`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[31-05-2014 08:53:27 http] User Error: There are no view file `monitoring/add_monitoring.view.php` for addon `inspection`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[05-06-2014 08:14:57 http] Fatal Error: Call to undefined method holder_addon::set_template() in C:\xampp\htdocs\language\application\addons\holder\lib\holder.addon.php on line 552
+[05-06-2014 10:35:01 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 214
+[05-06-2014 10:35:09 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 214
+[05-06-2014 10:41:11 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\language\tokernel.framework\kernel\addon.class.php on line 214
+<<<<<<< .mine
+[07-06-2014 09:35:17 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 23
+[07-06-2014 09:35:49 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 25
+[07-06-2014 09:35:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 25
+[07-06-2014 12:11:37 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 63
+[10-06-2014 13:58:50 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 37
+[10-06-2014 14:22:31 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 19
+[10-06-2014 14:39:47 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6547
+[11-06-2014 07:45:48 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 74
+[11-06-2014 07:45:56 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\url.lib.php on line 640
+[11-06-2014 07:46:09 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 76
+[11-06-2014 07:58:59 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 55
+[11-06-2014 07:59:12 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\url.lib.php on line 527
+[11-06-2014 08:51:19 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 50
+[11-06-2014 08:54:16 http] Fatal Error: Call to undefined method filter_lib::params() in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 08:54:19 http] Fatal Error: Call to undefined method filter_lib::params() in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 08:54:32 http] Fatal Error: Call to undefined method filter_lib::param() in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 09:20:30 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 38
+[11-06-2014 09:20:51 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 38
+[15-06-2014 04:59:24 http] Compile Error: Cannot redeclare sysadmin_addon::action_add_structure() in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6901
+[15-06-2014 04:59:57 http] Compile Error: Cannot redeclare sysadmin_addon::action_add_structure() in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6901
+[15-06-2014 05:15:57 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 19
+[15-06-2014 05:17:55 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 5
+[15-06-2014 05:29:10 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:32:14 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:32:42 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:33:12 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:34:30 http] Fatal Error: Call to undefined function  var_dumb() in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 8
+[15-06-2014 05:34:34 http] Fatal Error: Call to undefined function  var_dumb() in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 8
+[15-06-2014 05:39:40 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:40:27 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:43:27 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:43:42 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[20-06-2014 10:49:02 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 902
+[20-06-2014 10:49:45 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 902
+[20-06-2014 10:50:03 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 905
+[20-06-2014 10:50:24 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:51:36 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:51:48 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:54:29 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:54:29 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:55:25 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:55:27 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:56:06 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:58:59 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:59:16 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\owners.view.php on line 69
+[20-06-2014 11:01:15 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\owners.view.php on line 70
+[20-06-2014 11:09:56 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\owners.view.php on line 80
+[21-06-2014 06:26:51 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\owners.view.php on line 82
+[27-06-2014 11:22:10 http] User Error: Unknown database 'language' in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 215
+[27-06-2014 15:45:55 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\kernel\e.http.class.php on line 182
+[27-06-2014 15:45:55 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\session.lib.php on line 92
+[28-06-2014 15:09:01 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6415
+[28-06-2014 15:09:50 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6415
+[28-06-2014 15:11:43 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6412
+[28-06-2014 15:16:37 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6412
+[28-06-2014 15:33:15 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:33:21 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:36:17 http] User Error: Module file for `checklist_id` not exists for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[28-06-2014 15:37:29 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:59:04 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\language\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 25
+[29-06-2014 08:01:56 http] Parse Error: syntax error, unexpected T_STRING, expecting ')' in Z:\home\localhost\www\language\application\templates\frontend\checklist_detail\edit_checklist_detail.tpl.php on line 20
+[29-06-2014 08:32:02 http] Parse Error: syntax error, unexpected ',' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 6532
+=======
+[28-06-2014 06:29:59 http] User Error: There are no view file `test/testes.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 08:28:20 http] User Error: There are no view file `test/add_test.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 08:29:41 http] User Error: There are no view file `test/add_test.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 08:29:46 http] User Error: There are no view file `test/add_test.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 09:11:38 http] User Error: There are no view file `test_cotegory/test_cotegories.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 09:43:38 http] Parse Error: syntax error, unexpected 'LEFT' (T_STRING) in C:\xampp2\htdocs\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 7043
+[28-06-2014 10:25:02 http] User Error: There are no view file `test/add_test_category.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 10:25:56 http] User Error: There are no view file `test_category/add_test_category.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 10:25:57 http] User Error: There are no view file `test_category/add_test_category.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[28-06-2014 10:25:58 http] User Error: There are no view file `test_category/add_test_category.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+[29-06-2014 07:35:47 http] User Error: There are no view file `test_category/edit_test_categories.view.php` for addon `sysadmin`. in C:\xampp2\htdocs\language\tokernel.framework\kernel\addon.class.php on line 384
+>>>>>>> .r360
+[29-06-2014 13:52:06 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\views\sample\sample.view.php on line 47
+[29-06-2014 15:14:33 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:20:21 http] Parse Error: syntax error, unexpected T_LNUMBER in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:21:18 http] Parse Error: syntax error, unexpected T_DNUMBER in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:21:19 http] Parse Error: syntax error, unexpected T_DNUMBER in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:23:44 http] Parse Error: syntax error, unexpected T_DNUMBER in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:24:01 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:24:04 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:37:17 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:38:47 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:39:19 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:39:38 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:39:41 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:47:14 http] Parse Error: syntax error, unexpected '(' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1082
+[29-06-2014 15:48:08 http] Parse Error: syntax error, unexpected '(' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1083
+[29-06-2014 16:09:28 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\sample\sample.view.php on line 38
+[30-06-2014 05:27:10 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1084
+[01-07-2014 06:52:56 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 435
+[01-07-2014 06:55:46 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 435
+[01-07-2014 07:08:49 http] Parse Error: syntax error, unexpected T_IF, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 419
+[01-07-2014 07:08:56 http] Parse Error: syntax error, unexpected T_IF, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 419
+[01-07-2014 07:16:33 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 565
+[01-07-2014 09:06:31 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 560
+[01-07-2014 09:29:40 http] Parse Error: syntax error, unexpected T_ELSE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 570
+[03-07-2014 06:27:09 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 62
+[03-07-2014 06:28:11 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 63
+[03-07-2014 06:28:28 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 64
+[03-07-2014 06:37:55 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 181
+[03-07-2014 06:42:15 http] Parse Error: syntax error, unexpected '[', expecting T_VARIABLE or '$' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 194
+[03-07-2014 06:42:45 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 190
+[03-07-2014 06:43:58 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 149
+[03-07-2014 06:44:35 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 148
+[03-07-2014 06:44:37 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 148
+[03-07-2014 06:44:55 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 141
+[03-07-2014 06:45:52 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 115
+[03-07-2014 06:46:04 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 141
+[03-07-2014 06:47:37 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 139
+[03-07-2014 06:47:38 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 139
+[03-07-2014 06:48:47 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:48:48 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:49:39 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:49:41 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:49:42 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:49:42 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:49:42 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:02 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:04 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:05 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:26 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:28 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:38 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:51:56 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:54:09 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 126
+[03-07-2014 06:55:06 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 127
+[03-07-2014 06:55:18 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 127
+[03-07-2014 06:55:26 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 68
+[03-07-2014 06:55:47 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 68
+[03-07-2014 07:02:30 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\subject_details.view.php on line 155
+[03-07-2014 07:24:39 http] Parse Error: syntax error, unexpected '`', expecting '(' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 1321
+[04-07-2014 09:30:52 http] User Error: There are no view file `subject_registration/`.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[04-07-2014 09:53:35 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 85
+[04-07-2014 09:53:58 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 85
+[05-07-2014 04:34:27 http] Parse Error: syntax error, unexpected T_SL in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 155
+[05-07-2014 04:34:42 http] Parse Error: syntax error, unexpected T_SL in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 155
+[05-07-2014 04:35:01 http] Parse Error: syntax error, unexpected T_SL in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 155
+[05-07-2014 04:35:38 http] Parse Error: syntax error, unexpected T_IS_IDENTICAL in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 167
+[05-07-2014 06:01:21 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 9
+[05-07-2014 06:24:55 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_details.view.php on line 250
+[07-07-2014 05:57:16 http] Fatal Error: Cannot break/continue 1 level in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 79
+[07-07-2014 05:58:40 http] Fatal Error: Cannot break/continue 1 level in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 79
+[07-07-2014 06:11:32 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1732
+[07-07-2014 06:13:00 http] Fatal Error: Call to undefined method inspection_addon::check_exc() in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1763
+[07-07-2014 06:14:03 http] Fatal Error: Call to private method numbering_lib::check_exc() from context 'inspection_addon' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1763
+[07-07-2014 06:15:15 http] Fatal Error: Call to private method numbering_lib::check_exc() from context 'inspection_addon' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1763
+[10-07-2014 07:35:23 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:38:37 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:38:51 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:40:05 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:40:14 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:40:40 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 130816001 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1767
+[10-07-2014 07:41:29 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 07:41:37 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 07:47:20 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1769
+[10-07-2014 08:48:34 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 08:48:36 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1772
+[10-07-2014 08:48:50 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:50 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 08:48:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:52 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 08:48:52 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 08:48:52 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 08:48:56 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 08:48:59 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1793
+[10-07-2014 14:35:04 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 13588481 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1768
+[10-07-2014 14:39:48 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1766
+[10-07-2014 14:40:05 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1766
+[10-07-2014 14:40:09 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1766
+[10-07-2014 14:49:28 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 35 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1776
+[10-07-2014 14:49:54 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 35 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1776
+[10-07-2014 14:52:18 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 35 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1776
+[10-07-2014 14:52:27 http] Fatal Error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 7200040 bytes) in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1776
+[10-07-2014 15:07:37 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 126
+[11-07-2014 05:47:07 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:48:33 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:48:50 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 81
+[11-07-2014 05:49:21 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:22 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:22 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:22 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:23 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:23 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:23 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:49:23 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:50:03 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:51:34 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 80
+[11-07-2014 05:57:57 http] Compile Error: Cannot redeclare inspection_addon::action_import_sample() in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1486
+[11-07-2014 05:58:08 http] Compile Error: Cannot redeclare inspection_addon::action_import_sample() in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1486
+[11-07-2014 05:58:08 http] Compile Error: Cannot redeclare inspection_addon::action_import_sample() in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1486
+[11-07-2014 06:02:13 http] Compile Error: Cannot redeclare inspection_addon::action_import_sample() in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 1486
+[11-07-2014 09:24:53 http] User Error: There are no view file `bip/set_certificate.view.php` for addon `inspection`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[11-07-2014 13:11:46 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 40
+[11-07-2014 13:12:14 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 40
+[11-07-2014 13:18:13 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 13
+[11-07-2014 13:18:21 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 13
+[11-07-2014 13:18:22 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 13
+[11-07-2014 13:29:38 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 13
+[12-07-2014 12:20:53 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 32
+[12-07-2014 12:22:02 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 32
+[12-07-2014 14:01:20 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 216
+[13-07-2014 00:34:22 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 53
+[13-07-2014 00:34:35 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 53
+[13-07-2014 01:18:31 http] Parse Error: syntax error, unexpected T_ECHO, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 65
+[13-07-2014 01:20:57 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\inspection\views\bip\user_certificates.view.php on line 59
+[13-07-2014 03:23:34 http] Parse Error: syntax error, unexpected T_ELSE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 237
+[13-07-2014 07:34:07 http] Parse Error: syntax error, unexpected T_PRIVATE in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 312
+[14-07-2014 07:01:02 http] Fatal Error: Cannot break/continue 1 level in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 517
+[14-07-2014 07:06:50 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 516
+[14-07-2014 07:24:39 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 77
+[14-07-2014 07:27:34 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 77
+[14-07-2014 07:27:36 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 77
+[14-07-2014 07:36:57 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 516
+[14-07-2014 07:40:26 http] User Error: Module file for `set_certificate` not exists for addon `inspection`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[14-07-2014 07:47:35 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 77
+[14-07-2014 07:47:45 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\inspection\views\bip\set_certificate.view.php on line 79
+[14-07-2014 14:44:44 http] User Error: There are no view file `bip/set_certificate.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[15-07-2014 11:53:43 http] User Error: There are no view file `vaccine/vaccines.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[15-07-2014 11:54:04 http] User Error: There are no view file `animals/animal_transports.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[15-07-2014 11:54:07 http] User Error: There are no view file `animals/animal_transports.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[15-07-2014 12:04:33 http] Fatal Error: Call to undefined method animals_addon::authorisation() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2808
+[15-07-2014 13:41:03 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 13:50:36 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 13:52:34 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 13:53:07 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 13:54:16 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 13:54:36 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:04:14 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:05:51 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:06:32 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:07:01 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:07:09 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:07:53 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:08:04 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:08:14 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:09:46 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[15-07-2014 14:12:33 http] Compile Error: Cannot redeclare animals_addon::action_ax_addanimal_transport() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2874
+[17-07-2014 01:54:38 http] User Error: There are no view file `radio/edit_radio.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 01:54:50 http] User Error: There are no view file `radio/edit_radio.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 05:08:47 http] User Error: There are no view file `goods/add_vaccine.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 05:09:55 http] User Error: There are no view file `goods/add_vaccine.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 06:41:44 http] Parse Error: syntax error, unexpected T_IF, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 3543
+[17-07-2014 06:41:48 http] Parse Error: syntax error, unexpected T_IF, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 3543
+[17-07-2014 07:09:04 http] Compile Error: Cannot redeclare holder_addon::action_subjects() in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 1922
+[17-07-2014 09:38:04 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:38:20 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:38:27 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:38:45 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:38:50 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:39:55 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:39:59 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:40:34 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 09:40:38 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 485
+[17-07-2014 14:13:26 http] Parse Error: syntax error, unexpected T_FOREACH in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 502
+[17-07-2014 14:34:39 http] Compile Error: Can't use function return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 503
+[17-07-2014 14:34:43 http] Compile Error: Can't use function return value in write context in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 503
+[17-07-2014 14:37:17 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 506
+[17-07-2014 18:37:17 http] User Error: There are no view file `subject_registration/otherobject_details.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 19:28:55 http] User Error: There are no view file `subject_registration/otherowner_registration.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[17-07-2014 19:29:53 http] User Error: There are no view file `subject_registration/otherowner_registration.view.php` for addon `holder`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[18-07-2014 03:41:45 http] Parse Error: syntax error, unexpected ')', expecting T_VARIABLE or '$' in Z:\home\localhost\www\language\application\addons\phyto\lib\phyto.addon.php on line 696
+[18-07-2014 04:21:36 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\phyto\views\monitoring\edit_monitoring.view.php on line 50
+[18-07-2014 04:21:56 http] Parse Error: syntax error, unexpected T_ELSE in Z:\home\localhost\www\language\application\addons\phyto\views\monitoring\edit_monitoring.view.php on line 53
+[18-07-2014 04:23:19 http] Parse Error: syntax error, unexpected T_WHILE in Z:\home\localhost\www\language\application\addons\phyto\views\monitoring\edit_monitoring.view.php on line 47
+[18-07-2014 04:57:03 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 3935
+[20-07-2014 06:47:23 http] Fatal Error: Call to undefined function fetch_assoc() in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 2752
+[20-07-2014 06:48:03 http] Fatal Error: Call to undefined function assoc() in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 2752
+[21-07-2014 05:26:28 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 2902
+[21-07-2014 06:03:53 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting '&' or T_VARIABLE in Z:\home\localhost\www\language\application\addons\sys\lib\sys.addon.php on line 378
+[21-07-2014 06:11:55 http] Parse Error: syntax error, unexpected '}', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\sys\lib\sys.addon.php on line 383
+[23-07-2014 06:45:40 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 06:35:11 http] Parse Error: syntax error, unexpected ';', expecting T_VARIABLE or '$' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\object_search.view.php on line 353
+[24-07-2014 09:20:54 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 09:24:40 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 09:25:55 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 09:30:29 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 09:31:53 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[24-07-2014 09:32:08 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[25-07-2014 04:05:09 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[25-07-2014 06:51:22 http] User Error: Module file for `auth` not exists for addon `user`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[25-07-2014 06:54:41 http] User Error: Module file for `auth` not exists for addon `user`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[25-07-2014 08:22:26 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 778
+[25-07-2014 08:22:27 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 778
+[25-07-2014 09:29:53 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 779
+[25-07-2014 09:29:59 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 779
+[25-07-2014 09:30:02 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 779
+[25-07-2014 09:31:19 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1117
+[25-07-2014 09:31:34 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 778
+[26-07-2014 07:47:10 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1110
+[26-07-2014 07:47:14 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1110
+[26-07-2014 08:49:22 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\animals\views\anipas\out_all.view.php on line 333
+[26-07-2014 08:49:37 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\animals\views\anipas\out_all.view.php on line 333
+[26-07-2014 08:50:25 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\animals\views\anipas\out_all.view.php on line 333
+[26-07-2014 08:50:27 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\animals\views\anipas\out_all.view.php on line 333
+[26-07-2014 10:09:22 http] Parse Error: syntax error, unexpected ')', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\language\application\addons\animals\views\anipas\out_all.view.php on line 378
+[26-07-2014 11:20:45 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1174
+[26-07-2014 11:55:54 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\templates\frontend\anipas\out_all.tpl.php on line 28
+[26-07-2014 11:56:47 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\templates\frontend\anipas\out_all.tpl.php on line 28
+[26-07-2014 11:56:50 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\templates\frontend\anipas\out_all.tpl.php on line 28
+[27-07-2014 02:06:56 http] Parse Error: syntax error, unexpected '`', expecting '(' in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 726
+[27-07-2014 02:07:43 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1128
+[27-07-2014 04:09:54 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1221
+[27-07-2014 05:47:53 http] Parse Error: syntax error, unexpected '*' in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1028
+[27-07-2014 08:02:25 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 866
+[27-07-2014 08:02:39 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 866
+[27-07-2014 09:03:59 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 1100
+[28-07-2014 07:35:56 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\templates\frontend\anipas\out_data.tpl.php on line 15
+[28-07-2014 07:36:23 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\templates\frontend\anipas\out_data.tpl.php on line 15
+[29-07-2014 02:09:12 http] Parse Error: syntax error, unexpected T_STRING, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 3694
+[29-07-2014 04:42:36 http] Parse Error: syntax error, unexpected '{', expecting '(' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitoring_detail.view.php on line 80
+[29-07-2014 06:34:25 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitoring_detail.view.php on line 441
+[29-07-2014 07:26:34 http] Parse Error: syntax error, unexpected '*' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitoring_detail.view.php on line 238
+[30-07-2014 03:15:44 http] User Error: There are no view file `animals/food_safety_search.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[30-07-2014 03:17:30 http] User Error: There are no view file `animals/food_safety_search.view.php` for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[30-07-2014 03:59:59 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\animals\views\anipas\food_safety_search.view.php on line 99
+[30-07-2014 05:14:51 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 4607
+[30-07-2014 05:15:52 http] Parse Error: syntax error, unexpected T_ECHO, expecting T_FUNCTION in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 4795
+[30-07-2014 05:21:26 http] Parse Error: syntax error, unexpected ')', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\lib\inspection.addon.php on line 4600
+[30-07-2014 06:25:38 http] Parse Error: syntax error, unexpected '*' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\food_safety_search.view.php on line 106
+[30-07-2014 08:59:21 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 08:59:31 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 08:59:36 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 14:53:21 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 14:58:35 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 14:59:53 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 15:10:54 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 15:11:10 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 15:12:35 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[30-07-2014 16:29:13 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\food_safety_search.view.php on line 490
+[05-08-2014 09:29:53 http] Compile Error: Cannot redeclare phyto_addon::action_land_search() in Z:\home\localhost\www\language\application\addons\phyto\lib\phyto.addon.php on line 277
+[05-08-2014 09:30:26 http] Compile Error: Cannot redeclare phyto_addon::action_land_search() in Z:\home\localhost\www\language\application\addons\phyto\lib\phyto.addon.php on line 277
+[05-08-2014 09:39:34 http] Compile Error: Cannot redeclare phyto_addon::action_land_search() in Z:\home\localhost\www\language\application\addons\phyto\lib\phyto.addon.php on line 277
+[07-08-2014 06:01:47 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 131
+[07-08-2014 06:02:02 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 134
+[07-08-2014 06:02:25 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 168
+[07-08-2014 06:07:25 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 138
+[07-08-2014 06:07:56 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 168
+[07-08-2014 09:09:49 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\language\application\addons\phyto\views\land\single_field.view.php on line 192
+[07-08-2014 11:19:43 http] User Error: Module file for `num` not exists for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[08-08-2014 04:53:07 http] User Error: Module file for `num` not exists for addon `animals`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[11-08-2014 05:25:29 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\holder\views\subject_registration\objects.view.php on line 184
+[11-08-2014 06:33:38 http] Parse Error: syntax error, unexpected ',' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\foodcheckings.view.php on line 4
+[11-08-2014 06:33:42 http] Parse Error: syntax error, unexpected ',' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\foodcheckings.view.php on line 4
+[12-08-2014 05:36:48 http] Parse Error: syntax error, unexpected ':', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 133
+[12-08-2014 05:37:14 http] Parse Error: syntax error, unexpected ':', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 133
+[12-08-2014 05:38:51 http] Parse Error: syntax error, unexpected ':', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 133
+[12-08-2014 05:39:21 http] Parse Error: syntax error, unexpected ':', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 138
+[12-08-2014 07:16:48 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 148
+[12-08-2014 07:23:43 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\inspection\views\food_safety\monitorings.view.php on line 318
+[12-08-2014 09:29:10 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[12-08-2014 09:29:24 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[13-08-2014 07:22:35 http] User Error: There are no view file `subj_email/subj_emails.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[14-08-2014 06:41:16 http] User Error: There are no view file `subj_email/subj_emails.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[14-08-2014 07:20:05 http] User Error: There are no view file `subj_email/subj_emails.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[15-08-2014 04:14:19 http] Fatal Error: Call to undefined method animals_addon::request_method() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 3935
+[15-08-2014 04:14:29 http] Fatal Error: Call to undefined method animals_addon::request_method() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 3935
+[15-08-2014 05:49:44 http] Fatal Error: Call to undefined method sys_addon::get_object() in Z:\home\localhost\www\language\application\templates\frontend\bee\bee_registration.tpl.php on line 64
+[15-08-2014 06:34:38 http] Fatal Error: Call to undefined function assoc() in Z:\home\localhost\www\language\application\addons\sys\lib\sys.addon.php on line 876
+[15-08-2014 06:42:58 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\templates\frontend\bee\bee_registration.tpl.php on line 60
+[15-08-2014 06:43:02 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ',' or ';' in Z:\home\localhost\www\language\application\templates\frontend\bee\bee_registration.tpl.php on line 60
+[16-08-2014 08:59:47 http] User Error: Module file for `auth` not exists for addon `user`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[16-08-2014 11:19:39 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4038
+[16-08-2014 11:20:18 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4038
+[17-08-2014 06:41:37 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4360
+[17-08-2014 06:54:13 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\templates\frontend\bee\bee_disease.tpl.php on line 94
+[17-08-2014 08:07:00 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\templates\frontend\bee\bee_registration.tpl.php on line 74
+[17-08-2014 09:32:31 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4443
+[17-08-2014 09:33:00 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4443
+[17-08-2014 09:33:04 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4443
+[17-08-2014 09:33:26 http] Compile Error: Can't use method return value in write context in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4474
+[17-08-2014 10:22:52 http] Compile Error: Cannot redeclare animals_addon::action_change_bee() in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4529
+[19-08-2014 02:13:25 http] User Error: There are no view file `subj_email/subj_emails.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[19-08-2014 05:57:45 http] Parse Error: syntax error, unexpected T_ELSE in Z:\home\localhost\www\language\application\addons\animals\lib\animals.addon.php on line 4570
+[20-08-2014 07:05:55 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\language\application\addons\animals\views\bee\bee_details.view.php on line 126
+[20-08-2014 07:33:55 http] Fatal Error: Call to undefined method mysql_lib::escap() in Z:\home\localhost\www\language\application\addons\animals\views\bee\bee_details.view.php on line 97
+[22-08-2014 04:40:07 http] User Error: There are no view file `subj_email/subj_emails.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[24-08-2014 07:12:35 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 4008
+[24-08-2014 07:13:14 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 4008
+[24-08-2014 07:14:36 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 4008
+[24-08-2014 07:18:30 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 4011
+[24-08-2014 07:19:05 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\language\application\addons\holder\lib\holder.addon.php on line 4011
+[26-08-2014 14:13:48 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\language\application\addons\sys\lib\sys.addon.php on line 942
+[30-08-2014 22:42:13 http] Fatal Error: Call to undefined method sys_addon::get_code() in Z:\home\localhost\www\language\application\addons\sys\lib\sys.addon.php on line 887
+[13-09-2014 14:05:52 http] User Error: There are no view file `tests/words.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[13-09-2014 14:06:34 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\language\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 140
+[13-09-2014 14:51:47 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\sysadmin\views\tests\add_word.view.php on line 27
+[13-09-2014 15:18:39 http] Recoverable Error: Object of class mysql_lib could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 100
+[13-09-2014 15:19:25 http] Recoverable Error: Object of class mysql_lib could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 100
+[13-09-2014 15:19:48 http] Recoverable Error: Object of class mysql_lib could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 100
+[13-09-2014 15:20:06 http] Recoverable Error: Object of class mysql_lib could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 100
+[13-09-2014 17:04:23 http] Parse Error: syntax error, unexpected ',' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\words.view.php on line 6
+[13-09-2014 17:13:30 http] Parse Error: syntax error, unexpected ':', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\add_word.view.php on line 18
+[13-09-2014 17:14:05 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\add_word.view.php on line 18
+[13-09-2014 17:14:32 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\add_word.view.php on line 18
+[13-09-2014 17:14:45 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\add_word.view.php on line 18
+[14-09-2014 03:44:18 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 129
+[14-09-2014 04:07:13 http] User Error: There are no view file `dictionary/add_word.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[14-09-2014 06:24:15 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 50
+[14-09-2014 06:25:08 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 50
+[14-09-2014 07:06:18 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\words.view.php on line 61
+[13-12-2014 04:49:54 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:50:48 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:52:37 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:53:17 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:53:21 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:53:54 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 04:53:56 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\language\tokernel.framework\kernel\view.class.php on line 338
+[13-12-2014 05:03:54 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\task_az.view.php on line 49
+[19-03-2015 16:02:17 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\views\word\add_word.view.php on line 38
+[19-03-2015 16:02:20 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\views\word\add_word.view.php on line 38
+[20-03-2015 06:36:48 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:37:27 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:38:01 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:38:04 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:38:48 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:38:54 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 68
+[20-03-2015 06:39:55 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:40:26 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:40:28 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 63
+[20-03-2015 06:41:33 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 69
+[20-03-2015 06:46:01 http] Fatal Error: Call to undefined method mysql_lib::fatch_assoc() in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 82
+[20-03-2015 07:00:15 http] Fatal Error: Call to undefined method mysql_lib::escap() in Z:\home\localhost\www\language\application\addons\main\views\word\add_word.view.php on line 21
+[20-03-2015 07:17:04 http] Parse Error: syntax error, unexpected ')', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 89
+[20-03-2015 12:52:32 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 137
+[20-03-2015 13:13:00 http] User Error: Module file for `result` not exists for addon `main`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[20-03-2015 13:13:35 http] User Error: Module file for `result` not exists for addon `main`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[20-03-2015 13:14:36 http] Parse Error: syntax error, unexpected ']' in Z:\home\localhost\www\language\application\addons\main\views\word\add_word.view.php on line 13
+[20-03-2015 14:09:48 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 125
+[20-03-2015 14:09:55 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 125
+[20-03-2015 14:12:02 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[20-03-2015 14:12:17 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[20-03-2015 14:12:24 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 248
+[20-03-2015 14:12:48 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[20-03-2015 14:12:53 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 742
+[20-03-2015 14:15:34 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 322
+[21-03-2015 02:15:53 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 299
+[21-03-2015 03:57:13 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ')' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 282
+[21-03-2015 03:57:39 http] Parse Error: syntax error, unexpected T_VARIABLE, expecting ')' in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 286
+[21-03-2015 04:10:55 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 344
+[21-03-2015 04:10:57 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 344
+[21-03-2015 04:11:06 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\language\application\addons\main\lib\main.addon.php on line 344
+[03-01-2016 15:24:54 http] Parse Error: syntax error, unexpected T_ELSE in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 343
+[04-01-2016 11:51:57 http] Fatal Error: Call to undefined function count_capitals() in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 131
+[04-01-2016 11:52:14 http] Fatal Error: Call to undefined function capital() in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 131
+[04-01-2016 11:53:55 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 131
+[04-01-2016 12:13:14 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 167
+[04-01-2016 15:54:11 http] User Error: There are no view file `dictionary/dictionary.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[04-01-2016 16:22:48 http] Parse Error: syntax error, unexpected T_IF in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 149
+[04-01-2016 16:51:02 http] User Error: Module file for `result` not exists for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[04-01-2016 16:51:29 http] User Error: Module file for `flan` not exists for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[04-01-2016 16:52:20 http] User Error: Module file for `result` not exists for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 214
+[04-01-2016 16:57:07 http] Strict: Creating default object from empty value in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 177
+[04-01-2016 17:09:01 http] Parse Error: syntax error, unexpected '}', expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\dictionary.view.php on line 8
+[04-01-2016 17:12:06 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 137
+[04-01-2016 17:12:14 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 137
+[04-01-2016 17:37:45 http] Strict: Resource ID#72 used as offset, casting to integer (72) in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\sub_dict.view.php on line 34
+[05-01-2016 04:39:34 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\sub_word.view.php on line 60
+[07-01-2016 02:31:40 http] User Error: There are no view file `dictionary/edit_word.view.php` for addon `sysadmin`. in Z:\home\localhost\www\language\tokernel.framework\kernel\addon.class.php on line 384
+[07-01-2016 03:20:43 http] Parse Error: syntax error, unexpected T_ECHO, expecting ',' or ';' in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 489
+[07-01-2016 03:23:17 http] Parse Error: syntax error, unexpected ';', expecting ')' in Z:\home\localhost\www\language\application\addons\sysadmin\views\dictionary\sub_word.view.php on line 75
+[07-01-2016 03:30:33 http] Fatal Error: Call to undefined method mysql_lib::quert() in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 516
+[07-01-2016 03:57:29 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\language\application\addons\sysadmin\lib\sysadmin.addon.php on line 519
+[20-02-2016 08:57:04 http] User Error: Unknown database 'language' in Z:\home\localhost\www\language\tokernel.framework\lib\mysql.lib.php on line 215
+[07-06-2016 04:33:52 http] User Error: Unknown database 'language' in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 215
+[07-06-2016 04:44:52 http] User Error: Unknown database 'language' in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 215
+[07-06-2016 04:55:12 http] User Error: There are no view file `word/add_word.view.php` for addon `index`. in Z:\home\localhost\www\tcoin\tokernel.framework\kernel\addon.class.php on line 384
+[07-06-2016 04:56:28 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:00:34 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:03:04 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:03:07 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:03:40 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:08:22 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:09:18 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:11:43 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:12:43 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:13:50 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `lavanda` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:14:07 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:15:07 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:15:09 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:15:18 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:15:52 http] User Error: Unknown database 'language' in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 215
+[07-06-2016 05:16:17 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:16:44 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:18:58 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:30:54 http] Recoverable Error: Object of class mysql_lib could not be converted to string in Z:\home\localhost\www\tcoin\application\addons\index\lib\index.addon.php on line 34
+[07-06-2016 05:35:53 http] Parse Error: syntax error, unexpected T_DEC in Z:\home\localhost\www\tcoin\application\addons\index\lib\index.addon.php on line 44
+[07-06-2016 05:37:06 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:37:27 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:43:00 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:43:03 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:43:06 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:44:41 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:45:26 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:45:30 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:45:30 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:45:30 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:45:31 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:47:38 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:47:41 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:00 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:01 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:14 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:15 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:15 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:15 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:15 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[07-06-2016 05:48:16 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[29-07-2016 01:54:03 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tcoin\application\config\databases.ini` with section `language` ! in Z:\home\localhost\www\tcoin\tokernel.framework\lib\mysql.lib.php on line 140
+[12-08-2016 08:34:11 http] User Error: Unknown database 'moditour' in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 215
+[18-08-2016 18:13:50 http] Strict: Creating default object from empty value in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 41
+[18-08-2016 18:13:56 http] Strict: Creating default object from empty value in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 41
+[18-08-2016 20:01:53 http] Fatal Error: Call to undefined function Now() in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 26
+[19-08-2016 06:11:48 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\moditour\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 140
+[19-08-2016 06:12:19 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\moditour\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 140
+[19-08-2016 06:13:41 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\moditour\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 140
+[19-08-2016 06:14:43 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\moditour\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 140
+[19-08-2016 06:14:48 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\moditour\application\config\databases.ini` with section `tcoin` ! in Z:\home\localhost\www\moditour\tokernel.framework\lib\mysql.lib.php on line 140
+[19-08-2016 08:51:28 http] Parse Error: syntax error, unexpected '-', expecting '(' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 26
+[19-08-2016 15:51:35 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 28
+[19-08-2016 16:13:51 http] Parse Error: syntax error, unexpected '{' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 35
+[19-08-2016 16:30:22 http] Fatal Error: Cannot access protected property app::$language in Z:\home\localhost\www\moditour\application\templates\frontend\home\home.tpl.php on line 368
+[19-08-2016 17:23:22 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 64
+[19-08-2016 17:23:25 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 64
+[19-08-2016 17:23:25 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 64
+[19-08-2016 17:23:25 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 64
+[19-08-2016 17:23:29 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 64
+[19-08-2016 17:23:57 http] Fatal Error: Call to undefined function Now() in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 27
+[19-08-2016 17:24:08 http] Fatal Error: Call to undefined function Now() in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 27
+[19-08-2016 17:33:59 http] User Error: Module file for `insert_id` not exists for addon `index`. in Z:\home\localhost\www\moditour\tokernel.framework\kernel\addon.class.php on line 214
+[19-08-2016 17:34:41 http] Recoverable Error: Object of class index_addon could not be converted to string in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 69
+[19-08-2016 17:35:03 http] Fatal Error: Call to undefined method index_addon::insert_id() in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 69
+[19-08-2016 17:35:21 http] User Error: Module file for `inserted_id` not exists for addon `index`. in Z:\home\localhost\www\moditour\tokernel.framework\kernel\addon.class.php on line 214
+[19-08-2016 18:42:18 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 67
+[19-08-2016 18:45:33 http] Parse Error: syntax error, unexpected '[', expecting '(' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 63
+[19-08-2016 18:45:59 http] Parse Error: syntax error, unexpected '[', expecting '(' in Z:\home\localhost\www\moditour\application\addons\index\lib\index.addon.php on line 63
+[22-08-2016 09:27:46 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:33:12 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:33:42 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:35:26 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `moditour` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:36:29 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:36:47 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:37:19 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:38:24 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:38:26 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:43:27 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[22-08-2016 09:45:08 http] User Error: Can not access to MySQL Connection configuration values in file `Z:\home\localhost\www\tbilisifreetours\application\config\databases.ini` with section `tbilisifreetours` ! in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 140
+[24-08-2016 10:04:10 http] Fatal Error: Call to undefined method url_lib::app_url() in /home/misha818/public_html/application/templates/frontend/home/home.tpl.php on line 372
+[26-08-2016 11:01:47 http] Parse Error: syntax error, unexpected T_STRING in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 60
+[26-08-2016 11:03:44 http] Fatal Error: Call to undefined method tours_addon::set_headers() in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 59
+[26-08-2016 11:11:43 http] Parse Error: syntax error, unexpected ']', expecting ')' in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 47
+[26-08-2016 11:13:01 http] Parse Error: syntax error, unexpected ';', expecting ')' in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 47
+[26-08-2016 11:14:14 http] Parse Error: syntax error, unexpected ';', expecting ')' in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 47
+[26-08-2016 11:26:23 http] Parse Error: syntax error, unexpected T_STRING in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 27
+[26-08-2016 11:39:34 http] Fatal Error: Call to protected method email_lib::content_type() from context 'tours_addon' in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 50
+[26-08-2016 12:25:30 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[26-08-2016 12:34:47 http] Parse Error: syntax error, unexpected T_ECHO in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 97
+[26-08-2016 15:07:11 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[26-08-2016 15:41:55 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[26-08-2016 18:39:54 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[27-08-2016 04:25:05 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[27-08-2016 07:16:42 http] User Error: There are no view file `contacts.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-08-2016 11:01:35 http] User Error: There are no view file `read_more.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-08-2016 11:14:35 http] User Error: There are no view file `read_more.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-08-2016 11:30:21 http] User Error: There are no view file `read_more.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[30-08-2016 02:21:20 http] Parse Error: syntax error, unexpected ';' in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 704
+[30-08-2016 16:31:12 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-08-2016 16:32:24 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[31-08-2016 04:31:59 http] User Error: There are no view file `home/mobile_home.view.php` for addon `tours`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[31-08-2016 12:16:29 http] Fatal Error: Call to a member function isMobile() on a non-object in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 892
+[04-09-2016 11:26:11 http] User Error: There are no view file `word/add_word.view.php` for addon `venue`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[04-09-2016 11:30:07 http] Parse Error: syntax error, unexpected ';', expecting T_FUNCTION in Z:\home\localhost\www\tbilisifreetours\application\addons\venue\lib\venue.addon.php on line 34
+[04-09-2016 14:10:31 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 927
+[04-09-2016 14:16:02 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 952
+[04-09-2016 14:16:42 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 952
+[07-09-2016 15:24:54 http] Parse Error: syntax error, unexpected '{' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 30
+[07-09-2016 15:29:10 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 69
+[07-09-2016 15:58:57 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 15:59:11 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 15:59:39 http] Parse Error: syntax error, unexpected '<' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:01:19 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:01:21 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:02:17 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:02:31 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:02:47 http] Parse Error: syntax error, unexpected T_IF in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[07-09-2016 16:03:09 http] Parse Error: syntax error, unexpected T_IF in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\lib\tours.addon.php on line 81
+[13-09-2016 10:10:12 http] Fatal Error: Call to undefined method tours_addon::book() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 70
+[09-10-2016 04:17:09 http] Fatal Error: Call to undefined method sys_addon::fb_like() in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 974
+[17-11-2016 11:56:30 http] Fatal Error: Call to undefined method sys_addon::about() in /home/misha818/public_html/application/addons/tours/views/home/mobile_home.view.php on line 148
+[17-11-2016 11:56:59 http] Fatal Error: Call to undefined method sys_addon::about() in /home/misha818/public_html/application/addons/tours/views/home/mobile_home.view.php on line 148
+[17-11-2016 13:51:49 http] Strict: Creating default object from empty value in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 1072
+[17-11-2016 13:51:54 http] Strict: Creating default object from empty value in /home/misha818/public_html/application/addons/tours/lib/tours.addon.php on line 1072
+[18-11-2016 16:18:11 http] Fatal Error: Call to undefined method sys_addon::headers() in /home/misha818/public_html/application/addons/tours/views/home/home.view.php on line 20
+[21-11-2016 08:34:57 http] Fatal Error: Call to undefined method tours_addon::narikala_fortress() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 37
+[21-11-2016 08:35:48 http] User Error: There are no view file `narikala_fortress.view.php` for addon `tours`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[21-11-2016 08:43:16 http] Fatal Error: Call to undefined method tours_addon::juma_mosque() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 41
+[21-11-2016 08:44:04 http] Fatal Error: Call to undefined method tours_addon::sulfur_baths() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 45
+[21-11-2016 08:47:21 http] Fatal Error: Call to undefined method tours_addon::sulfur_baths() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 45
+[21-11-2016 08:48:27 http] Fatal Error: Call to undefined method tours_addon::sulfur_baths() in /home/misha818/public_html/application/addons/tours/views/read_more.view.php on line 45
+[21-11-2016 16:58:14 http] Fatal Error: Call to undefined function alert() in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 64
+[21-11-2016 16:58:57 http] Fatal Error: Call to undefined function alert() in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 64
+[21-11-2016 17:08:09 http] Recoverable Error: Object of class view could not be converted to string in /home/misha818/public_html/tokernel.framework/lib/email.lib.php on line 494
+[21-11-2016 17:37:33 http] Parse Error: syntax error, unexpected T_VARIABLE in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 25
+[21-11-2016 17:38:14 http] Parse Error: syntax error, unexpected T_VARIABLE in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 25
+[21-11-2016 17:38:29 http] Parse Error: syntax error, unexpected ';' in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 35
+[07-12-2016 12:54:10 http] Parse Error: syntax error, unexpected '{' in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 260
+[07-12-2016 13:29:00 http] User Error: There are no view file `reminder/review.view.php` for addon `sysadmin`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[07-12-2016 22:32:59 http] Parse Error: syntax error, unexpected ',' in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 756
+[07-12-2016 22:46:31 http] Parse Error: syntax error, unexpected T_LNUMBER, expecting ',' or ';' in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 776
+[18-12-2016 14:53:30 http] Parse Error: syntax error, unexpected ')' in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 530
+[01-01-2017 12:19:43 http] Fatal Error: Call to a member function section_exists() on a non-object in /home/misha818/public_html/tokernel.framework/lib/alias.lib.php on line 91
+[01-01-2017 12:19:52 http] Fatal Error: Call to a member function section_exists() on a non-object in /home/misha818/public_html/tokernel.framework/lib/alias.lib.php on line 91
+[01-01-2017 12:19:56 http] Fatal Error: Call to a member function section_exists() on a non-object in /home/misha818/public_html/tokernel.framework/lib/alias.lib.php on line 91
+[01-01-2017 12:19:56 http] Fatal Error: Call to a member function section_exists() on a non-object in /home/misha818/public_html/tokernel.framework/lib/alias.lib.php on line 91
+[16-01-2017 23:11:11 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:12:00 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:12:10 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:12:39 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:12:54 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:13:17 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:14:28 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[16-01-2017 23:16:55 http] Parse Error: syntax error, unexpected $end in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1121
+[21-01-2017 13:32:00 http] User Error: There are no view file `headers/home.view.php` for addon `sys`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-01-2017 16:46:03 http] User Error: There are no view file `headers/contest.view.php` for addon `sys`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-01-2017 16:54:43 http] User Error: There are no view file `email/confirm.view.php` for addon `sysadmin`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[28-01-2017 17:00:01 http] User Error: There are no view file `email/confirm.view.php` for addon `sysadmin`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[29-01-2017 16:48:00 http] Parse Error: syntax error, unexpected $end, expecting T_VARIABLE or T_DOLLAR_OPEN_CURLY_BRACES or T_CURLY_OPEN in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1122
+[29-01-2017 16:49:12 http] Parse Error: syntax error, unexpected $end, expecting T_VARIABLE or T_DOLLAR_OPEN_CURLY_BRACES or T_CURLY_OPEN in /home/misha818/public_html/application/addons/sys/lib/sys.addon.php on line 1122
+[31-01-2017 11:25:12 http] Parse Error: syntax error, unexpected T_VARIABLE in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 451
+[01-02-2017 17:57:23 http] Parse Error: syntax error, unexpected T_VARIABLE in /home/misha818/public_html/application/addons/sysadmin/lib/sysadmin.addon.php on line 221
+[27-03-2017 19:54:10 http] User Error: Can not access to MySQL Connection configuration values in file `/home/misha818/public_html/application/config/databases.ini` with section `tbilisifreetours` ! in /home/misha818/public_html/tokernel.framework/lib/mysql.lib.php on line 140
+[27-03-2017 19:54:12 http] User Error: Can not access to MySQL Connection configuration values in file `/home/misha818/public_html/application/config/databases.ini` with section `tbilisifreetours` ! in /home/misha818/public_html/tokernel.framework/lib/mysql.lib.php on line 140
+[27-03-2017 19:54:20 http] User Error: Can not access to MySQL Connection configuration values in file `/home/misha818/public_html/application/config/databases.ini` with section `tbilisifreetours` ! in /home/misha818/public_html/tokernel.framework/lib/mysql.lib.php on line 140
+[11-05-2017 23:00:21 http] User Error: There are no view file `info/partners.view.php` for addon `info`. in /home/misha818/public_html/tokernel.framework/kernel/addon.class.php on line 384
+[30-06-2017 10:08:00 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 10:08:09 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 10:08:35 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 10:09:07 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 10:09:28 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 10:11:33 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\mysql.lib.php on line 248
+[30-06-2017 13:28:46 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[30-06-2017 13:52:09 http] User Error: There are no view file `free_tour_confirmation.view.view.php` for addon `sysadmin`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[30-06-2017 13:52:25 http] User Error: There are no view file `email/free_tour_confirmation.view.view.php` for addon `sysadmin`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[30-06-2017 14:16:05 http] Fatal Error: Function name must be a string in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\email\free_tour_confirmation.view.php on line 139
+[01-07-2017 02:54:27 http] User Error: There are no view file `headers/tour.view.php` for addon `sys`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[05-07-2017 20:48:26 http] Fatal Error: Cannot access protected property app::$language in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers.view.php on line 4
+[05-07-2017 22:40:18 http] Parse Error: syntax error, unexpected T_ENCAPSED_AND_WHITESPACE in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers.view.php on line 207
+[06-07-2017 00:09:49 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers.view.php on line 251
+[06-07-2017 00:10:04 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers.view.php on line 251
+[06-07-2017 00:10:07 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers.view.php on line 251
+[06-07-2017 00:29:39 http] Compile Error: Cannot redeclare sys_addon::offers() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 2037
+[06-07-2017 00:30:06 http] Fatal Error: Call to undefined method sys_addon::offer() in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\views\home\home.view.php on line 118
+[06-07-2017 09:42:22 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers_1.view.php on line 11
+[06-07-2017 09:43:31 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers_1.view.php on line 11
+[06-07-2017 09:44:08 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\offers_1.view.php on line 39
+[10-07-2017 09:14:15 http] Parse Error: syntax error, unexpected '*' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\headers\home_new.view.php on line 101
+[12-07-2017 13:57:31 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\email\free_tour_confirmation.view.php on line 142
+[12-07-2017 15:24:33 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[12-07-2017 15:43:26 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[12-07-2017 15:56:54 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[12-07-2017 15:57:46 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[12-07-2017 16:29:28 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[12-07-2017 16:41:59 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1314
+[12-07-2017 16:49:41 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[13-07-2017 16:25:20 http] Compile Error: Cannot redeclare sysadmin_addon::action_upload_event_file() in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1219
+[13-07-2017 17:01:06 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1246
+[14-07-2017 02:39:08 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\upload_event_file.view.php on line 21
+[14-07-2017 02:39:41 http] Fatal Error: Call to undefined method mysql_lib::assocc() in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\upload_event_file.view.php on line 29
+[14-07-2017 02:52:46 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1265
+[14-07-2017 03:41:50 http] User Error: There are no view file `/questions.view.php` for addon `sysadmin`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[14-07-2017 03:42:36 http] User Error: There are no view file `/questions.view.php` for addon `sysadmin`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[14-07-2017 03:56:39 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1243
+[14-07-2017 03:56:58 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1243
+[14-07-2017 04:14:28 http] Parse Error: syntax error, unexpected '"', expecting T_STRING or T_VARIABLE or T_NUM_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1293
+[14-07-2017 04:14:30 http] Parse Error: syntax error, unexpected '"', expecting T_STRING or T_VARIABLE or T_NUM_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1293
+[15-07-2017 15:52:06 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1304
+[15-07-2017 15:52:20 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1304
+[15-07-2017 20:44:22 http] Strict: Creating default object from empty value in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1258
+[15-07-2017 20:44:25 http] Strict: Creating default object from empty value in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1258
+[15-07-2017 20:44:49 http] Strict: Creating default object from empty value in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1258
+[15-07-2017 20:45:09 http] User Error: Module file for `result` not exists for addon `sysadmin`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 214
+[16-07-2017 03:44:23 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 442
+[16-07-2017 04:19:07 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 303
+[16-07-2017 15:23:23 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1370
+[16-07-2017 15:23:28 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1370
+[16-07-2017 16:32:15 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1384
+[16-07-2017 16:32:16 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1384
+[16-07-2017 16:32:34 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1383
+[16-07-2017 16:46:47 http] Parse Error: syntax error, unexpected '%' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1371
+[16-07-2017 19:37:35 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1377
+[16-07-2017 19:37:45 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1377
+[16-07-2017 20:24:21 http] Parse Error: syntax error, unexpected T_UNSET in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1388
+[16-07-2017 20:25:08 http] Parse Error: syntax error, unexpected T_UNSET in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1390
+[16-07-2017 21:25:30 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1533
+[16-07-2017 21:54:24 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1533
+[16-07-2017 22:27:54 http] Parse Error: syntax error, unexpected T_UNSET in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1389
+[16-07-2017 22:28:12 http] Parse Error: syntax error, unexpected T_UNSET in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1389
+[16-07-2017 22:28:23 http] Parse Error: syntax error, unexpected T_UNSET in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1389
+[16-07-2017 22:36:25 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1389
+[16-07-2017 22:46:32 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1410
+[16-07-2017 23:06:22 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1415
+[16-07-2017 23:10:46 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1421
+[17-07-2017 00:17:00 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[17-07-2017 19:52:56 http] User Error: There are no view file `modal/crop.view.php` for addon `sys`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[18-07-2017 14:54:04 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 350
+[18-07-2017 16:32:05 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[18-07-2017 16:51:55 http] Fatal Error: Call to undefined method app::base_url() in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\email\review_request.view.php on line 180
+[18-07-2017 23:59:58 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\templates\frontend\info\gallery.tpl.php on line 5
+[19-07-2017 00:16:55 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 406
+[19-07-2017 01:02:30 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 488
+[19-07-2017 01:02:53 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\gallery.view.php on line 488
+[20-07-2017 22:02:42 http] User Error: Default callable addon not exists. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\app.http.class.php on line 199
+[20-07-2017 22:02:57 http] User Error: Default callable addon not exists. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\app.http.class.php on line 199
+[20-07-2017 22:05:06 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 1747
+[20-07-2017 22:05:10 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 1747
+[20-07-2017 22:05:13 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 1747
+[20-07-2017 22:05:32 http] User Error: Default callable addon not exists. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\app.http.class.php on line 199
+[20-07-2017 22:19:46 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\view.class.php on line 338
+[20-07-2017 22:21:43 http] Fatal Error: Call to undefined method url_lib::prefix() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\view.class.php on line 338
+[22-07-2017 15:46:01 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[23-07-2017 12:48:33 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[23-07-2017 12:51:29 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[27-07-2017 16:02:25 http] Fatal Error: Call to undefined method sysadmin_addon::set_language() in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\email\free_tour_confirmation.view.php on line 13
+[27-07-2017 16:18:11 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[27-07-2017 16:18:54 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[09-08-2017 12:08:52 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[09-08-2017 13:38:20 http] Recoverable Error: Object of class lib could not be converted to string in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 739
+[09-08-2017 13:38:54 http] Recoverable Error: Object of class lib could not be converted to string in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 743
+[09-08-2017 14:58:11 http] Parse Error: syntax error, unexpected '}' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 754
+[10-08-2017 15:49:46 http] Parse Error: syntax error, unexpected ')', expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\question_details.view.php on line 363
+[12-08-2017 12:58:27 http] Fatal Error: Call to undefined function dynamic_url() in Z:\home\localhost\www\tbilisifreetours\application\templates\frontend\home\home.tpl.php on line 9
+[12-08-2017 13:03:13 http] Parse Error: syntax error, unexpected T_EXIT, expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\templates\frontend\home\home.tpl.php on line 13
+[12-08-2017 14:32:47 http] Parse Error: syntax error, unexpected '.' in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 843
+[13-08-2017 01:34:18 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\views\ax_languages.view.php on line 31
+[13-08-2017 03:26:07 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sysadmin\lib\sysadmin.addon.php on line 1367
+[06-11-2017 13:06:13 http] Parse Error: syntax error, unexpected '%' in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\views\home\home.view.php on line 427
+[07-11-2017 13:25:32 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\views\review.view.php on line 38
+[07-11-2017 15:00:11 http] User Error: Can not access to MySQL Connection configuration values in file `/home/mishiko/public_html/tbilisifreetours/application/config/databases.ini` with section `mishiko_tbilisifreetours` ! in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 140
+[07-11-2017 15:00:48 http] User Error: Can not access to MySQL Connection configuration values in file `/home/mishiko/public_html/tbilisifreetours/application/config/databases.ini` with section `mishiko_tbilisifreetours` ! in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 140
+[07-11-2017 15:00:53 http] User Error: Can not access to MySQL Connection configuration values in file `/home/mishiko/public_html/tbilisifreetours/application/config/databases.ini` with section `mishiko_tbilisifreetours` ! in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 140
+[07-11-2017 15:16:52 http] User Error: Can not access to MySQL Connection configuration values in file `/home/mishiko/public_html/tbilisifreetours/application/config/databases.ini` with section `mishiko_tbilisifreetours` ! in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 140
+[07-11-2017 15:20:53 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:22:59 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:12 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:28 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:29 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:30 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:31 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:31 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:47 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:48 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:48 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:49 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:50 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:50 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:57 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:58 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:37:59 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:41:05 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:41:07 http] User Error: The MySQL adapter `mysql` is not available. in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 190
+[07-11-2017 15:41:16 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:19 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:20 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:21 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:22 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:22 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:23 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:24 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:24 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:25 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:25 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:26 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:26 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:27 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:27 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:28 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:28 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:41:29 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:10 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:11 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:12 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:13 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:14 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:15 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:15 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[07-11-2017 15:43:17 http] User Error: Access denied for user 'mishiko_tft'@'mocha3021.mochahost.com' to database 'tbilisifreetours' in /home/mishiko/public_html/tbilisifreetours/tokernel.framework/lib/mysql.lib.php on line 215
+[30-08-2018 14:19:51 http] Fatal Error: Call to undefined method view::app() in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\views\home\home.view.php on line 165
+[30-08-2018 15:14:24 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\headers\home_new_mobile.view.php on line 47
+[30-08-2018 15:22:45 http] Parse Error: syntax error, unexpected T_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 57
+[31-08-2018 12:22:56 http] Compile Error: Cannot redeclare sys_addon::footer() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 633
+[31-08-2018 12:24:08 http] Compile Error: Cannot redeclare sys_addon::footer() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 633
+[31-08-2018 12:24:43 http] Compile Error: Cannot redeclare sys_addon::footer() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 635
+[31-08-2018 12:50:38 http] Fatal Error: Call to undefined method mysql_lib::assco() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\footer\main.view.php on line 10
+[31-08-2018 15:07:12 http] Fatal Error: Call to undefined method sys_addon::main_color() in Z:\home\localhost\www\tbilisifreetours\application\addons\tours\views\home\home.view.php on line 289
+[31-08-2018 15:51:19 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[31-08-2018 15:52:45 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[31-08-2018 15:55:16 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[31-08-2018 15:58:06 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[31-08-2018 15:58:42 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800
+[19-09-2018 17:55:56 http] User Error: Module file for `useSandbox` not exists for addon `payments`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 214
+[19-09-2018 18:04:07 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 145
+[19-09-2018 18:06:20 http] Parse Error: syntax error, unexpected T_ENCAPSED_AND_WHITESPACE, expecting T_STRING or T_VARIABLE or T_NUM_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 148
+[19-09-2018 18:06:51 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:08:08 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:10:00 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:10:07 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:10:21 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:10:56 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:13:11 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:13:58 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[19-09-2018 18:15:11 http] Recoverable Error: Argument 1 passed to tk_e_core::exception() must be an instance of tk_e, instance of Exception given in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\e.core.class.php on line 176
+[22-09-2018 16:41:37 http] Parse Error: syntax error, unexpected '{' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\lib\info.addon.php on line 1933
+[22-09-2018 16:41:39 http] Parse Error: syntax error, unexpected '{' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\lib\info.addon.php on line 1933
+[22-09-2018 18:14:49 http] User Error: There are no view file `answers.view.php` for addon `info`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[22-09-2018 18:16:16 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\lib\info.addon.php on line 2613
+[22-09-2018 18:16:41 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\lib\info.addon.php on line 2613
+[22-09-2018 18:17:07 http] User Error: There are no view file `info/price_a.view.php` for addon `info`. in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\kernel\addon.class.php on line 384
+[23-09-2018 09:17:59 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 5
+[23-09-2018 09:18:17 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 20
+[23-09-2018 09:19:20 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 20
+[23-09-2018 09:20:02 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 20
+[23-09-2018 09:20:27 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 23
+[23-09-2018 09:20:41 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 23
+[23-09-2018 09:20:52 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 26
+[23-09-2018 09:21:18 http] Parse Error: syntax error, unexpected '/' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 24
+[23-09-2018 09:21:45 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 26
+[23-09-2018 09:21:58 http] Fatal Error: Call to undefined method lib::mysql() in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 2
+[23-09-2018 09:22:19 http] Fatal Error: Call to a member function mysql() on a non-object in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\price_admin.view.php on line 2
+[23-09-2018 11:03:57 http] Parse Error: syntax error, unexpected T_VARIABLE in Z:\home\localhost\www\tbilisifreetours\application\addons\info\lib\info.addon.php on line 1547
+[23-09-2018 14:57:24 http] Parse Error: syntax error, unexpected ']' in Z:\home\localhost\www\tbilisifreetours\application\addons\info\views\info\question_details.view.php on line 128
+[24-09-2018 12:53:21 http] Fatal Error: Call to undefined method mysql_lib::assco() in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\views\modal\check_before_buy.view.php on line 28
+[25-09-2018 15:12:21 http] Parse Error: syntax error, unexpected '{', expecting '(' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 42
+[25-09-2018 15:19:17 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 46
+[25-09-2018 15:19:56 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 47
+[26-09-2018 00:11:21 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:12:26 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:12:28 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:13:24 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:18:11 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:18:58 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in Z:\home\localhost\www\tbilisifreetours\application\addons\sys\lib\sys.addon.php on line 459
+[26-09-2018 00:32:38 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 130
+[26-09-2018 00:43:20 http] Fatal Error: Call to undefined method sys_addon::pay_complete() in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 274
+[26-09-2018 00:57:40 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 221
+[26-09-2018 00:57:58 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ')' in Z:\home\localhost\www\tbilisifreetours\application\addons\payments\lib\payments.addon.php on line 221
+[23-10-2018 16:19:02 http] Fatal Error: Call to undefined function socket_create() in Z:\home\localhost\www\tbilisifreetours\tokernel.framework\lib\email.lib.php on line 800

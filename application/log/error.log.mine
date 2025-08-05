@@ -1,0 +1,85 @@
+[20-05-2014 08:35:47 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting ',' or ';' in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 309
+[20-05-2014 10:23:33 http] Parse Error: syntax error, unexpected '<' in /var/www/html/emdss/tokernel.framework/lib/html.lib.php(302) : eval()'d code on line 1
+[20-05-2014 10:23:38 http] Parse Error: syntax error, unexpected '<' in /var/www/html/emdss/tokernel.framework/lib/html.lib.php(302) : eval()'d code on line 1
+[20-05-2014 10:32:30 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in /var/www/html/emdss/application/templates/frontend/anipas/animal_group_registration.tpl.php on line 1
+[20-05-2014 11:22:11 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:23:49 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:27:51 http] User Error: Application instance is empty (html_lib) in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 569
+[20-05-2014 11:27:53 http] User Error: Application instance is empty (html_lib) in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 569
+[20-05-2014 11:42:34 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:10 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:11 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:12 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 11:43:13 http] Fatal Error: Call to undefined method html_lib::language() in /var/www/html/emdss/application/themes/frontend/default/css/anipas_group_insert.css on line 2
+[20-05-2014 12:00:11 http] Fatal Error: Call to a member function id() on a non-object in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 567
+[29-05-2014 06:55:23 http] User Error: There are no view file `style/styles.view.php` for addon `sysadmin`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 384
+[29-05-2014 06:59:10 http] User Error: There are no view file `style/styles.view.php` for addon `sysadmin`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 384
+[31-05-2014 08:53:27 http] User Error: There are no view file `monitoring/add_monitoring.view.php` for addon `inspection`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 384
+[05-06-2014 08:14:57 http] Fatal Error: Call to undefined method holder_addon::set_template() in C:\xampp\htdocs\emdss\application\addons\holder\lib\holder.addon.php on line 552
+[05-06-2014 10:35:01 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 214
+[05-06-2014 10:35:09 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 214
+[05-06-2014 10:41:11 http] User Error: Module file for `auth` not exists for addon `user`. in C:\xampp\htdocs\emdss\tokernel.framework\kernel\addon.class.php on line 214
+[07-06-2014 09:35:17 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 23
+[07-06-2014 09:35:49 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 25
+[07-06-2014 09:35:51 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 25
+[07-06-2014 12:11:37 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 63
+[10-06-2014 13:58:50 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 37
+[10-06-2014 14:22:31 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 19
+[10-06-2014 14:39:47 http] Parse Error: syntax error, unexpected T_PUBLIC in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6547
+[11-06-2014 07:45:48 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 74
+[11-06-2014 07:45:56 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\tokernel.framework\lib\url.lib.php on line 640
+[11-06-2014 07:46:09 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 76
+[11-06-2014 07:58:59 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 55
+[11-06-2014 07:59:12 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\tokernel.framework\lib\url.lib.php on line 527
+[11-06-2014 08:51:19 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 50
+[11-06-2014 08:54:16 http] Fatal Error: Call to undefined method filter_lib::params() in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 08:54:19 http] Fatal Error: Call to undefined method filter_lib::params() in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 08:54:32 http] Fatal Error: Call to undefined method filter_lib::param() in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[11-06-2014 09:20:30 http] Parse Error: syntax error, unexpected ')' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 38
+[11-06-2014 09:20:51 http] Parse Error: syntax error, unexpected ';' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 38
+[15-06-2014 04:59:24 http] Compile Error: Cannot redeclare sysadmin_addon::action_add_structure() in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6901
+[15-06-2014 04:59:57 http] Compile Error: Cannot redeclare sysadmin_addon::action_add_structure() in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6901
+[15-06-2014 05:15:57 http] Parse Error: syntax error, unexpected T_ECHO in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 19
+[15-06-2014 05:17:55 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 5
+[15-06-2014 05:29:10 http] Parse Error: syntax error, unexpected '=' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:32:14 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:32:42 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING, expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:33:12 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:34:30 http] Fatal Error: Call to undefined function  var_dumb() in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 8
+[15-06-2014 05:34:34 http] Fatal Error: Call to undefined function  var_dumb() in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 8
+[15-06-2014 05:39:40 http] Parse Error: syntax error, unexpected T_DOUBLE_ARROW in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:40:27 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:43:27 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[15-06-2014 05:43:42 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+[20-06-2014 10:49:02 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 902
+[20-06-2014 10:49:45 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 902
+[20-06-2014 10:50:03 http] Parse Error: syntax error, unexpected T_CONSTANT_ENCAPSED_STRING in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 905
+[20-06-2014 10:50:24 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:51:36 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:51:48 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 943
+[20-06-2014 10:54:29 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:54:29 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:55:25 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:55:27 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:56:06 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:58:59 http] Fatal Error: Call to a member function query() on a non-object in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 944
+[20-06-2014 10:59:16 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 69
+[20-06-2014 11:01:15 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 70
+[20-06-2014 11:09:56 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 80
+[21-06-2014 06:26:51 http] Parse Error: syntax error, unexpected $end in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 82
+[27-06-2014 11:22:10 http] User Error: Unknown database 'emdss' in Z:\home\localhost\www\emdss\tokernel.framework\lib\mysql.lib.php on line 215
+[27-06-2014 15:45:55 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\tokernel.framework\kernel\e.http.class.php on line 182
+[27-06-2014 15:45:55 http] Fatal Error: Maximum execution time of 30 seconds exceeded in Z:\home\localhost\www\emdss\tokernel.framework\lib\session.lib.php on line 92
+[28-06-2014 15:09:01 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6415
+[28-06-2014 15:09:50 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6415
+[28-06-2014 15:11:43 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6412
+[28-06-2014 15:16:37 http] Recoverable Error: Object of class sysadmin_addon could not be converted to string in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6412
+[28-06-2014 15:33:15 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:33:21 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:36:17 http] User Error: Module file for `checklist_id` not exists for addon `sysadmin`. in Z:\home\localhost\www\emdss\tokernel.framework\kernel\addon.class.php on line 214
+[28-06-2014 15:37:29 http] Parse Error: syntax error, unexpected '(', expecting T_STRING or T_VARIABLE or '{' or '$' in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6438
+[28-06-2014 15:59:04 http] Parse Error: syntax error, unexpected '?' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 25
+[29-06-2014 08:01:56 http] Parse Error: syntax error, unexpected T_STRING, expecting ')' in Z:\home\localhost\www\emdss\application\templates\frontend\checklist_detail\edit_checklist_detail.tpl.php on line 20
+[29-06-2014 08:32:02 http] Parse Error: syntax error, unexpected ',' in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6532

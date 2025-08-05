@@ -1,0 +1,88 @@
+<div style="text-align: center; font: italic bold 12px/30px Georgia, serif;	font-size: 200% padding: 8px; margin-top: 20px;" >
+						<h1 style="font-size:250%"><?=$this->app->language('free_walking_tour_in_tbilisi');?></h1>
+					</div>
+					
+					
+			<div id="forma" class="forma booking"  method="post" data-role="true"  >
+
+
+
+			<!-- Name -->
+			<input name="name" type="text" id="name" placeholder="<?=$this->app->language('name');?>" />
+
+
+			<!-- Email -->
+			<input name="email" id="email" type="text" placeholder="<?=$this->app->language('email');?>" />
+
+			<!-- Number of people -->
+			<input name="number" id="number" type="text"  placeholder="<?=$this->app->language('number_of_people');?>" />
+
+			
+			
+			
+	
+	
+
+
+<script type="text/javascript">
+
+ $( document ).ready(function() {
+
+	$('.datepicker').pickadate({
+  formatSubmit: 'dd/mm/yyyy',
+  monthsFull: ['<?=$this->app->language('january');?>', '<?=$this->app->language('february');?>', '<?=$this->app->language('march');?>', '<?=$this->app->language('april');?>', '<?=$this->app->language('may');?>', '<?=$this->app->language('june');?>', '<?=$this->app->language('july');?>', '<?=$this->app->language('august');?>', '<?=$this->app->language('september');?>', '<?=$this->app->language('october');?>', '<?=$this->app->language('november');?>', '<?=$this->app->language('december');?>'],
+  weekdaysShort: ['<?=$this->app->language('sun');?>', '<?=$this->app->language('mon');?>', '<?=$this->app->language('tue');?>', '<?=$this->app->language('wed');?>', '<?=$this->app->language('thu');?>', '<?=$this->app->language('fri');?>', '<?=$this->app->language('sat');?>'],
+  today: '<?=$this->app->language('today');?>',
+  clear: '<?=$this->app->language('clear');?>',
+  close: '<?=$this->app->language('close');?>',
+   hiddenName: true
+	});
+	});
+ 	
+	
+	</script>
+				
+			
+			
+			<!-- Date -->
+                <input
+                    id="input_01"
+                    class="datepicker"
+                    name="visitdate"
+                    type="text"
+                    autofocuss
+					placeholder="<?=$this->app->language('date');?>"
+                />
+
+				
+				
+
+
+	
+			
+			<!-- Country -->
+			<select id="country" name="country" class="selectpicker" data-live-search="true" style="font-style:italic;"  >
+			
+			  <option  value="" style="font-style:italic;" ><?=$this->app->language('country');?></option>
+<?
+			while($row = $db->assoc($this->result)){
+?>				
+			  <option value="<?=$row['id']?>"><?=$row['country_name'];?></option>
+<?				
+			}
+
+?>			
+			</select>
+					
+					
+	
+<input type="hidden" name="tour" value="1" />
+
+
+		    <input type="submit" value="<?=$this->app->language('submit');?>"  id="submit" data-textonly="false" data-textvisible="true" data-msgtext="Loading..."  />
+
+			
+
+			
+			
+			</div>

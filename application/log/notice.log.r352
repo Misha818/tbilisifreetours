@@ -1,0 +1,130 @@
+[20-05-2014 11:35:12 http] Notice: Undefined property: html_lib::$language in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 584
+[20-05-2014 11:54:32 http] Notice: Undefined property: html_lib::$id in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 567
+[20-05-2014 11:54:36 http] Notice: Undefined property: html_lib::$id in /var/www/html/emdss/tokernel.framework/lib/html.lib.php on line 567
+[29-05-2014 05:50:27 http] User Notice: Translation expression `information_is_empty` not found in language file. Owner id "Addon: phyto". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[29-05-2014 05:52:56 http] User Notice: Translation expression `information_is_empty` not found in language file. Owner id "Addon: phyto". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[29-05-2014 05:56:19 http] User Notice: Translation expression `information_is_empty` not found in language file. Owner id "Addon: phyto". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[29-05-2014 06:04:16 http] User Notice: Translation expression `information_is_empty` not found in language file. Owner id "Addon: phyto". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[31-05-2014 08:53:42 http] User Notice: Translation expression `add_vaccine` not found in language file. Owner id "Addon: inspection". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[31-05-2014 09:00:32 http] User Notice: Translation expression `N:` not found in language file. Owner id "Addon: inspection". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:15:34 http] Notice: Undefined variable: thh in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 23
+[05-06-2014 08:16:16 http] Notice: Undefined variable: thh in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 23
+[05-06-2014 08:18:10 http] User Notice: Translation expression `AID` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:19:49 http] User Notice: Translation expression `marz` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:20:04 http] User Notice: Translation expression `marz` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:20:06 http] User Notice: Translation expression `marz` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:20:40 http] User Notice: Translation expression `Pass_number` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:21:55 http] User Notice: Translation expression `Choose_marz` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:21:59 http] User Notice: Translation expression `Choose_marz` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:22:39 http] Notice: Undefined index: marz in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 107
+[05-06-2014 08:38:47 http] Notice: Undefined index: marz in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 110
+[05-06-2014 08:47:40 http] Notice: Undefined index: marz in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 110
+[05-06-2014 08:48:14 http] Notice: Undefined index:  in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 110
+[05-06-2014 08:48:26 http] User Notice: Translation expression `Choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:48:30 http] User Notice: Translation expression `Choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:49:07 http] User Notice: Translation expression `Choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:49:23 http] User Notice: Translation expression `choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:50:49 http] User Notice: Translation expression `choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:55:29 http] User Notice: Translation expression `choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 08:55:55 http] User Notice: Translation expression `choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:25:12 http] User Notice: Translation expression `choose_region` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:25:46 http] User Notice: Translation expression `Apply` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:26:24 http] User Notice: Translation expression `Apply` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:26:29 http] User Notice: Translation expression `Apply` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:28:56 http] Notice: Undefined variable: db in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 97
+[05-06-2014 10:49:46 http] Notice: Undefined variable: taxcode in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 103
+[05-06-2014 10:51:30 http] User Notice: Translation expression `detals` not found in language file. Owner id "Addon: holder". language prefix=hy in C:\xampp\htdocs\emdss\tokernel.framework\lib\language.lib.php on line 272
+[05-06-2014 10:53:38 http] Notice: Undefined variable: url_array in C:\xampp\htdocs\emdss\application\addons\holder\views\subject_registration\subjects.view.php on line 15
+[05-06-2014 10:54:57 http] Notice: Undefined variable: thh in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 82
+[05-06-2014 10:55:51 http] Notice: Undefined variable: ser_number in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 85
+[05-06-2014 10:55:53 http] Notice: Undefined variable: ser_number in C:\xampp\htdocs\emdss\application\templates\frontend\subject_registration\subjects.tpl.php on line 85
+<<<<<<< .mine
+[07-06-2014 09:36:11 http] Notice: Undefined index:  business_type in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 28
+[07-06-2014 12:11:58 http] Notice: Undefined index:  reg_number in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 72
+[09-06-2014 08:30:00 http] Notice: Undefined index:  description_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 65
+[09-06-2014 08:31:18 http] Notice: Undefined index:  description_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 65
+[09-06-2014 08:35:34 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:37:33 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:37:35 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:38:05 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:38:07 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:38:13 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:41:53 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 118
+[09-06-2014 08:46:46 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\object_details.view.php on line 110
+[10-06-2014 08:33:55 http] User Notice: Translation expression `date` not found in language file. Owner id "Addon: inspection". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 08:44:21 http] Notice: Undefined variable: alert_type in Z:\home\localhost\www\emdss\application\addons\inspection\lib\inspection.addon.php on line 510
+[10-06-2014 08:55:26 http] User Notice: Translation expression `Choose` not found in language file. Owner id "Addon: inspection". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 13:39:42 http] User Notice: Translation expression `act_name` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 14:15:56 http] User Notice: Translation expression `add_certificate` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 14:19:08 http] User Notice: Translation expression `add_certificate` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 14:20:00 http] User Notice: Translation expression `act_href` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[10-06-2014 14:50:12 http] Notice: Undefined index:  id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\edit_checklist_detail.view.php on line 31
+[10-06-2014 14:50:58 http] Notice: Undefined index:  id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\edit_checklist_detail.view.php on line 31
+[10-06-2014 14:54:22 http] Notice: Undefined variable: sql_pc in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\edit_checklist_detail.view.php on line 28
+[10-06-2014 14:54:39 http] Notice: Undefined index:  marz_id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\edit_checklist_detail.view.php on line 37
+[11-06-2014 03:37:49 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6522
+[11-06-2014 03:37:53 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6522
+[11-06-2014 03:38:11 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6522
+[11-06-2014 03:38:31 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6522
+[11-06-2014 03:59:06 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6378
+[11-06-2014 03:59:09 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6378
+[11-06-2014 06:58:00 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6378
+[11-06-2014 06:58:10 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6378
+[11-06-2014 07:13:36 http] Notice: Undefined index:  number in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 38
+[11-06-2014 07:13:44 http] Notice: Undefined index:  number in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 38
+[11-06-2014 07:17:06 http] Notice: Undefined index:  number in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 38
+[11-06-2014 07:17:38 http] Notice: Undefined index:  number in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 40
+[11-06-2014 07:18:01 http] Notice: Undefined index:  id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 66
+[11-06-2014 07:24:25 http] User Notice: Translation expression `number` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[11-06-2014 07:53:26 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 28
+[11-06-2014 07:53:49 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 27
+[11-06-2014 07:53:50 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 27
+[11-06-2014 07:53:50 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 27
+[11-06-2014 07:53:50 http] Notice: Undefined variable: id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 27
+[11-06-2014 07:59:12 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 34
+[11-06-2014 07:59:14 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 34
+[11-06-2014 08:00:32 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 35
+[11-06-2014 08:00:50 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 42
+[11-06-2014 08:41:09 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\templates\frontend\checklist_detail\add_checklist_detail.tpl.php on line 22
+[11-06-2014 09:07:38 http] Notice: Undefined variable: db in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 26
+[11-06-2014 09:08:53 http] Notice: Undefined variable: row in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 37
+[11-06-2014 09:41:50 http] Notice: Undefined variable: db in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 28
+[15-06-2014 05:00:18 http] User Notice: Translation expression `fishes` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[15-06-2014 05:24:53 http] Notice: Undefined variable: checklist_id in Z:\home\localhost\www\emdss\application\addons\sysadmin\lib\sysadmin.addon.php on line 6455
+[15-06-2014 05:35:45 http] Notice: Use of undefined constant checklist - assumed 'checklist' in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\checklist_details.view.php on line 2
+[15-06-2014 05:39:54 http] Notice: Undefined variable: checklist_id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\checklist_detail\add_checklist_detail.view.php on line 7
+=======
+[16-06-2014 06:30:15 http] Notice: Undefined variable: company in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\subjects.view.php on line 43
+>>>>>>> .r280
+[17-06-2014 07:06:00 http] User Notice: Translation expression `log_out` not found in language file. Owner id "Addon: user". language prefix=en in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[17-06-2014 07:06:47 http] User Notice: Translation expression `log_out` not found in language file. Owner id "Addon: user". language prefix=en in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[17-06-2014 07:57:25 http] Notice: Undefined variable: lang in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\marz\edit_marz.view.php on line 17
+[17-06-2014 14:20:59 http] User Notice: Translation expression `inspection_type` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 04:29:30 http] User Notice: Translation expression `kinships` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 04:30:08 http] User Notice: Translation expression `kinships` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 05:21:17 http] User Notice: Translation expression `radios` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 05:32:59 http] User Notice: Translation expression `roles` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 05:33:13 http] User Notice: Translation expression `roles` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 05:46:27 http] User Notice: Translation expression `permission` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 06:37:02 http] User Notice: Translation expression is empty for owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 194
+[19-06-2014 06:43:02 http] User Notice: Translation expression `subj_emails` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 06:45:51 http] User Notice: Translation expression `add` not found in language file. Owner id "Addon: sysadmin". language prefix=en in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 06:45:55 http] User Notice: Translation expression `add` not found in language file. Owner id "Addon: sysadmin". language prefix=en in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 08:00:41 http] User Notice: Translation expression `vaccines` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 08:00:54 http] User Notice: Translation expression `vaccines` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 09:42:18 http] User Notice: Translation expression `product_categories` not found in language file. Owner id "Addon: sysadmin". language prefix=hy in Z:\home\localhost\www\emdss\tokernel.framework\lib\language.lib.php on line 272
+[19-06-2014 09:56:23 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\veterinary\veterinaries.view.php on line 47
+[19-06-2014 09:56:32 http] Notice: Undefined index:  name_hy in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\veterinary\veterinaries.view.php on line 47
+[20-06-2014 08:20:33 http] Notice: Undefined variable: url in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 762
+[20-06-2014 08:21:12 http] Notice: Undefined variable: url in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 762
+[20-06-2014 11:10:28 http] Notice: Undefined variable: name_surname in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 26
+[21-06-2014 12:20:29 http] Notice: Undefined variable: add_name_sriname in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 917
+[21-06-2014 12:20:45 http] Notice: Undefined variable: add_name_sriname in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 917
+[21-06-2014 12:21:25 http] Notice: Undefined variable: add_name_sirname in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 917
+[21-06-2014 12:21:29 http] Notice: Undefined variable: add_name_sirname in Z:\home\localhost\www\emdss\application\addons\holder\lib\holder.addon.php on line 917
+[21-06-2014 12:21:53 http] Notice: Undefined variable: db in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 34
+[21-06-2014 12:21:56 http] Notice: Undefined variable: db in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 34
+[21-06-2014 12:25:36 http] Notice: Undefined variable: marz in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 42
+[21-06-2014 12:25:41 http] Notice: Undefined variable: marz in Z:\home\localhost\www\emdss\application\addons\holder\views\subject_registration\owners.view.php on line 42
+[22-06-2014 01:14:47 http] Notice: Undefined index:  id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\website\websites.view.php on line 39
+[22-06-2014 01:15:01 http] Notice: Undefined index:  id in Z:\home\localhost\www\emdss\application\addons\sysadmin\views\website\websites.view.php on line 39

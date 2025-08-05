@@ -1,0 +1,2262 @@
+[29-06-2014 13:03:45 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:03:45 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:03:45 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:03:45 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:03:45 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:03:45 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:03:45 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:03:45 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:03:45 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:03:45 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:03:45 http] template_lib->interpret: Start
+[29-06-2014 13:03:45 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:03:45 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:03:45 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:03:45 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:03:45 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:03:45 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:03:45 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:03:45 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:03:45 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:03:45 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:03:45 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:03:45 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:03:45 http] app->output: Running hooks before output
+[29-06-2014 13:03:45 http] app->output: Output compressed content
+[29-06-2014 13:03:45 http] app->output: Running hooks after output
+[29-06-2014 13:03:45 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:03:45 http] app->run: Running application hooks (after)
+[29-06-2014 13:03:45 http] app->run: End
+[29-06-2014 13:03:45 http] Loader: Runtime duration: 0.718 seconds
+[29-06-2014 13:03:45 http] :===================== END =====================: 
+[29-06-2014 10:03:45 http] :==================== START ====================: 
+[29-06-2014 10:03:45 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:03:45 http] Loader: Loading app instance
+[29-06-2014 10:03:45 http] app::instance: Start
+[29-06-2014 10:03:45 http] app::instance: Loaded "config" object
+[29-06-2014 10:03:45 http] app::instance: Loaded "log" object
+[29-06-2014 10:03:45 http] app::instance: Running in HTTP mode
+[29-06-2014 10:03:45 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:03:45 http] app::instance: Cleaning URL
+[29-06-2014 10:03:45 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:03:45 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:03:45 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:03:45 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:03:45 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:03:46 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:03:46 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:03:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:03:46 http] app::instance: Loaded "language" object
+[29-06-2014 13:03:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:03:46 http] app::instance: End
+[29-06-2014 13:03:46 http] app->run: Start
+[29-06-2014 13:03:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:03:46 http] app->run: Running application hooks (before)
+[29-06-2014 13:03:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:03:46 http] :==================== START ====================: 
+[29-06-2014 10:03:46 http] :==================== START ====================: 
+[29-06-2014 10:03:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:03:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:03:46 http] Loader: Loading app instance
+[29-06-2014 10:03:46 http] Loader: Loading app instance
+[29-06-2014 10:03:46 http] app::instance: Start
+[29-06-2014 10:03:46 http] app::instance: Start
+[29-06-2014 10:03:46 http] app::instance: Loaded "config" object
+[29-06-2014 10:03:46 http] app::instance: Loaded "config" object
+[29-06-2014 10:03:46 http] app::instance: Loaded "log" object
+[29-06-2014 10:03:46 http] app::instance: Loaded "log" object
+[29-06-2014 13:03:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:03:46 http] app::instance: Running in HTTP mode
+[29-06-2014 10:03:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:03:46 http] app::instance: Running in HTTP mode
+[29-06-2014 10:03:46 http] :==================== START ====================: 
+[29-06-2014 10:03:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:03:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:03:46 http] app::instance: Cleaning URL
+[29-06-2014 10:03:46 http] app::instance: Cleaning URL
+[29-06-2014 10:03:46 http] Loader: Loading app instance
+[29-06-2014 10:03:46 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:03:46 http] app::instance: Start
+[29-06-2014 10:03:46 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:03:46 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:03:46 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:03:46 http] app::instance: Loaded "config" object
+[29-06-2014 10:03:46 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:03:46 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:03:46 http] app::instance: Loaded "log" object
+[29-06-2014 10:03:46 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:03:46 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:03:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:03:46 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:03:46 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:03:46 http] app::instance: Cleaning URL
+[29-06-2014 10:03:46 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:03:46 http] url_lib->init: Detected action - "themes" 
+localhost/language/" 
+[29-06-2014 10:03:46 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:03:46 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 13:03:46 http] app::instance: Loaded "language" object
+[29-06-2014 10:03:46 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:03:46 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 13:03:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:03:46 http] :==================== START ====================: 
+[29-06-2014 10:03:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:03:46 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:03:46 http] app::instance: End
+cted id_addon - "application" 
+[29-06-2014 10:03:46 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:03:46 http] app->run: Start
+[29-06-2014 10:03:46 http] Loader: Loading app instance
+[29-06-2014 10:03:46 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:03:46 http] app->run: Loaded "hooks" object
+[29-06-2014 10:03:46 http] app::instance: Start
+[29-06-2014 10:03:46 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 13:03:46 http] app->run: Running application hooks (before)
+[29-06-2014 10:03:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:03:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:03:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:03:46 http] app::instance: End
+[29-06-2014 10:03:46 http] app::instance: Loaded "config" object
+[29-06-2014 13:03:46 http] app->run: Start
+[29-06-2014 10:03:46 http] app::instance: Loaded "log" object
+[29-06-2014 13:03:46 http] app::instance: Loaded "language" object
+[29-06-2014 10:03:46 http] app::instance: Running in HTTP mode
+[29-06-2014 13:03:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:03:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:03:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:03:46 http] app::instance: End
+[29-06-2014 10:03:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:03:46 http] app->run: Running application hooks (before)
+[29-06-2014 13:03:46 http] app->run: Start
+[29-06-2014 10:03:46 http] app::instance: Cleaning URL
+[29-06-2014 13:03:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:03:46 http] app->run: Running application hooks (before)
+[29-06-2014 10:03:46 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 13:03:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:03:46 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:03:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:03:46 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:03:46 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:03:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:03:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:03:46 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:03:46 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:03:46 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 10:03:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:03:46 http] app::instance: Loaded "language" object
+[29-06-2014 13:03:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:03:46 http] app::instance: End
+[29-06-2014 13:03:46 http] app->run: Start
+[29-06-2014 13:03:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:03:46 http] app->run: Running application hooks (before)
+[29-06-2014 13:03:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:03:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:03:48 http] :==================== START ====================: 
+[29-06-2014 10:03:48 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:03:48 http] Loader: Loading app instance
+[29-06-2014 10:03:48 http] app::instance: Start
+[29-06-2014 10:03:48 http] app::instance: Loaded "config" object
+[29-06-2014 10:03:48 http] app::instance: Loaded "log" object
+[29-06-2014 10:03:48 http] app::instance: Running in HTTP mode
+[29-06-2014 10:03:48 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:03:48 http] app::instance: Cleaning URL
+[29-06-2014 10:03:48 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/add_checklist_detail/id/1/"
+[29-06-2014 10:03:48 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:03:48 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:03:48 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:03:48 http] url_lib->init: Detected action - "add_checklist_detail" 
+[29-06-2014 10:03:48 http] url_lib->init: Set template - "sysadmin.add_checklist_detail" 
+[29-06-2014 10:03:48 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:03:48 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:03:48 http] app::instance: Loaded "language" object
+[29-06-2014 13:03:48 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:03:48 http] app::instance: End
+[29-06-2014 13:03:48 http] app->run: Start
+[29-06-2014 13:03:48 http] app->run: Loaded "hooks" object
+[29-06-2014 13:03:48 http] app->run: Running application hooks (before)
+[29-06-2014 13:03:48 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:03:48 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:03:48 http] app->run: Call addon's action - "sysadmin->action_ax_add_checklist_detail"
+[29-06-2014 13:03:48 http] sysadmin_addon->load_view: "checklist_detail/add_checklist_detail" from application path with params - ""
+[29-06-2014 13:03:48 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:03:48 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:03:48 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:03:48 http] view->run: End for addon/module - "sysadmin". File - "add_checklist_detail.view.php".
+[29-06-2014 13:03:48 http] sysadmin_addon->load_template: Start "checklist_detail/add_checklist_detail"
+[29-06-2014 13:03:48 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:03:48 http] template_lib->interpret: Start
+[29-06-2014 13:03:48 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->add_checklist_detail(1, ) .
+[29-06-2014 13:03:48 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:03:48 http] app->output: Running hooks before output
+[29-06-2014 13:03:48 http] app->output: Output compressed content
+[29-06-2014 13:03:48 http] app->output: Running hooks after output
+[29-06-2014 13:03:48 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:03:49 http] app->run: Running application hooks (after)
+[29-06-2014 13:03:49 http] app->run: End
+[29-06-2014 13:03:49 http] Loader: Runtime duration: 0.503 seconds
+[29-06-2014 13:03:49 http] :===================== END =====================: 
+[29-06-2014 10:04:03 http] :==================== START ====================: 
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:03 http] app::instance: Cleaning URL
+[29-06-2014 10:04:03 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:04:03 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:03 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:03 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:04:03 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:04:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:03 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:03 http] app::instance: End
+[29-06-2014 13:04:03 http] app->run: Start
+[29-06-2014 13:04:03 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:03 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:03 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:03 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:04:03 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:04:03 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:03 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:03 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:03 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:04:03 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:04:03 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:04:03 http] template_lib->interpret: Start
+[29-06-2014 13:04:03 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:04:03 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:04:03 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:04:03 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:04:03 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:04:03 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:04:03 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:04:03 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:04:03 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:04:03 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:04:03 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:04:03 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:04:03 http] app->output: Running hooks before output
+[29-06-2014 13:04:03 http] app->output: Output compressed content
+[29-06-2014 13:04:03 http] app->output: Running hooks after output
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:03 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:03 http] app->run: End
+[29-06-2014 13:04:03 http] Loader: Runtime duration: 0.376 seconds
+[29-06-2014 13:04:03 http] :===================== END =====================: 
+[29-06-2014 10:04:03 http] :==================== START ====================: 
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+: 
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] :==================== START ====================: 
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+============: 
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] app::instance: Cleaning URL
+[29-06-2014 10:04:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] app::instance: Cleaning URL
+[29-06-2014 10:04:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:03 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:03 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:03 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:04:03 http] app::instance: Cleaning URL
+[29-06-2014 10:04:03 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:03 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:03 http] app::instance: Cleaning URL
+on - "themes" 
+[29-06-2014 10:04:03 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:04:03 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:04:03 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:04:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:03 http] url_lib->init: Set default language prefix - "hy" 
+ork" 
+[29-06-2014 10:04:03 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:04:03 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:03 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:04:03 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:03 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:03 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 13:04:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:03 http] app::instance: End
+[29-06-2014 10:04:03 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:04:03 http] app->run: Start
+etected action - "themes" 
+[29-06-2014 10:04:03 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:03 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:03 http] app->run: Loaded "hooks" object
+[29-06-2014 10:04:03 http] url_lib->init: Detected params - "frontend/de[29-06-2014 13:04:03 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:03 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:04:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:03 http] app::instance: End
+[29-06-2014 13:04:03 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:03 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:03 http] app->run: Start
+[29-06-2014 13:04:03 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:03 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:03 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:03 http] app::instance: End
+[29-06-2014 13:04:03 http] app->run: Start
+[29-06-2014 13:04:03 http] app->run: Start
+[29-06-2014 13:04:03 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:03 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:03 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:03 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:03 http] app->run: Running HTTP hooks (before)
+==========: 
+[29-06-2014 13:04:03 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:03 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:03 http] :==================== START ====================: 
+[29-06-2014 10:04:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:03 http] Loader: Loading app instance
+[29-06-2014 10:04:03 http] app::instance: Start
+[29-06-2014 10:04:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:04 http] app::instance: Cleaning URL
+[29-06-2014 10:04:04 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:04 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:04 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:04 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:04 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:04 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:04 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:04:04 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:04 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:04 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:04 http] app::instance: End
+[29-06-2014 13:04:04 http] app->run: Start
+[29-06-2014 13:04:04 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:04 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:04 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:04 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:05 http] :==================== START ====================: 
+[29-06-2014 10:04:05 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:05 http] Loader: Loading app instance
+[29-06-2014 10:04:05 http] app::instance: Start
+[29-06-2014 10:04:05 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:05 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:05 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:05 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:05 http] app::instance: Cleaning URL
+[29-06-2014 10:04:05 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/edit_checklist_detail/checklist_detail_id/30/id/1/"
+[29-06-2014 10:04:05 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:05 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:05 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:05 http] url_lib->init: Detected action - "edit_checklist_detail" 
+[29-06-2014 10:04:05 http] url_lib->init: Set template - "sysadmin.edit_checklist_detail" 
+[29-06-2014 10:04:05 http] url_lib->init: Detected params - "checklist_detail_id/30/id/1/" 
+[29-06-2014 10:04:05 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:05 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:05 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:05 http] app::instance: End
+[29-06-2014 13:04:05 http] app->run: Start
+[29-06-2014 13:04:05 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:05 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:05 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:06 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:06 http] app->run: Call addon's action - "sysadmin->action_ax_edit_checklist_detail"
+[29-06-2014 13:04:06 http] sysadmin_addon->load_view: "checklist_detail/edit_checklist_detail" from application path with params - ""
+[29-06-2014 13:04:06 http] view->run: End for addon/module - "sysadmin". File - "edit_checklist_detail.view.php".
+[29-06-2014 13:04:06 http] sysadmin_addon->load_template: Start "checklist_detail/edit_checklist_detail"
+[29-06-2014 13:04:06 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:04:06 http] template_lib->interpret: Start
+[29-06-2014 13:04:06 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->edit_checklist_detail(30, 1, ) .
+[29-06-2014 13:04:06 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:04:06 http] app->output: Running hooks before output
+[29-06-2014 13:04:06 http] app->output: Output compressed content
+[29-06-2014 13:04:06 http] app->output: Running hooks after output
+[29-06-2014 13:04:06 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:06 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:06 http] app->run: End
+[29-06-2014 13:04:06 http] Loader: Runtime duration: 0.497 seconds
+[29-06-2014 13:04:06 http] :===================== END =====================: 
+[29-06-2014 10:04:07 http] :==================== START ====================: 
+[29-06-2014 10:04:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:07 http] Loader: Loading app instance
+[29-06-2014 10:04:07 http] app::instance: Start
+[29-06-2014 10:04:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:07 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:07 http] app::instance: Cleaning URL
+[29-06-2014 10:04:07 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:04:07 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:07 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:07 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:07 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:04:07 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:04:07 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:04:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:07 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:07 http] app::instance: End
+[29-06-2014 13:04:07 http] app->run: Start
+[29-06-2014 13:04:07 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:07 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:07 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:07 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:04:07 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:04:07 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:07 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:08 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:08 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:04:08 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:04:08 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:04:08 http] template_lib->interpret: Start
+[29-06-2014 13:04:08 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:04:08 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:04:08 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:04:08 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:04:08 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:04:08 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:04:08 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:04:08 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:04:08 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:04:08 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:04:08 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:04:08 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:04:08 http] app->output: Running hooks before output
+[29-06-2014 13:04:08 http] app->output: Output compressed content
+[29-06-2014 13:04:08 http] app->output: Running hooks after output
+[29-06-2014 13:04:08 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:08 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:08 http] app->run: End
+[29-06-2014 13:04:08 http] Loader: Runtime duration: 0.402 seconds
+[29-06-2014 13:04:08 http] :===================== END =====================: 
+[29-06-2014 10:04:08 http] :==================== START ====================: 
+[29-06-2014 10:04:08 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:08 http] Loader: Loading app instance
+[29-06-2014 10:04:08 http] :==================== START ====================: 
+[29-06-2014 10:04:08 http] app::instance: Start
+[29-06-2014 10:04:08 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:08 http] :==================== START ====================: 
+[29-06-2014 10:04:08 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:08 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:08 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:08 http] Loader: Loading app instance
+[29-06-2014 10:04:08 http] app::instance: Start
+[29-06-2014 10:04:08 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:08 http] Loader: Loading app instance
+[29-06-2014 10:04:08 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:08 http] app::instance: Start
+[29-06-2014 10:04:08 http] :==================== START ====================: 
+[29-06-2014 10:04:08 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:08 http] app::instance: Cleaning URL
+[29-06-2014 10:04:08 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:08 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:08 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:08 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:08 http] Loader: Loading app instance
+[29-06-2014 10:04:08 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:04:08 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:08 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:08 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:08 http] app::instance: Cleaning URL
+[29-06-2014 10:04:08 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:08 http] app::instance: Start
+[29-06-2014 10:04:08 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:08 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:04:08 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:04:08 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:08 http] app::instance: Cleaning URL
+[29-06-2014 10:04:08 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:08 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:08 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:04:08 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:08 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:08 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:04:08 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:08 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:04:08 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:08 http] url_lib->init: Detected action - "themes" 
+- "hy" 
+[29-06-2014 10:04:08 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:08 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:08 http] app::instance: Cleaning URL
+[29-06-2014 10:04:08 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:08 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 13:04:08 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:08 http] url_lib->init: Detected id_addon - "application" 
+st/language/" 
+[29-06-2014 13:04:08 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:04:08 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:08 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 13:04:08 http] app::instance: End
+[29-06-2014 10:04:08 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:08 http] app::instance: Loaded "language" object
+ix - "hy" 
+[29-06-2014 13:04:08 http] app->run: Start
+[29-06-2014 10:04:08 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 13:04:08 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:08 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:04:08 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:08 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:08 http] app->run: Running application hooks (before)
+[29-06-2014 10:04:08 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:04:08 http] app->run: Start
+[29-06-2014 13:04:08 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:08 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:04:08 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:08 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:08 http] app->run: Running application hooks (before)
+[29-06-2014 10:04:08 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:08 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:08 http] app::instance: End
+cted params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 13:04:08 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:08 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:08 http] app->run: Start
+[29-06-2014 10:04:08 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:08 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:08 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:08 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:08 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:08 http] app::instance: End
+[29-06-2014 13:04:08 http] app->run: Start
+[29-06-2014 13:04:08 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:08 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:08 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:08 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:08 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:08 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:39 http] :==================== START ====================: 
+[29-06-2014 10:04:39 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:39 http] Loader: Loading app instance
+[29-06-2014 10:04:39 http] app::instance: Start
+[29-06-2014 10:04:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:39 http] app::instance: Cleaning URL
+[29-06-2014 10:04:39 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/add_checklist/"
+[29-06-2014 10:04:39 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:39 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:39 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:39 http] url_lib->init: Detected action - "add_checklist" 
+[29-06-2014 10:04:39 http] url_lib->init: Set template - "sysadmin.add_checklist" 
+[29-06-2014 10:04:39 http] url_lib->init: Params not detected 
+[29-06-2014 10:04:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:39 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:39 http] app::instance: End
+[29-06-2014 13:04:39 http] app->run: Start
+[29-06-2014 13:04:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:39 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:39 http] app->run: Call addon's action - "sysadmin->action_ax_add_checklist"
+[29-06-2014 13:04:39 http] sysadmin_addon->load_view: "checklist/add_checklist" from application path with params - ""
+[29-06-2014 13:04:39 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:39 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:39 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:39 http] view->run: End for addon/module - "sysadmin". File - "add_checklist.view.php".
+[29-06-2014 13:04:39 http] sysadmin_addon->load_template: Start "checklist/add_checklist"
+[29-06-2014 13:04:39 http] sysadmin_addon->load_template: End with size: - 1664 bytes.
+[29-06-2014 13:04:39 http] template_lib->interpret: Start
+[29-06-2014 13:04:39 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->add_checklist() .
+[29-06-2014 13:04:39 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:04:39 http] app->output: Running hooks before output
+[29-06-2014 13:04:39 http] app->output: Output compressed content
+[29-06-2014 13:04:39 http] app->output: Running hooks after output
+[29-06-2014 13:04:39 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:39 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:39 http] app->run: End
+[29-06-2014 13:04:39 http] Loader: Runtime duration: 0.382 seconds
+[29-06-2014 13:04:39 http] :===================== END =====================: 
+[29-06-2014 10:04:42 http] :==================== START ====================: 
+[29-06-2014 10:04:42 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:42 http] Loader: Loading app instance
+[29-06-2014 10:04:42 http] app::instance: Start
+[29-06-2014 10:04:42 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:42 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:42 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:42 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:42 http] app::instance: Cleaning URL
+[29-06-2014 10:04:42 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklists"
+[29-06-2014 10:04:42 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:42 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:42 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:42 http] url_lib->init: Detected action - "checklists" 
+[29-06-2014 10:04:42 http] url_lib->init: Set template - "sysadmin.checklists" 
+[29-06-2014 10:04:42 http] url_lib->init: Params not detected 
+[29-06-2014 10:04:42 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:42 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:42 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:42 http] app::instance: End
+[29-06-2014 13:04:42 http] app->run: Start
+[29-06-2014 13:04:42 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:42 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:42 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:43 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:43 http] app->run: Call addon's action - "sysadmin->action_checklists"
+[29-06-2014 13:04:43 http] sysadmin_addon->load_view: "checklist/checklists" from application path with params - ""
+[29-06-2014 13:04:43 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:43 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:43 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:43 http] view->run: End for addon/module - "sysadmin". File - "checklists.view.php".
+[29-06-2014 13:04:43 http] sysadmin_addon->load_template: Start "checklist/checklists"
+[29-06-2014 13:04:43 http] sysadmin_addon->load_template: End with size: - 1876 bytes.
+[29-06-2014 13:04:43 http] template_lib->interpret: Start
+[29-06-2014 13:04:43 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:04:43 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:04:43 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:04:43 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:04:43 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:04:43 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:04:43 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:04:43 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklists() .
+[29-06-2014 13:04:43 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:04:43 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:04:43 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:04:43 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:04:43 http] app->output: Running hooks before output
+[29-06-2014 13:04:43 http] app->output: Output compressed content
+[29-06-2014 13:04:43 http] app->output: Running hooks after output
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:43 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:43 http] app->run: End
+[29-06-2014 13:04:43 http] Loader: Runtime duration: 0.398 seconds
+[29-06-2014 13:04:43 http] :===================== END =====================: 
+[29-06-2014 10:04:43 http] :==================== START ====================: 
+[29-06-2014 10:04:43 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:43 http] Loader: Loading app instance
+[29-06-2014 10:04:43 http] app::instance: Start
+[29-06-2014 10:04:43 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:43 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:43 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:43 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:43 http] app::instance: Cleaning URL
+[29-06-2014 10:04:43 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:04:43 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:43 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:04:43 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:04:43 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:04:43 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:43 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:43 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:43 http] app::instance: End
+[29-06-2014 13:04:43 http] app->run: Start
+[29-06-2014 13:04:43 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:43 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:43 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:43 http] :==================== START ====================: 
+[29-06-2014 10:04:43 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:43 http] :==================== START ====================: 
+[29-06-2014 10:04:43 http] Loader: Loading app instance
+[29-06-2014 10:04:43 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:43 http] app::instance: Start
+[29-06-2014 10:04:43 http] :==================== START ====================: 
+[29-06-2014 10:04:43 http] Loader: Loading app instance
+[29-06-2014 10:04:43 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:43 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:43 http] app::instance: Start
+ "log" object
+[29-06-2014 10:04:43 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:43 http] Loader: Loading app instance
+[29-06-2014 10:04:43 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:43 http] app::instance: Start
+[29-06-2014 10:04:43 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:43 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:43 http] app::instance: Cleaning URL
+[29-06-2014 10:04:43 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:43 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:43 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:43 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:43 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:04:43 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:43 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:43 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:43 http] app::instance: Cleaning URL
+[29-06-2014 10:04:43 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:43 http] app::instance: Cleaning URL
+[29-06-2014 10:04:43 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:43 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:43 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:43 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:43 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:04:43 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:04:43 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:43 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:43 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:43 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:04:43 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:04:43 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:43 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:43 http] app::instance: End
+[29-06-2014 10:04:43 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:04:43 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:04:43 http] app->run: Start
+[29-06-2014 10:04:43 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:04:43 http] app->run: Loaded "hooks" object
+[29-06-2014 10:04:43 http] :==================== START ====================: 
+[29-06-2014 10:04:43 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 13:04:43 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:43 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:43 http] Loader: Loading app instance
+[29-06-2014 13:04:43 http] app->run: Running application hooks (before)
+[29-06-2014 10:04:43 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:04:43 http] app::instance: Start
+[29-06-2014 13:04:43 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:04:43 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:43 http] app::instance: End
+[29-06-2014 13:04:43 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:43 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:43 http] app::instance: Loaded "log" object
+[29-06-2014 13:04:43 http] app->run: Start
+[29-06-2014 10:04:43 http] app::instance: Running in HTTP mode
+[29-06-2014 13:04:43 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:43 http] app->run: Loaded "hooks" object
+[29-06-2014 10:04:43 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:04:43 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:43 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:43 http] app::instance: End
+[29-06-2014 13:04:43 http] app->run: Start
+[29-06-2014 10:04:43 http] app::instance: Cleaning URL
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:43 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:43 http] app->run: Running application hooks (before)
+[29-06-2014 10:04:43 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 10:04:43 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:04:43 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:43 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:04:43 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:43 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:43 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 13:04:43 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:43 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:43 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:43 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:43 http] app::instance: End
+[29-06-2014 13:04:43 http] app->run: Start
+[29-06-2014 13:04:43 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:43 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:43 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:43 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:44 http] :==================== START ====================: 
+[29-06-2014 10:04:44 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:44 http] Loader: Loading app instance
+[29-06-2014 10:04:44 http] app::instance: Start
+[29-06-2014 10:04:44 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:44 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:45 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:45 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:45 http] app::instance: Cleaning URL
+[29-06-2014 10:04:45 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/add_checklist_detail/id/1/"
+[29-06-2014 10:04:45 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:45 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:45 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:45 http] url_lib->init: Detected action - "add_checklist_detail" 
+[29-06-2014 10:04:45 http] url_lib->init: Set template - "sysadmin.add_checklist_detail" 
+[29-06-2014 10:04:45 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:04:45 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:45 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:45 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:45 http] app::instance: End
+[29-06-2014 13:04:45 http] app->run: Start
+[29-06-2014 13:04:45 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:45 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:45 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:45 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:45 http] app->run: Call addon's action - "sysadmin->action_ax_add_checklist_detail"
+[29-06-2014 13:04:45 http] sysadmin_addon->load_view: "checklist_detail/add_checklist_detail" from application path with params - ""
+[29-06-2014 13:04:45 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:45 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:45 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:45 http] view->run: End for addon/module - "sysadmin". File - "add_checklist_detail.view.php".
+[29-06-2014 13:04:45 http] sysadmin_addon->load_template: Start "checklist_detail/add_checklist_detail"
+[29-06-2014 13:04:45 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:04:45 http] template_lib->interpret: Start
+[29-06-2014 13:04:45 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->add_checklist_detail(1, ) .
+[29-06-2014 13:04:45 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:04:45 http] app->output: Running hooks before output
+[29-06-2014 13:04:45 http] app->output: Output compressed content
+[29-06-2014 13:04:45 http] app->output: Running hooks after output
+[29-06-2014 13:04:45 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:45 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:45 http] app->run: End
+[29-06-2014 13:04:45 http] Loader: Runtime duration: 0.503 seconds
+[29-06-2014 13:04:45 http] :===================== END =====================: 
+[29-06-2014 10:04:49 http] :==================== START ====================: 
+[29-06-2014 10:04:49 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:49 http] Loader: Loading app instance
+[29-06-2014 10:04:49 http] app::instance: Start
+[29-06-2014 10:04:49 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:49 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:49 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:49 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:49 http] app::instance: Cleaning URL
+[29-06-2014 10:04:49 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:04:49 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:04:49 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:04:49 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:04:49 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:04:49 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:04:49 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:04:49 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:49 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:49 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:49 http] app::instance: End
+[29-06-2014 13:04:49 http] app->run: Start
+[29-06-2014 13:04:49 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:49 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:49 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:49 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:04:49 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:04:49 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:04:49 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:04:49 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:04:49 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:04:49 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:04:49 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:04:49 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:04:49 http] template_lib->interpret: Start
+[29-06-2014 13:04:49 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:04:49 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:04:49 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:04:49 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:04:49 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:04:49 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:04:49 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:04:49 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:04:49 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:04:49 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:04:49 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:04:49 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:04:49 http] app->output: Running hooks before output
+[29-06-2014 13:04:49 http] app->output: Output compressed content
+[29-06-2014 13:04:49 http] app->output: Running hooks after output
+[29-06-2014 13:04:49 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:04:49 http] app->run: Running application hooks (after)
+[29-06-2014 13:04:49 http] app->run: End
+[29-06-2014 13:04:49 http] Loader: Runtime duration: 0.406 seconds
+[29-06-2014 13:04:49 http] :===================== END =====================: 
+[29-06-2014 10:04:49 http] :==================== START ====================: 
+[29-06-2014 10:04:49 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:49 http] Loader: Loading app instance
+[29-06-2014 10:04:49 http] app::instance: Start
+[29-06-2014 10:04:49 http] :==================== START ====================: 
+[29-06-2014 10:04:49 http] :==================== START ====================: 
+[29-06-2014 10:04:49 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:49 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:49 http] Loader: Loading app instance
+[29-06-2014 10:04:49 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:49 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:49 http] app::instance: Start
+[29-06-2014 10:04:49 http] :==================== START ====================: 
+[29-06-2014 10:04:49 http] Loader: Loading app instance
+[29-06-2014 10:04:49 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:49 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:49 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:04:49 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:49 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:49 http] app::instance: Start
+[29-06-2014 10:04:49 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:49 http] app::instance: Cleaning URL
+[29-06-2014 10:04:49 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:49 http] Loader: Loading app instance
+[29-06-2014 10:04:49 http] app::instance: Cleaning URL
+[29-06-2014 10:04:49 http] app::instance: Start
+[29-06-2014 10:04:49 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:50 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:50 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:50 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:50 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:50 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:50 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:50 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:04:50 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:50 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:50 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:50 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:50 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:50 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:50 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:50 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:04:50 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:50 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:04:50 http] app::instance: Cleaning URL
+[29-06-2014 10:04:50 http] url_lib->init: Detected action - "js" 
+end/default/images/user/small/objects.png" 
+[29-06-2014 10:04:50 http] app::instance: Cleaning URL
+[29-06-2014 10:04:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:50 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:04:50 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:04:50 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:50 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 13:04:50 http] app::instance: Loaded "language" object
+[29-06-2014 10:04:50 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:04:50 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:50 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:04:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:50 http] app::instance: End
+[29-06-2014 10:04:50 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:04:50 http] app::instance: Loaded "language" object
+"application" not detected
+[29-06-2014 13:04:50 http] app->run: Start
+[29-06-2014 10:04:50 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:50 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:50 http] app::instance: End
+[29-06-2014 13:04:50 http] app->run: Running application hooks (before)
+[29-06-2014 10:04:50 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:50 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:04:50 http] app->run: Start
+[29-06-2014 10:04:50 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:04:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:04:50 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 13:04:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:04:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:50 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:50 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:50 http] app::instance: End
+[29-06-2014 13:04:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:50 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:50 http] app->run: Start
+[29-06-2014 13:04:50 http] app::instance: End
+[29-06-2014 13:04:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:50 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:04:50 http] app->run: Start
+[29-06-2014 13:04:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:04:50 http] :==================== START ====================: 
+[29-06-2014 13:04:50 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:50 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 13:04:50 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:04:50 http] Loader: Loading app instance
+[29-06-2014 10:04:50 http] app::instance: Start
+[29-06-2014 10:04:50 http] app::instance: Loaded "config" object
+[29-06-2014 10:04:50 http] app::instance: Loaded "log" object
+[29-06-2014 10:04:50 http] app::instance: Running in HTTP mode
+[29-06-2014 10:04:50 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:04:50 http] app::instance: Cleaning URL
+[29-06-2014 10:04:50 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:04:50 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:04:50 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:04:50 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:04:50 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:04:50 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:04:50 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:04:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:04:50 http] app::instance: Loaded "language" object
+[29-06-2014 13:04:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:04:50 http] app::instance: End
+[29-06-2014 13:04:50 http] app->run: Start
+[29-06-2014 13:04:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:04:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:04:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:04:50 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:05:03 http] :==================== START ====================: 
+[29-06-2014 10:05:03 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:03 http] Loader: Loading app instance
+[29-06-2014 10:05:03 http] app::instance: Start
+[29-06-2014 10:05:03 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:03 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:03 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:03 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:03 http] app::instance: Cleaning URL
+[29-06-2014 10:05:03 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/edit_checklist/id/1/"
+[29-06-2014 10:05:03 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:05:03 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:05:03 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:05:03 http] url_lib->init: Detected action - "edit_checklist" 
+[29-06-2014 10:05:03 http] url_lib->init: Set template - "sysadmin.edit_checklist" 
+[29-06-2014 10:05:03 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:05:03 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:03 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:03 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:03 http] app::instance: End
+[29-06-2014 13:05:03 http] app->run: Start
+[29-06-2014 13:05:03 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:03 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:03 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:03 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:05:03 http] app->run: Call addon's action - "sysadmin->action_ax_edit_checklist"
+[29-06-2014 13:05:03 http] sysadmin_addon->load_view: "checklist/edit_checklist" from application path with params - ""
+[29-06-2014 13:05:03 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:05:03 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:05:03 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:05:03 http] view->run: End for addon/module - "sysadmin". File - "edit_checklist.view.php".
+[29-06-2014 13:05:03 http] sysadmin_addon->load_template: Start "checklist/edit_checklist"
+[29-06-2014 13:05:03 http] sysadmin_addon->load_template: End with size: - 1672 bytes.
+[29-06-2014 13:05:03 http] template_lib->interpret: Start
+[29-06-2014 13:05:03 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->edit_checklist(1, ) .
+[29-06-2014 13:05:03 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:05:03 http] app->output: Running hooks before output
+[29-06-2014 13:05:03 http] app->output: Output compressed content
+[29-06-2014 13:05:03 http] app->output: Running hooks after output
+[29-06-2014 13:05:03 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:05:03 http] app->run: Running application hooks (after)
+[29-06-2014 13:05:03 http] app->run: End
+[29-06-2014 13:05:03 http] Loader: Runtime duration: 0.383 seconds
+[29-06-2014 13:05:03 http] :===================== END =====================: 
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:07 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:07 http] app::instance: Cleaning URL
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklists"
+[29-06-2014 10:05:07 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:05:07 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:05:07 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "checklists" 
+[29-06-2014 10:05:07 http] url_lib->init: Set template - "sysadmin.checklists" 
+[29-06-2014 10:05:07 http] url_lib->init: Params not detected 
+[29-06-2014 10:05:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:07 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:07 http] app::instance: End
+[29-06-2014 13:05:07 http] app->run: Start
+[29-06-2014 13:05:07 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:07 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:07 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:05:07 http] app->run: Call addon's action - "sysadmin->action_checklists"
+[29-06-2014 13:05:07 http] sysadmin_addon->load_view: "checklist/checklists" from application path with params - ""
+[29-06-2014 13:05:07 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:05:07 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:05:07 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:05:07 http] view->run: End for addon/module - "sysadmin". File - "checklists.view.php".
+[29-06-2014 13:05:07 http] sysadmin_addon->load_template: Start "checklist/checklists"
+[29-06-2014 13:05:07 http] sysadmin_addon->load_template: End with size: - 1876 bytes.
+[29-06-2014 13:05:07 http] template_lib->interpret: Start
+[29-06-2014 13:05:07 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:05:07 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:05:07 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:05:07 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:05:07 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:05:07 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:05:07 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:05:07 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklists() .
+[29-06-2014 13:05:07 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:05:07 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:05:07 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:05:07 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:05:07 http] app->output: Running hooks before output
+[29-06-2014 13:05:07 http] app->output: Output compressed content
+[29-06-2014 13:05:07 http] app->output: Running hooks after output
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:05:07 http] app->run: Running application hooks (after)
+[29-06-2014 13:05:07 http] app->run: End
+[29-06-2014 13:05:07 http] Loader: Runtime duration: 0.373 seconds
+[29-06-2014 13:05:07 http] :===================== END =====================: 
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:07 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:07 http] app::instance: Cleaning URL
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:05:07 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:07 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:05:07 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:05:07 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:05:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:07 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:07 http] app::instance: End
+[29-06-2014 13:05:07 http] app->run: Start
+[29-06-2014 13:05:07 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:07 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:07 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:07 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:05:07 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:07 http] app::instance: Cleaning URL
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:05:07 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:05:07 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:05:07 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:05:07 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:05:07 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:05:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:07 http] app::instance: Loaded "language" object
+[29-06-2014 10:05:07 http] :==================== START ====================: 
+[29-06-2014 13:05:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:05:07 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:07 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:05:07 http] app->run: Start
+[29-06-2014 10:05:07 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 13:05:07 http] app->run: Loaded "hooks" object
+by word "application" not detected
+[29-06-2014 10:05:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:05:07 http] Loader: Loading app instance
+[29-06-2014 10:05:07 http] app::instance: Start
+[29-06-2014 10:05:07 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:05:07 http] app->run: Running application hooks (before)
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:05:07 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:05:07 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:05:07 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:05:07 http] app::instance: Loaded "config" object
+[29-06-2014 13:05:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:07 http] app::instance: End
+[29-06-2014 13:05:07 http] app->run: Start
+[29-06-2014 10:05:07 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:07 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:05:07 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:07 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:07 http] app::instance: Loaded "language" object
+[29-06-2014 10:05:07 http] app::instance: Loaded "log" object
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:05:07 http] app::instance: Running in HTTP mode
+[29-06-2014 13:05:07 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:05:07 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:05:07 http] app::instance: End
+[29-06-2014 13:05:07 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:05:07 http] app->run: Start
+[29-06-2014 10:05:07 http] app::instance: Cleaning URL
+[29-06-2014 13:05:07 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:07 http] app->run: Running application hooks (before)
+[29-06-2014 10:05:07 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 13:05:07 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:05:07 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:07 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:05:07 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:05:07 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:05:07 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:05:08 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:05:08 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 10:05:08 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:08 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:08 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:08 http] app::instance: End
+[29-06-2014 13:05:08 http] app->run: Start
+[29-06-2014 13:05:08 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:08 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:08 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:08 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:05:13 http] :==================== START ====================: 
+[29-06-2014 10:05:13 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:13 http] Loader: Loading app instance
+[29-06-2014 10:05:13 http] app::instance: Start
+[29-06-2014 10:05:13 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:13 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:13 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:13 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:13 http] app::instance: Cleaning URL
+[29-06-2014 10:05:13 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/edit_checklist_detail/checklist_detail_id/30/id/1/"
+[29-06-2014 10:05:13 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:05:13 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:05:13 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:05:13 http] url_lib->init: Detected action - "edit_checklist_detail" 
+[29-06-2014 10:05:13 http] url_lib->init: Set template - "sysadmin.edit_checklist_detail" 
+[29-06-2014 10:05:13 http] url_lib->init: Detected params - "checklist_detail_id/30/id/1/" 
+[29-06-2014 10:05:13 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:13 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:13 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:13 http] app::instance: End
+[29-06-2014 13:05:13 http] app->run: Start
+[29-06-2014 13:05:13 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:13 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:13 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:13 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:05:13 http] app->run: Call addon's action - "sysadmin->action_ax_edit_checklist_detail"
+[29-06-2014 13:05:13 http] sysadmin_addon->load_view: "checklist_detail/edit_checklist_detail" from application path with params - ""
+[29-06-2014 13:05:13 http] view->run: End for addon/module - "sysadmin". File - "edit_checklist_detail.view.php".
+[29-06-2014 13:05:13 http] sysadmin_addon->load_template: Start "checklist_detail/edit_checklist_detail"
+[29-06-2014 13:05:13 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:05:13 http] template_lib->interpret: Start
+[29-06-2014 13:05:13 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->edit_checklist_detail(30, 1, ) .
+[29-06-2014 13:05:13 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:05:13 http] app->output: Running hooks before output
+[29-06-2014 13:05:13 http] app->output: Output compressed content
+[29-06-2014 13:05:13 http] app->output: Running hooks after output
+[29-06-2014 13:05:13 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:05:13 http] app->run: Running application hooks (after)
+[29-06-2014 13:05:13 http] app->run: End
+[29-06-2014 13:05:13 http] Loader: Runtime duration: 0.436 seconds
+[29-06-2014 13:05:13 http] :===================== END =====================: 
+[29-06-2014 10:05:18 http] :==================== START ====================: 
+[29-06-2014 10:05:18 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:18 http] Loader: Loading app instance
+[29-06-2014 10:05:18 http] app::instance: Start
+[29-06-2014 10:05:18 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:18 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:18 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:18 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:18 http] app::instance: Cleaning URL
+[29-06-2014 10:05:18 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:05:18 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:05:18 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:05:18 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:05:18 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:05:18 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:05:18 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:05:18 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:18 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:18 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:18 http] app::instance: End
+[29-06-2014 13:05:18 http] app->run: Start
+[29-06-2014 13:05:18 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:18 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:18 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:18 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:05:18 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:05:18 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:05:18 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:05:18 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:05:18 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:05:18 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:05:18 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:05:18 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:05:18 http] template_lib->interpret: Start
+[29-06-2014 13:05:18 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:05:18 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:05:18 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:05:18 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:05:18 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:05:18 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:05:18 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:05:18 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:05:18 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:05:18 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:05:18 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:05:18 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:05:18 http] app->output: Running hooks before output
+[29-06-2014 13:05:18 http] app->output: Output compressed content
+[29-06-2014 13:05:18 http] app->output: Running hooks after output
+[29-06-2014 13:05:18 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:05:19 http] app->run: Running application hooks (after)
+[29-06-2014 13:05:19 http] app->run: End
+[29-06-2014 13:05:19 http] Loader: Runtime duration: 0.349 seconds
+[29-06-2014 13:05:19 http] :===================== END =====================: 
+[29-06-2014 10:05:19 http] :==================== START ====================: 
+[29-06-2014 10:05:19 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:19 http] :==================== START ====================: 
+[29-06-2014 10:05:19 http] Loader: Loading app instance
+[29-06-2014 10:05:19 http] :==================== START ====================: 
+[29-06-2014 10:05:19 http] app::instance: Start
+[29-06-2014 10:05:19 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:19 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:19 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:19 http] Loader: Loading app instance
+[29-06-2014 10:05:19 http] Loader: Loading app instance
+[29-06-2014 10:05:19 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:19 http] app::instance: Start
+[29-06-2014 10:05:19 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:19 http] app::instance: Start
+[29-06-2014 10:05:19 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:19 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:19 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:19 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:19 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:19 http] app::instance: Cleaning URL
+[29-06-2014 10:05:19 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:19 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:19 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:19 http] :==================== START ====================: 
+[29-06-2014 10:05:19 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:19 http] app::instance: Cleaning URL
+[29-06-2014 10:05:19 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:05:19 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:05:19 http] app::instance: Cleaning URL
+[29-06-2014 10:05:19 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:19 http] Loader: Loading app instance
+[29-06-2014 10:05:19 http] app::instance: Start
+[29-06-2014 10:05:19 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:05:19 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:05:19 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:19 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:05:19 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:05:19 http] app::instance: Loaded "config" object
+[29-06-2014 10:05:19 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:05:19 http] app::instance: Loaded "log" object
+[29-06-2014 10:05:19 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:05:19 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:05:19 http] app::instance: Running in HTTP mode
+[29-06-2014 10:05:19 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:05:19 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:05:19 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected action - "themes" 
+otstrap-tags.min_hy.js" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:05:19 http] app::instance: Cleaning URL
+[29-06-2014 10:05:19 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:05:19 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:05:19 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:05:19 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 13:05:19 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:19 http] app::instance: Loaded "language" object
+[29-06-2014 10:05:19 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:05:19 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 13:05:19 http] app::instance: Loaded "language" object
+[29-06-2014 10:05:19 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:05:19 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:19 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:19 http] app::instance: End
+[29-06-2014 13:05:19 http] app::instance: End
+[29-06-2014 13:05:19 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:19 http] app->run: Start
+asing: Aliasing by word "application" not detected
+[29-06-2014 13:05:19 http] app::instance: End
+[29-06-2014 13:05:19 http] app->run: Start
+etected id_addon - "application" 
+[29-06-2014 13:05:19 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:19 http] app->run: Loaded "hooks" object
+[29-06-2014 10:05:19 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:05:19 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:19 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:19 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:19 http] app->run: Running application hooks (before)
+[29-06-2014 10:05:19 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:05:19 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:05:19 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 13:05:19 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:19 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:19 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:05:19 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:05:19 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:05:19 http] app::instance: Loaded "language" object
+[29-06-2014 13:05:19 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:05:19 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:05:19 http] app::instance: End
+[29-06-2014 13:05:19 http] app->run: Start
+[29-06-2014 13:05:19 http] app->run: Loaded "hooks" object
+[29-06-2014 13:05:19 http] app->run: Running application hooks (before)
+[29-06-2014 13:05:19 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:05:19 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:13:16 http] :==================== START ====================: 
+[29-06-2014 10:13:16 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:16 http] Loader: Loading app instance
+[29-06-2014 10:13:16 http] app::instance: Start
+[29-06-2014 10:13:16 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:16 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:16 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:16 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:16 http] app::instance: Cleaning URL
+[29-06-2014 10:13:16 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/edit_checklist_detail/checklist_detail_id/32/id/1/"
+[29-06-2014 10:13:16 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:13:16 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:13:16 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:13:16 http] url_lib->init: Detected action - "edit_checklist_detail" 
+[29-06-2014 10:13:16 http] url_lib->init: Set template - "sysadmin.edit_checklist_detail" 
+[29-06-2014 10:13:16 http] url_lib->init: Detected params - "checklist_detail_id/32/id/1/" 
+[29-06-2014 10:13:16 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:13:16 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:16 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:16 http] app::instance: End
+[29-06-2014 13:13:16 http] app->run: Start
+[29-06-2014 13:13:16 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:16 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:16 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:16 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:13:16 http] app->run: Call addon's action - "sysadmin->action_ax_edit_checklist_detail"
+[29-06-2014 13:13:16 http] sysadmin_addon->load_view: "checklist_detail/edit_checklist_detail" from application path with params - ""
+[29-06-2014 13:13:16 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:13:16 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:13:16 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:13:16 http] view->run: End for addon/module - "sysadmin". File - "edit_checklist_detail.view.php".
+[29-06-2014 13:13:16 http] sysadmin_addon->load_template: Start "checklist_detail/edit_checklist_detail"
+[29-06-2014 13:13:16 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:13:16 http] template_lib->interpret: Start
+[29-06-2014 13:13:16 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->edit_checklist_detail(32, 1, ) .
+[29-06-2014 13:13:16 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:13:16 http] app->output: Running hooks before output
+[29-06-2014 13:13:16 http] app->output: Output compressed content
+[29-06-2014 13:13:16 http] app->output: Running hooks after output
+[29-06-2014 13:13:16 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:13:16 http] app->run: Running application hooks (after)
+[29-06-2014 13:13:16 http] app->run: End
+[29-06-2014 13:13:16 http] Loader: Runtime duration: 0.372 seconds
+[29-06-2014 13:13:16 http] :===================== END =====================: 
+[29-06-2014 10:13:50 http] :==================== START ====================: 
+[29-06-2014 10:13:50 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:50 http] Loader: Loading app instance
+[29-06-2014 10:13:50 http] app::instance: Start
+[29-06-2014 10:13:50 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:50 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:50 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:50 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:50 http] app::instance: Cleaning URL
+[29-06-2014 10:13:50 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/editchecklist_detail/"
+[29-06-2014 10:13:50 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:13:50 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:13:50 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:13:50 http] url_lib->init: Detected action - "editchecklist_detail" 
+[29-06-2014 10:13:50 http] url_lib->init: Set template - "sysadmin.editchecklist_detail" 
+[29-06-2014 10:13:50 http] url_lib->init: Params not detected 
+[29-06-2014 10:13:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:13:50 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:50 http] app::instance: End
+[29-06-2014 13:13:50 http] app->run: Start
+[29-06-2014 13:13:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:50 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:13:50 http] app->run: Call addon's action - "sysadmin->action_ax_editchecklist_detail"
+[29-06-2014 13:13:50 http] sysadmin_addon->load_template: There are no template file "sysadmin.editchecklist_detail" to load.
+[29-06-2014 13:13:50 http] app->run: Template file "sysadmin.editchecklist_detail" not detected
+[29-06-2014 13:13:50 http] app->output: Running hooks before output
+[29-06-2014 13:13:50 http] app->output: Output compressed content
+[29-06-2014 13:13:50 http] app->output: Running hooks after output
+[29-06-2014 13:13:50 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:13:50 http] app->run: Running application hooks (after)
+[29-06-2014 13:13:50 http] app->run: End
+[29-06-2014 13:13:50 http] Loader: Runtime duration: 0.187 seconds
+[29-06-2014 13:13:50 http] :===================== END =====================: 
+[29-06-2014 10:13:50 http] :==================== START ====================: 
+[29-06-2014 10:13:50 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:50 http] Loader: Loading app instance
+[29-06-2014 10:13:50 http] app::instance: Start
+[29-06-2014 10:13:50 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:50 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:50 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:50 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:50 http] app::instance: Cleaning URL
+[29-06-2014 10:13:50 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:13:50 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:13:50 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:13:50 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:13:50 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:13:50 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:13:50 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:13:50 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:13:50 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:50 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:50 http] app::instance: End
+[29-06-2014 13:13:50 http] app->run: Start
+[29-06-2014 13:13:50 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:50 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:50 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:50 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:13:50 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:13:50 http] sysadmin_addon->load_view: "checklist_detail/checklist_details" from application path with params - ""
+[29-06-2014 13:13:50 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:13:50 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:13:50 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:13:50 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:13:50 http] sysadmin_addon->load_template: Start "checklist_detail/checklist_details"
+[29-06-2014 13:13:50 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:13:50 http] template_lib->interpret: Start
+[29-06-2014 13:13:50 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:13:50 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:13:50 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:13:50 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:13:51 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:13:51 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:13:51 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:13:51 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:13:51 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:13:51 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:13:51 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:13:51 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:13:51 http] app->output: Running hooks before output
+[29-06-2014 13:13:51 http] app->output: Output compressed content
+[29-06-2014 13:13:51 http] app->output: Running hooks after output
+[29-06-2014 13:13:51 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:13:51 http] app->run: Running application hooks (after)
+[29-06-2014 13:13:51 http] app->run: End
+[29-06-2014 13:13:51 http] Loader: Runtime duration: 0.299 seconds
+[29-06-2014 13:13:51 http] :===================== END =====================: 
+[29-06-2014 10:13:51 http] :==================== START ====================: 
+[29-06-2014 10:13:51 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:51 http] :==================== START ====================: 
+[29-06-2014 10:13:51 http] :==================== START ====================: 
+[29-06-2014 10:13:51 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:51 http] Loader: Loading app instance
+[29-06-2014 10:13:51 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:51 http] app::instance: Start
+[29-06-2014 10:13:51 http] :==================== START ====================: 
+[29-06-2014 10:13:51 http] Loader: Loading app instance
+[29-06-2014 10:13:51 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:13:51 http] Loader: Loading app instance
+[29-06-2014 10:13:51 http] app::instance: Start
+[29-06-2014 10:13:51 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:51 http] app::instance: Start
+[29-06-2014 10:13:51 http] Loader: Loading app instance
+[29-06-2014 10:13:51 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:51 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:51 http] app::instance: Start
+[29-06-2014 10:13:51 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:51 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:51 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:51 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:51 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:51 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:51 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:51 http] app::instance: Cleaning URL
+[29-06-2014 10:13:51 http] app::instance: Loaded "config" object
+[29-06-2014 10:13:51 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:51 http] app::instance: Loaded "log" object
+[29-06-2014 10:13:51 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:51 http] app::instance: Running in HTTP mode
+[29-06-2014 10:13:51 http] app::instance: Cleaning URL
+[29-06-2014 10:13:51 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:13:51 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:13:51 http] app::instance: Cleaning URL
+anguage prefix - "hy" 
+[29-06-2014 10:13:51 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:13:51 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:13:51 http] app::instance: Cleaning URL
+[29-06-2014 10:13:51 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:13:51 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:13:51 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:13:51 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:13:51 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:13:51 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:13:51 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:13:51 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:13:51 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:13:51 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:13:51 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:13:51 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:13:51 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:13:51 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:13:51 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:13:51 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:13:51 http] app::instance: Loaded "language" object
+[29-06-2014 10:13:51 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:13:51 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:13:51 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:13:51 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:13:51 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:51 http] app::instance: End
+[29-06-2014 10:13:51 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:13:51 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:13:51 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:51 http] app->run: Start
+[29-06-2014 10:13:51 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:13:51 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 13:13:51 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:13:51 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:13:51 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:13:51 http] app::instance: End
+[29-06-2014 13:13:51 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:51 http] app->run: Start
+[29-06-2014 13:13:51 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:51 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:51 http] app::instance: Loaded "language" object
+[29-06-2014 13:13:51 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:51 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:51 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:51 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:51 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:13:51 http] app::instance: End
+[29-06-2014 13:13:51 http] app::instance: End
+[29-06-2014 13:13:51 http] app->run: Start
+[29-06-2014 13:13:51 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:51 http] app->run: Start
+[29-06-2014 13:13:51 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:51 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:13:51 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:51 http] app->run: Loaded "hooks" object
+[29-06-2014 13:13:51 http] app->run: Running application hooks (before)
+[29-06-2014 13:13:51 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:13:51 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:51 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:13:51 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:13:51 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:38 http] :==================== START ====================: 
+[29-06-2014 10:17:38 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 10:17:39 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:17:39 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:17:39 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:17:39 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:17:39 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:39 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:39 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:17:39 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:17:39 http] sysadmin_addon->load_view: "checklist/checklist_details" from application path with params - ""
+[29-06-2014 13:17:39 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:17:39 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:17:39 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:17:39 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:17:39 http] sysadmin_addon->load_template: Start "checklist/checklist_details"
+[29-06-2014 13:17:39 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:17:39 http] template_lib->interpret: Start
+[29-06-2014 13:17:39 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:17:39 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:17:39 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:17:39 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:17:39 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:17:39 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:17:39 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:17:39 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:17:39 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:17:39 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:17:39 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:17:39 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:17:39 http] app->output: Running hooks before output
+[29-06-2014 13:17:39 http] app->output: Output compressed content
+[29-06-2014 13:17:39 http] app->output: Running hooks after output
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:17:39 http] app->run: Running application hooks (after)
+[29-06-2014 13:17:39 http] app->run: End
+[29-06-2014 13:17:39 http] Loader: Runtime duration: 0.347 seconds
+[29-06-2014 13:17:39 http] :===================== END =====================: 
+[29-06-2014 10:17:39 http] :==================== START ====================: 
+[29-06-2014 10:17:39 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 10:17:39 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:17:39 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:39 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:17:39 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:17:39 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:39 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:39 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:39 http] :==================== START ====================: 
+[29-06-2014 10:17:39 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:39 http] :==================== START ====================: 
+[29-06-2014 10:17:39 http] :==================== START ====================: 
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:39 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 10:17:39 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:17:39 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:17:39 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:39 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:17:39 http] :==================== START ====================: 
+[29-06-2014 10:17:39 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:39 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:39 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:39 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "themes" 
+tion" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:39 http] Loader: Loading app instance
+[29-06-2014 10:17:39 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:39 http] app::instance: Start
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:39 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:39 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:39 http] app::instance: Loaded "log" object
+[29-06-2014 13:17:39 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:39 http] app::instance: Loaded "language" object
+[29-06-2014 10:17:39 http] app::instance: Running in HTTP mode
+ect
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 10:17:39 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 10:17:39 http] app::instance: Cleaning URL
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+ - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 10:17:39 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:17:39 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:17:39 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:39 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:17:39 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:17:39 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:39 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:39 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:39 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 10:17:39 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:39 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:39 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:39 http] app::instance: End
+[29-06-2014 13:17:39 http] app->run: Start
+[29-06-2014 13:17:39 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:39 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:39 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:39 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:42 http] :==================== START ====================: 
+[29-06-2014 10:17:42 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:42 http] Loader: Loading app instance
+[29-06-2014 10:17:42 http] app::instance: Start
+[29-06-2014 10:17:42 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:42 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:42 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:42 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:42 http] app::instance: Cleaning URL
+[29-06-2014 10:17:42 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/add_checklist_detail/id/1/"
+[29-06-2014 10:17:42 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:17:42 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:17:42 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:17:42 http] url_lib->init: Detected action - "add_checklist_detail" 
+[29-06-2014 10:17:42 http] url_lib->init: Set template - "sysadmin.add_checklist_detail" 
+[29-06-2014 10:17:42 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:17:42 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:42 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:42 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:42 http] app::instance: End
+[29-06-2014 13:17:42 http] app->run: Start
+[29-06-2014 13:17:42 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:42 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:42 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:42 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:17:42 http] app->run: Call addon's action - "sysadmin->action_ax_add_checklist_detail"
+[29-06-2014 13:17:42 http] sysadmin_addon->load_view: "checklist/add_checklist_detail" from application path with params - ""
+[29-06-2014 13:17:42 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:17:42 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:17:42 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:17:42 http] view->run: End for addon/module - "sysadmin". File - "add_checklist_detail.view.php".
+[29-06-2014 13:17:42 http] sysadmin_addon->load_template: Start "checklist/add_checklist_detail"
+[29-06-2014 13:17:42 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:17:42 http] template_lib->interpret: Start
+[29-06-2014 13:17:43 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->add_checklist_detail(1, ) .
+[29-06-2014 13:17:43 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:17:43 http] app->output: Running hooks before output
+[29-06-2014 13:17:43 http] app->output: Output compressed content
+[29-06-2014 13:17:43 http] app->output: Running hooks after output
+[29-06-2014 13:17:43 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:17:43 http] app->run: Running application hooks (after)
+[29-06-2014 13:17:43 http] app->run: End
+[29-06-2014 13:17:43 http] Loader: Runtime duration: 0.322 seconds
+[29-06-2014 13:17:43 http] :===================== END =====================: 
+[29-06-2014 10:17:46 http] :==================== START ====================: 
+[29-06-2014 10:17:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:46 http] Loader: Loading app instance
+[29-06-2014 10:17:46 http] app::instance: Start
+[29-06-2014 10:17:46 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:46 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:46 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:46 http] app::instance: Cleaning URL
+[29-06-2014 10:17:46 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:17:46 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:17:46 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:17:46 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:17:46 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:17:46 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:17:46 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:17:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:46 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:46 http] app::instance: End
+[29-06-2014 13:17:46 http] app->run: Start
+[29-06-2014 13:17:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:46 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:46 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:17:46 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:17:46 http] sysadmin_addon->load_view: "checklist/checklist_details" from application path with params - ""
+[29-06-2014 13:17:46 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:17:46 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:17:46 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:17:46 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:17:46 http] sysadmin_addon->load_template: Start "checklist/checklist_details"
+[29-06-2014 13:17:46 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:17:46 http] template_lib->interpret: Start
+[29-06-2014 13:17:46 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:17:46 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:17:46 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:17:46 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:17:46 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:17:46 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:17:46 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:17:46 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:17:46 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:17:46 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:17:46 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:17:46 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:17:46 http] app->output: Running hooks before output
+[29-06-2014 13:17:46 http] app->output: Output compressed content
+[29-06-2014 13:17:46 http] app->output: Running hooks after output
+[29-06-2014 13:17:46 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:17:46 http] app->run: Running application hooks (after)
+[29-06-2014 13:17:46 http] app->run: End
+[29-06-2014 13:17:46 http] Loader: Runtime duration: 0.307 seconds
+[29-06-2014 13:17:46 http] :===================== END =====================: 
+[29-06-2014 10:17:46 http] :==================== START ====================: 
+[29-06-2014 10:17:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:46 http] Loader: Loading app instance
+[29-06-2014 10:17:46 http] app::instance: Start
+[29-06-2014 10:17:46 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:46 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:46 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:46 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:46 http] app::instance: Cleaning URL
+[29-06-2014 10:17:46 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:17:46 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:46 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:17:46 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:17:46 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:17:46 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:17:46 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:17:46 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:46 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:46 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:46 http] app::instance: End
+[29-06-2014 13:17:46 http] app->run: Start
+[29-06-2014 13:17:46 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:46 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:46 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:46 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:46 http] :==================== START ====================: 
+[29-06-2014 10:17:46 http] :==================== START ====================: 
+[29-06-2014 10:17:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:46 http] :==================== START ====================: 
+[29-06-2014 10:17:46 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:46 http] Loader: Loading app instance
+[29-06-2014 10:17:46 http] Loader: Loading app instance
+[29-06-2014 10:17:47 http] app::instance: Start
+[29-06-2014 10:17:47 http] app::instance: Start
+[29-06-2014 10:17:47 http] Loader: Loading app instance
+[29-06-2014 10:17:47 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:47 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:47 http] app::instance: Start
+[29-06-2014 10:17:47 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:47 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:47 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:47 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:47 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:47 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:47 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:47 http] app::instance: Cleaning URL
+[29-06-2014 10:17:47 http] app::instance: Cleaning URL
+[29-06-2014 10:17:47 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:47 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:47 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:17:47 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:47 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:47 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:47 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:47 http] app::instance: Cleaning URL
+ddon - "application" 
+on" not detected
+[29-06-2014 10:17:47 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:47 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 10:17:47 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:17:47 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:47 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:47 http] app::instance: Loaded "language" object
+[29-06-2014 10:17:47 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 13:17:47 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:17:47 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:47 http] :==================[29-06-2014 10:17:47 http] url_lib->init: Detected id_addon - "application" 
+st/language/" 
+[29-06-2014 13:17:47 http] app->run: Start
+[29-06-2014 10:17:47 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 13:17:47 http] app->run: Loaded "hooks" object
+[29-06-2014 10:17:47 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:17:47 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:47 http] app::instance: Loaded "language" object
+[29-06-2014 10:17:47 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:47 http] Loader: Loading app instance
+[29-06-2014 13:17:47 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:47 http] app::instance: End
+[29-06-2014 10:17:47 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:17:47 http] app::instance: Start
+[29-06-2014 13:17:47 http] app->run: Start
+[29-06-2014 10:17:47 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:47 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:47 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:47 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:47 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:47 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:47 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:17:47 http] app::instance: Loaded "config" object
+[29-06-2014 13:17:47 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:47 http] app::instance: Loaded "log" object
+[29-06-2014 13:17:47 http] app::instance: End
+[29-06-2014 13:17:47 http] app->run: Start
+[29-06-2014 10:17:47 http] app::instance: Running in HTTP mode
+[29-06-2014 13:17:47 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:47 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:17:47 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:47 http] app->run: Running application hooks (before)
+[29-06-2014 10:17:47 http] app::instance: Cleaning URL
+[29-06-2014 13:17:47 http] app->run: Running HTTP hooks (before)
+[29-06-2014 10:17:47 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 10:17:47 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:17:47 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:47 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:47 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:47 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 10:17:47 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:47 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:47 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:47 http] app::instance: End
+[29-06-2014 13:17:47 http] app->run: Start
+[29-06-2014 13:17:47 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:47 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:47 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:47 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:47 http] :==================== START ====================: 
+[29-06-2014 10:17:47 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:47 http] Loader: Loading app instance
+[29-06-2014 10:17:47 http] app::instance: Start
+[29-06-2014 10:17:47 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:47 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:47 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:47 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:47 http] app::instance: Cleaning URL
+[29-06-2014 10:17:47 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/edit_checklist_detail/checklist_detail_id/30/id/1/"
+[29-06-2014 10:17:47 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:17:47 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:17:47 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected action - "edit_checklist_detail" 
+[29-06-2014 10:17:47 http] url_lib->init: Set template - "sysadmin.edit_checklist_detail" 
+[29-06-2014 10:17:47 http] url_lib->init: Detected params - "checklist_detail_id/30/id/1/" 
+[29-06-2014 10:17:47 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:47 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:48 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:48 http] app::instance: End
+[29-06-2014 13:17:48 http] app->run: Start
+[29-06-2014 13:17:48 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:48 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:48 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:48 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:17:48 http] app->run: Call addon's action - "sysadmin->action_ax_edit_checklist_detail"
+[29-06-2014 13:17:48 http] sysadmin_addon->load_view: "checklist/edit_checklist_detail" from application path with params - ""
+[29-06-2014 13:17:48 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:17:48 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:17:48 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:17:48 http] view->run: End for addon/module - "sysadmin". File - "edit_checklist_detail.view.php".
+[29-06-2014 13:17:48 http] sysadmin_addon->load_template: Start "checklist/edit_checklist_detail"
+[29-06-2014 13:17:48 http] sysadmin_addon->load_template: End with size: - 1614 bytes.
+[29-06-2014 13:17:48 http] template_lib->interpret: Start
+[29-06-2014 13:17:48 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->edit_checklist_detail(30, 1, ) .
+[29-06-2014 13:17:48 http] template_lib->interpret: End with running - 0 widgets.
+[29-06-2014 13:17:48 http] app->output: Running hooks before output
+[29-06-2014 13:17:48 http] app->output: Output compressed content
+[29-06-2014 13:17:48 http] app->output: Running hooks after output
+[29-06-2014 13:17:48 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:17:48 http] app->run: Running application hooks (after)
+[29-06-2014 13:17:48 http] app->run: End
+[29-06-2014 13:17:48 http] Loader: Runtime duration: 0.353 seconds
+[29-06-2014 13:17:48 http] :===================== END =====================: 
+[29-06-2014 10:17:55 http] :==================== START ====================: 
+[29-06-2014 10:17:55 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:55 http] Loader: Loading app instance
+[29-06-2014 10:17:55 http] app::instance: Start
+[29-06-2014 10:17:55 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:55 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:55 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:55 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:55 http] app::instance: Cleaning URL
+[29-06-2014 10:17:55 http] url_lib->init: Start with query string - "tokernel_params=hy/sysadmin/checklist_details/id/1/"
+[29-06-2014 10:17:55 http] url_lib->init: Detected language prefix - "hy" 
+[29-06-2014 10:17:55 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[29-06-2014 10:17:55 http] url_lib->init: Detected id_addon - "sysadmin" 
+[29-06-2014 10:17:55 http] url_lib->init: Detected action - "checklist_details" 
+[29-06-2014 10:17:55 http] url_lib->init: Set template - "sysadmin.checklist_details" 
+[29-06-2014 10:17:55 http] url_lib->init: Detected params - "id/1/" 
+[29-06-2014 10:17:55 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:55 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:55 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:55 http] app::instance: End
+[29-06-2014 13:17:55 http] app->run: Start
+[29-06-2014 13:17:55 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:55 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:55 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:55 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[29-06-2014 13:17:55 http] app->run: Call addon's action - "sysadmin->action_checklist_details"
+[29-06-2014 13:17:55 http] sysadmin_addon->load_view: "checklist/checklist_details" from application path with params - ""
+[29-06-2014 13:17:55 http] addons_lib->load: "sys" from app path  with params - ""
+[29-06-2014 13:17:55 http] sys_addon->load_view: "get_title" from application path with params - ""
+[29-06-2014 13:17:55 http] view->run: End for addon/module - "sys". File - "get_title.view.php".
+[29-06-2014 13:17:55 http] view->run: End for addon/module - "sysadmin". File - "checklist_details.view.php".
+[29-06-2014 13:17:55 http] sysadmin_addon->load_template: Start "checklist/checklist_details"
+[29-06-2014 13:17:55 http] sysadmin_addon->load_template: End with size: - 1902 bytes.
+[29-06-2014 13:17:55 http] template_lib->interpret: Start
+[29-06-2014 13:17:55 http] template_lib->interpret: Run widget - "user->head_menu" with params "".
+[29-06-2014 13:17:55 http] addons_lib->load: "user" from app path  with params - ""
+[29-06-2014 13:17:55 http] user_addon->load_view: "head_menu" from application path with params - ""
+[29-06-2014 13:17:55 http] view->run: End for addon/module - "user". File - "head_menu.view.php".
+[29-06-2014 13:17:55 http] template_lib->interpret: Run widget - "user->print_menu" with params "".
+[29-06-2014 13:17:55 http] user_addon->load_view: "menu" from application path with params - ""
+[29-06-2014 13:17:56 http] view->run: End for addon/module - "user". File - "menu.view.php".
+[29-06-2014 13:17:56 http] template_lib->interpret: Appending (main) addon result of __THIS__ sysadmin->checklist_details(1, ) .
+[29-06-2014 13:17:56 http] template_lib->interpret: Run widget - "user->footer" with params "".
+[29-06-2014 13:17:56 http] user_addon->load_view: "footer" from application path with params - ""
+[29-06-2014 13:17:56 http] view->run: End for addon/module - "user". File - "footer.view.php".
+[29-06-2014 13:17:56 http] template_lib->interpret: End with running - 3 widgets.
+[29-06-2014 13:17:56 http] app->output: Running hooks before output
+[29-06-2014 13:17:56 http] app->output: Output compressed content
+[29-06-2014 13:17:56 http] app->output: Running hooks after output
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (after)
+[29-06-2014 13:17:56 http] app->run: Running application hooks (after)
+[29-06-2014 13:17:56 http] app->run: End
+[29-06-2014 13:17:56 http] Loader: Runtime duration: 0.385 seconds
+[29-06-2014 13:17:56 http] :===================== END =====================: 
+[29-06-2014 10:17:56 http] :==================== START ====================: 
+[29-06-2014 10:17:56 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:56 http] Loader: Loading app instance
+[29-06-2014 10:17:56 http] app::instance: Start
+[29-06-2014 10:17:56 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:56 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:56 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:56 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:56 http] app::instance: Cleaning URL
+[29-06-2014 10:17:56 http] url_lib->init: Start with query string - "tokernel_params=tokernel.framework/js/jquery/bootstrap-tags.min_hy.js"
+[29-06-2014 10:17:56 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:56 http] url_lib->set_aliasing: Aliasing by word "tokernel.framework" not detected
+[29-06-2014 10:17:56 http] url_lib->init: Detected id_addon - "tokernel.framework" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected action - "js" 
+[29-06-2014 10:17:56 http] url_lib->init: Set template - "tokernel.framework.js" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected params - "jquery/bootstrap-tags.min_hy.js" 
+[29-06-2014 10:17:56 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:56 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:56 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:56 http] app::instance: End
+[29-06-2014 13:17:56 http] app->run: Start
+[29-06-2014 13:17:56 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:56 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:56 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 10:17:56 http] :==================== START ====================: 
+[29-06-2014 10:17:56 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:56 http] :==================== START ====================: 
+[29-06-2014 10:17:56 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:56 http] Loader: Loading app instance
+[29-06-2014 10:17:56 http] app::instance: Start
+[29-06-2014 10:17:56 http] :==================== START ====================: 
+[29-06-2014 10:17:56 http] Loader: Loading app instance
+[29-06-2014 10:17:56 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:56 http] app::instance: Start
+[29-06-2014 10:17:56 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:56 http] Loader: Loading app instance
+[29-06-2014 10:17:56 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:56 http] app::instance: Start
+[29-06-2014 10:17:56 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:56 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:56 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:56 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:56 http] app::instance: Cleaning URL
+[29-06-2014 10:17:56 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:56 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:56 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:56 http] app::instance: Running in HTTP mode
+[29-06-2014 10:17:56 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/feed_disease.png"
+[29-06-2014 10:17:56 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:56 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:56 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 10:17:56 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 10:17:56 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:56 http] :==================== START ====================: 
+[29-06-2014 10:17:56 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:56 http] Loader: Configured Error Exception/Handler mode
+[29-06-2014 10:17:56 http] app::instance: Cleaning URL
+[29-06-2014 10:17:56 http] Loader: Loading app instance
+[29-06-2014 10:17:56 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:56 http] app::instance: Cleaning URL
+[29-06-2014 10:17:56 http] url_lib->init: Detected params - "frontend/default/images/user/small/feed_disease.png" 
+[29-06-2014 10:17:56 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:56 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/animal_ir.png"
+[29-06-2014 10:17:56 http] app::instance: Loaded "config" object
+[29-06-2014 10:17:56 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/user/small/objects.png"
+[29-06-2014 13:17:56 http] app::instance: Loaded "language" object
+ix - "hy" 
+[29-06-2014 10:17:56 http] app::instance: Loaded "log" object
+[29-06-2014 10:17:56 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 10:17:56 http] app::instance: Running in HTTP mode
+[29-06-2014 13:17:56 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 10:17:56 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:17:56 http] app::instance: End
+[29-06-2014 10:17:56 http] app::instance: Cleaning $GLOBALS
+[29-06-2014 13:17:56 http] app->run: Start
+[29-06-2014 10:17:56 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected action - "themes" 
+[29-06-2014 13:17:56 http] app->run: Loaded "hooks" object
+[29-06-2014 10:17:56 http] app::instance: Cleaning URL
+[29-06-2014 10:17:56 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:17:56 http] app->run: Running application hooks (before)
+[29-06-2014 10:17:56 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected params - "frontend/default/images/user/small/objects.png" 
+[29-06-2014 10:17:56 http] url_lib->init: Detected params - "frontend/default/images/user/small/animal_ir.png" 
+[29-06-2014 10:17:56 http] url_lib->init: Start with query string - "tokernel_params=application/themes/frontend/default/images/icons/noise_bg.png"
+[29-06-2014 10:17:56 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:56 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 10:17:56 http] url_lib->init: Set default language prefix - "hy" 
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:56 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:56 http] app::instance: Loaded "language" object
+[29-06-2014 10:17:56 http] url_lib->set_aliasing: Aliasing by word "application" not detected
+[29-06-2014 13:17:56 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:56 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:56 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:17:56 http] app::instance: End
+[29-06-2014 10:17:56 http] url_lib->init: Detected id_addon - "application" 
+[29-06-2014 13:17:56 http] app::instance: End
+cted action - "themes" 
+[29-06-2014 13:17:56 http] app->run: Start
+[29-06-2014 10:17:56 http] url_lib->init: Set template - "application.themes" 
+[29-06-2014 13:17:56 http] app->run: Start
+[29-06-2014 13:17:56 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:56 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:56 http] app->run: Loaded "hooks" object
+[29-06-2014 10:17:56 http] url_lib->init: Detected params - "frontend/default/images/icons/noise_bg.png" 
+[29-06-2014 13:17:56 http] app->run: Running application hooks (before)
+[29-06-2014 10:17:56 http] url_lib->init: End with base url - "http://localhost/language/" 
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:56 http] app::instance: Loaded "language" object
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:56 http] app::instance: Configured Error Exception/Handler data
+[29-06-2014 13:17:56 http] :============= HALTED WITH ERROR ! =============: 
+[29-06-2014 13:17:56 http] app::instance: End
+[29-06-2014 13:17:56 http] app->run: Start
+ALTED WITH ERROR ! =============: 
+[29-06-2014 13:17:56 http] app->run: Loaded "hooks" object
+[29-06-2014 13:17:56 http] app->run: Running application hooks (before)
+[29-06-2014 13:17:56 http] app->run: Running HTTP hooks (before)
+[29-06-2014 13:17:56 http] :============= HALTED WITH ERROR ! =============: 

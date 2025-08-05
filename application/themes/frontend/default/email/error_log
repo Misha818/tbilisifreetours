@@ -1,0 +1,2 @@
+[21-Nov-2016 16:58:33 America/Chicago] PHP Fatal error:  Using $this when not in object context in /home/misha818/public_html/application/themes/frontend/default/email/emailme.php on line 315
+[21-Nov-2016 16:59:14 America/Chicago] PHP Fatal error:  Using $this when not in object context in /home/misha818/public_html/application/themes/frontend/default/email/emailme.php on line 315

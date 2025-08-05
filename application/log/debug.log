@@ -1,0 +1,934 @@
+[23-10-2018 06:19:13 http] :==================== START ====================: 
+[23-10-2018 06:19:13 http] Loader: Configured Error Exception/Handler mode
+[23-10-2018 06:19:13 http] Loader: Loading app instance
+[23-10-2018 06:19:13 http] app::instance: Start
+[23-10-2018 06:19:13 http] app::instance: Loaded "config" object
+[23-10-2018 06:19:13 http] app::instance: Loaded "log" object
+[23-10-2018 06:19:13 http] app::instance: Running in HTTP mode
+[23-10-2018 06:19:13 http] app::instance: Cleaning $GLOBALS
+[23-10-2018 06:19:13 http] app::instance: Cleaning URL
+[23-10-2018 06:19:13 http] url_lib->init: Start with query string - "tokernel_params=ru/sysadmin/tour_reminder/"
+[23-10-2018 06:19:13 http] url_lib->init: Detected language prefix - "ru" 
+[23-10-2018 06:19:13 http] url_lib->set_aliasing: Aliasing by word "sysadmin" not detected
+[23-10-2018 06:19:13 http] url_lib->init: Detected id_addon - "sysadmin" 
+[23-10-2018 06:19:13 http] url_lib->init: Detected action - "tour_reminder" 
+[23-10-2018 06:19:13 http] url_lib->init: Set template - "sysadmin.tour_reminder" 
+[23-10-2018 06:19:13 http] url_lib->init: Params not detected 
+[23-10-2018 06:19:13 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[23-10-2018 17:19:14 http] app::instance: Loaded "language" object
+[23-10-2018 17:19:14 http] app::instance: Configured Error Exception/Handler data
+[23-10-2018 17:19:14 http] app::instance: End
+[23-10-2018 17:19:14 http] app->run: Start
+[23-10-2018 17:19:14 http] app->run: Loaded "hooks" object
+[23-10-2018 17:19:14 http] app->run: Running application hooks (before)
+[23-10-2018 17:19:14 http] app->run: Running HTTP hooks (before)
+[23-10-2018 17:19:14 http] addons_lib->load: "sysadmin" from app path  with params - ""
+[23-10-2018 17:19:14 http] app->run: Call addon's action - "sysadmin->action_ax_tour_reminder"
+[23-10-2018 17:19:14 http] addons_lib->load: "user" from app path  with params - ""
+[23-10-2018 17:19:14 http] sysadmin_addon->load_view: "email/reminder" from application path with params - ""
+[23-10-2018 17:19:14 http] addons_lib->load: "sys" from app path  with params - ""
+[23-10-2018 17:19:14 http] view->run: End for addon/module - "sysadmin". File - "reminder.view.php".
+[23-10-2018 06:26:02 http] :==================== START ====================: 
+[23-10-2018 06:26:02 http] Loader: Configured Error Exception/Handler mode
+[23-10-2018 06:26:02 http] Loader: Loading app instance
+[23-10-2018 06:26:02 http] app::instance: Start
+[23-10-2018 06:26:02 http] app::instance: Loaded "config" object
+[23-10-2018 06:26:02 http] app::instance: Loaded "log" object
+[23-10-2018 06:26:02 http] app::instance: Running in HTTP mode
+[23-10-2018 06:26:02 http] app::instance: Cleaning $GLOBALS
+[23-10-2018 06:26:02 http] app::instance: Cleaning URL
+[23-10-2018 06:26:02 http] url_lib->init: Start with query string - "tokernel_params=en/user/logout/"
+[23-10-2018 06:26:02 http] url_lib->init: Detected language prefix - "en" 
+[23-10-2018 06:26:02 http] url_lib->set_aliasing: Aliasing by word "user" not detected
+[23-10-2018 06:26:02 http] url_lib->init: Detected id_addon - "user" 
+[23-10-2018 06:26:02 http] url_lib->init: Detected action - "logout" 
+[23-10-2018 06:26:02 http] url_lib->init: Set template - "user.logout" 
+[23-10-2018 06:26:02 http] url_lib->init: Params not detected 
+[23-10-2018 06:26:02 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[23-10-2018 17:26:02 http] app::instance: Loaded "language" object
+[23-10-2018 17:26:02 http] app::instance: Configured Error Exception/Handler data
+[23-10-2018 17:26:02 http] app::instance: End
+[23-10-2018 17:26:02 http] app->run: Start
+[23-10-2018 17:26:02 http] app->run: Loaded "hooks" object
+[23-10-2018 17:26:02 http] app->run: Running application hooks (before)
+[23-10-2018 17:26:02 http] app->run: Running HTTP hooks (before)
+[23-10-2018 17:26:02 http] addons_lib->load: "user" from app path  with params - ""
+[23-10-2018 17:26:02 http] app->run: Call addon's action - "user->action_logout"
+[23-10-2018 17:26:02 http] user_addon->load_view: "login" from application path with params - ""
+[23-10-2018 17:26:02 http] view->run: End for addon/module - "user". File - "login.view.php".
+[23-10-2018 17:26:02 http] user_addon->load_template: There are no template file "user.logout" to load.
+[23-10-2018 17:26:02 http] app->run: Template file "user.logout" not detected
+[23-10-2018 17:26:02 http] app->output: Running hooks before output
+[23-10-2018 17:26:02 http] app->output: Output compressed content
+[23-10-2018 17:26:02 http] app->output: Running hooks after output
+[23-10-2018 17:26:02 http] app->run: Running HTTP hooks (after)
+[23-10-2018 17:26:02 http] app->run: Running application hooks (after)
+[23-10-2018 17:26:02 http] app->run: End
+[23-10-2018 17:26:02 http] Loader: Runtime duration: 0.609 seconds
+[23-10-2018 17:26:02 http] :===================== END =====================: 
+[20-07-2023 23:34:37 http] :==================== START ====================: 
+[20-07-2023 23:34:37 http] Loader: Configured Error Exception/Handler mode
+[20-07-2023 23:34:38 http] Loader: Loading app instance
+[20-07-2023 23:34:38 http] app::instance: Start
+[20-07-2023 23:34:38 http] app::instance: Loaded "config" object
+[20-07-2023 23:34:38 http] app::instance: Loaded "log" object
+[20-07-2023 23:34:38 http] app::instance: Running in HTTP mode
+[20-07-2023 23:34:38 http] app::instance: Cleaning $GLOBALS
+[20-07-2023 23:34:38 http] app::instance: Cleaning URL
+[20-07-2023 23:34:38 http] url_lib->init: Start with query string - ""
+[20-07-2023 23:34:38 http] url_lib->init: Set default language prefix - "en" by default
+[20-07-2023 23:34:38 http] url_lib->init: Set id_addon - "tours" by default 
+[20-07-2023 23:34:38 http] url_lib->init: Set action - "home" by default 
+[20-07-2023 23:34:38 http] url_lib->init: Set template - "tours.home" 
+[20-07-2023 23:34:38 http] url_lib->init: Params not detected 
+[20-07-2023 23:34:38 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 10:34:38 http] app::instance: Loaded "language" object
+[21-07-2023 10:34:38 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 10:34:38 http] app::instance: End
+[21-07-2023 10:34:38 http] app->run: Start
+[21-07-2023 10:34:38 http] app->run: Loaded "hooks" object
+[21-07-2023 10:34:38 http] app->run: Running application hooks (before)
+[21-07-2023 10:34:38 http] app->run: Running HTTP hooks (before)
+[21-07-2023 10:34:38 http] addons_lib->load: "tours" from app path  with params - ""
+[21-07-2023 10:34:38 http] app->run: Call addon's action - "tours->action_home"
+[21-07-2023 10:34:38 http] tours_addon->load_view: "home/home" from application path with params - ""
+[21-07-2023 10:34:39 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 10:34:39 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[21-07-2023 10:34:39 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[21-07-2023 10:34:39 http] sys_addon->load_view: "contacts" from application path with params - ""
+[21-07-2023 10:34:39 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[21-07-2023 10:34:39 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[21-07-2023 10:34:39 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[21-07-2023 10:34:39 http] view->run: End for addon/module - "tours". File - "home.view.php".
+[21-07-2023 10:34:39 http] tours_addon->load_template: Start "home/home"
+[21-07-2023 10:34:40 http] tours_addon->load_template: End with size: - 54041 bytes.
+[21-07-2023 10:34:40 http] template_lib->interpret: Start
+[21-07-2023 10:34:40 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->home() .
+[21-07-2023 10:34:40 http] template_lib->interpret: End with running - 0 widgets.
+[21-07-2023 10:34:40 http] app->output: Running hooks before output
+[21-07-2023 10:34:40 http] app->output: Output compressed content
+[21-07-2023 10:34:40 http] app->output: Running hooks after output
+[21-07-2023 10:34:40 http] app->run: Running HTTP hooks (after)
+[21-07-2023 10:34:40 http] app->run: Running application hooks (after)
+[21-07-2023 10:34:40 http] app->run: End
+[21-07-2023 10:34:40 http] Loader: Runtime duration: 2.721 seconds
+[21-07-2023 10:34:40 http] :===================== END =====================: 
+[20-07-2023 23:34:48 http] :==================== START ====================: 
+[20-07-2023 23:34:48 http] Loader: Configured Error Exception/Handler mode
+[20-07-2023 23:34:48 http] Loader: Loading app instance
+[20-07-2023 23:34:48 http] app::instance: Start
+[20-07-2023 23:34:48 http] app::instance: Loaded "config" object
+[20-07-2023 23:34:48 http] app::instance: Loaded "log" object
+[20-07-2023 23:34:48 http] app::instance: Running in HTTP mode
+[20-07-2023 23:34:48 http] app::instance: Cleaning $GLOBALS
+[20-07-2023 23:34:48 http] app::instance: Cleaning URL
+[20-07-2023 23:34:48 http] url_lib->init: Start with query string - "tokernel_params=en/Offers/"
+[20-07-2023 23:34:48 http] url_lib->init: Detected language prefix - "en" 
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Detected aliasing word "Offers"
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Set id_addon - "tours" from aliasing
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Set language_prefix - "en" from aliasing
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Set action - "offers" from aliasing
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Template not defined in aliasing
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: Set params - "id/offers" from aliasing
+[20-07-2023 23:34:48 http] url_lib->set_aliasing: End with alias - "Offers" 
+[20-07-2023 23:34:48 http] url_lib->init: Params not detected 
+[20-07-2023 23:34:48 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 10:34:48 http] app::instance: Loaded "language" object
+[21-07-2023 10:34:48 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 10:34:48 http] app::instance: End
+[21-07-2023 10:34:48 http] app->run: Start
+[21-07-2023 10:34:48 http] app->run: Loaded "hooks" object
+[21-07-2023 10:34:48 http] app->run: Running application hooks (before)
+[21-07-2023 10:34:48 http] app->run: Running HTTP hooks (before)
+[21-07-2023 10:34:48 http] addons_lib->load: "tours" from app path  with params - ""
+[21-07-2023 10:34:48 http] app->run: Call addon's action - "tours->action_offers"
+[21-07-2023 10:34:48 http] tours_addon->load_view: "home/offers" from application path with params - ""
+[21-07-2023 10:34:48 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 10:34:48 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[21-07-2023 10:34:48 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[21-07-2023 10:34:48 http] sys_addon->load_view: "social_widgets/offers" from application path with params - ""
+[21-07-2023 10:34:48 http] view->run: End for addon/module - "sys". File - "offers.view.php".
+[21-07-2023 10:34:48 http] sys_addon->load_view: "offers_1" from application path with params - ""
+[21-07-2023 10:34:49 http] view->run: End for addon/module - "sys". File - "offers_1.view.php".
+[21-07-2023 10:34:49 http] sys_addon->load_view: "offers_1" from application path with params - ""
+[21-07-2023 10:34:49 http] view->run: End for addon/module - "sys". File - "offers_1.view.php".
+[21-07-2023 10:34:49 http] sys_addon->load_view: "contacts" from application path with params - ""
+[21-07-2023 10:34:49 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[21-07-2023 10:34:49 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[21-07-2023 10:34:49 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[21-07-2023 10:34:49 http] view->run: End for addon/module - "tours". File - "offers.view.php".
+[21-07-2023 10:34:49 http] tours_addon->load_template: Start "home/home"
+[21-07-2023 10:34:49 http] tours_addon->load_template: End with size: - 53101 bytes.
+[21-07-2023 10:34:49 http] template_lib->interpret: Start
+[21-07-2023 10:34:49 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->offers(offers) .
+[21-07-2023 10:34:49 http] template_lib->interpret: End with running - 0 widgets.
+[21-07-2023 10:34:49 http] app->output: Running hooks before output
+[21-07-2023 10:34:49 http] app->output: Output compressed content
+[21-07-2023 10:34:49 http] app->output: Running hooks after output
+[21-07-2023 10:34:49 http] app->run: Running HTTP hooks (after)
+[21-07-2023 10:34:49 http] app->run: Running application hooks (after)
+[21-07-2023 10:34:49 http] app->run: End
+[21-07-2023 10:34:49 http] Loader: Runtime duration: 1.097 seconds
+[21-07-2023 10:34:49 http] :===================== END =====================: 
+[20-07-2023 23:34:56 http] :==================== START ====================: 
+[20-07-2023 23:34:56 http] Loader: Configured Error Exception/Handler mode
+[20-07-2023 23:34:56 http] Loader: Loading app instance
+[20-07-2023 23:34:56 http] app::instance: Start
+[20-07-2023 23:34:56 http] app::instance: Loaded "config" object
+[20-07-2023 23:34:56 http] app::instance: Loaded "log" object
+[20-07-2023 23:34:56 http] app::instance: Running in HTTP mode
+[20-07-2023 23:34:56 http] app::instance: Cleaning $GLOBALS
+[20-07-2023 23:34:56 http] app::instance: Cleaning URL
+[20-07-2023 23:34:56 http] url_lib->init: Start with query string - "tokernel_params=en/sys/about/"
+[20-07-2023 23:34:56 http] url_lib->init: Detected language prefix - "en" 
+[20-07-2023 23:34:56 http] url_lib->set_aliasing: Aliasing by word "sys" not detected
+[20-07-2023 23:34:56 http] url_lib->init: Detected id_addon - "sys" 
+[20-07-2023 23:34:56 http] url_lib->init: Detected action - "about" 
+[20-07-2023 23:34:56 http] url_lib->init: Set template - "sys.about" 
+[20-07-2023 23:34:56 http] url_lib->init: Params not detected 
+[20-07-2023 23:34:56 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 10:34:56 http] app::instance: Loaded "language" object
+[21-07-2023 10:34:56 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 10:34:56 http] app::instance: End
+[21-07-2023 10:34:56 http] app->run: Start
+[21-07-2023 10:34:56 http] app->run: Loaded "hooks" object
+[21-07-2023 10:34:56 http] app->run: Running application hooks (before)
+[21-07-2023 10:34:56 http] app->run: Running HTTP hooks (before)
+[21-07-2023 10:34:56 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 10:34:56 http] app->run: Call addon's action - "sys->action_ax_about"
+[21-07-2023 10:34:56 http] sys_addon->load_view: "about" from application path with params - ""
+[21-07-2023 10:34:56 http] view->run: End for addon/module - "sys". File - "about.view.php".
+[21-07-2023 10:34:56 http] sys_addon->load_template: There are no template file "sys.about" to load.
+[21-07-2023 10:34:56 http] app->run: Template file "sys.about" not detected
+[21-07-2023 10:34:56 http] app->output: Running hooks before output
+[21-07-2023 10:34:56 http] app->output: Output compressed content
+[21-07-2023 10:34:56 http] app->output: Running hooks after output
+[21-07-2023 10:34:56 http] app->run: Running HTTP hooks (after)
+[21-07-2023 10:34:56 http] app->run: Running application hooks (after)
+[21-07-2023 10:34:56 http] app->run: End
+[21-07-2023 10:34:56 http] Loader: Runtime duration: 0.389 seconds
+[21-07-2023 10:34:56 http] :===================== END =====================: 
+[20-07-2023 23:35:04 http] :==================== START ====================: 
+[20-07-2023 23:35:04 http] Loader: Configured Error Exception/Handler mode
+[20-07-2023 23:35:04 http] Loader: Loading app instance
+[20-07-2023 23:35:04 http] app::instance: Start
+[20-07-2023 23:35:04 http] app::instance: Loaded "config" object
+[20-07-2023 23:35:04 http] app::instance: Loaded "log" object
+[20-07-2023 23:35:04 http] app::instance: Running in HTTP mode
+[20-07-2023 23:35:04 http] app::instance: Cleaning $GLOBALS
+[20-07-2023 23:35:04 http] app::instance: Cleaning URL
+[20-07-2023 23:35:04 http] url_lib->init: Start with query string - "tokernel_params=en/sys/about/"
+[20-07-2023 23:35:04 http] url_lib->init: Detected language prefix - "en" 
+[20-07-2023 23:35:04 http] url_lib->set_aliasing: Aliasing by word "sys" not detected
+[20-07-2023 23:35:04 http] url_lib->init: Detected id_addon - "sys" 
+[20-07-2023 23:35:04 http] url_lib->init: Detected action - "about" 
+[20-07-2023 23:35:04 http] url_lib->init: Set template - "sys.about" 
+[20-07-2023 23:35:04 http] url_lib->init: Params not detected 
+[20-07-2023 23:35:04 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 10:35:04 http] app::instance: Loaded "language" object
+[21-07-2023 10:35:04 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 10:35:04 http] app::instance: End
+[21-07-2023 10:35:04 http] app->run: Start
+[21-07-2023 10:35:04 http] app->run: Loaded "hooks" object
+[21-07-2023 10:35:04 http] app->run: Running application hooks (before)
+[21-07-2023 10:35:04 http] app->run: Running HTTP hooks (before)
+[21-07-2023 10:35:04 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 10:35:04 http] app->run: Call addon's action - "sys->action_ax_about"
+[21-07-2023 10:35:04 http] sys_addon->load_view: "about" from application path with params - ""
+[21-07-2023 10:35:04 http] view->run: End for addon/module - "sys". File - "about.view.php".
+[21-07-2023 10:35:04 http] sys_addon->load_template: There are no template file "sys.about" to load.
+[21-07-2023 10:35:04 http] app->run: Template file "sys.about" not detected
+[21-07-2023 10:35:04 http] app->output: Running hooks before output
+[21-07-2023 10:35:04 http] app->output: Output compressed content
+[21-07-2023 10:35:04 http] app->output: Running hooks after output
+[21-07-2023 10:35:04 http] app->run: Running HTTP hooks (after)
+[21-07-2023 10:35:04 http] app->run: Running application hooks (after)
+[21-07-2023 10:35:04 http] app->run: End
+[21-07-2023 10:35:04 http] Loader: Runtime duration: 0.214 seconds
+[21-07-2023 10:35:04 http] :===================== END =====================: 
+[20-07-2023 23:36:31 http] :==================== START ====================: 
+[20-07-2023 23:36:32 http] Loader: Configured Error Exception/Handler mode
+[20-07-2023 23:36:32 http] Loader: Loading app instance
+[20-07-2023 23:36:32 http] app::instance: Start
+[20-07-2023 23:36:32 http] app::instance: Loaded "config" object
+[20-07-2023 23:36:32 http] app::instance: Loaded "log" object
+[20-07-2023 23:36:32 http] app::instance: Running in HTTP mode
+[20-07-2023 23:36:32 http] app::instance: Cleaning $GLOBALS
+[20-07-2023 23:36:32 http] app::instance: Cleaning URL
+[20-07-2023 23:36:32 http] url_lib->init: Start with query string - "tokernel_params=en/Tbilisi-Mtskheta-Jvari-One-day-tour"
+[20-07-2023 23:36:32 http] url_lib->init: Detected language prefix - "en" 
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Detected aliasing word "Tbilisi-Mtskheta-Jvari-One-day-tour"
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Set id_addon - "info" from aliasing
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Set language_prefix - "en" from aliasing
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Set action - "answers" from aliasing
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Template not defined in aliasing
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: Set params - "id/97" from aliasing
+[20-07-2023 23:36:32 http] url_lib->set_aliasing: End with alias - "Tbilisi-Mtskheta-Jvari-One-day-tour" 
+[20-07-2023 23:36:32 http] url_lib->init: Params not detected 
+[20-07-2023 23:36:32 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 10:36:32 http] app::instance: Loaded "language" object
+[21-07-2023 10:36:32 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 10:36:32 http] app::instance: End
+[21-07-2023 10:36:32 http] app->run: Start
+[21-07-2023 10:36:32 http] app->run: Loaded "hooks" object
+[21-07-2023 10:36:32 http] app->run: Running application hooks (before)
+[21-07-2023 10:36:32 http] app->run: Running HTTP hooks (before)
+[21-07-2023 10:36:32 http] addons_lib->load: "info" from app path  with params - ""
+[21-07-2023 10:36:32 http] app->run: Call addon's action - "info->action_answers"
+[21-07-2023 10:36:32 http] info_addon->load_view: "info/answers" from application path with params - ""
+[21-07-2023 10:36:32 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 10:36:32 http] sys_addon->load_view: "headers/answers" from application path with params - ""
+[21-07-2023 10:36:32 http] view->run: End for addon/module - "sys". File - "answers.view.php".
+[21-07-2023 10:36:32 http] view->run: End for addon/module - "info". File - "answers.view.php".
+[21-07-2023 10:36:32 http] info_addon->load_template: Start "info/answers"
+[21-07-2023 10:36:32 http] info_addon->load_template: End with size: - 28979 bytes.
+[21-07-2023 10:36:32 http] template_lib->interpret: Start
+[21-07-2023 10:36:32 http] template_lib->interpret: Appending (main) addon result of __THIS__ info->answers(97) .
+[21-07-2023 10:36:32 http] template_lib->interpret: End with running - 0 widgets.
+[21-07-2023 10:36:32 http] app->output: Running hooks before output
+[21-07-2023 10:36:32 http] app->output: Output compressed content
+[21-07-2023 10:36:32 http] app->output: Running hooks after output
+[21-07-2023 10:36:32 http] app->run: Running HTTP hooks (after)
+[21-07-2023 10:36:32 http] app->run: Running application hooks (after)
+[21-07-2023 10:36:32 http] app->run: End
+[21-07-2023 10:36:32 http] Loader: Runtime duration: 0.957 seconds
+[21-07-2023 10:36:32 http] :===================== END =====================: 
+[21-07-2023 02:20:47 http] :==================== START ====================: 
+[21-07-2023 02:20:47 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:20:48 http] Loader: Loading app instance
+[21-07-2023 02:20:48 http] app::instance: Start
+[21-07-2023 02:20:48 http] app::instance: Loaded "config" object
+[21-07-2023 02:20:48 http] app::instance: Loaded "log" object
+[21-07-2023 02:20:48 http] app::instance: Running in HTTP mode
+[21-07-2023 02:20:48 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:20:48 http] app::instance: Cleaning URL
+[21-07-2023 02:20:48 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:20:48 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:20:48 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:20:48 http] url_lib->init: Params not detected 
+[21-07-2023 02:20:48 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:20:48 http] app::instance: Loaded "language" object
+[21-07-2023 13:20:48 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:20:48 http] app::instance: End
+[21-07-2023 13:20:48 http] app->run: Start
+[21-07-2023 13:20:48 http] app->run: Loaded "hooks" object
+[21-07-2023 13:20:48 http] app->run: Running application hooks (before)
+[21-07-2023 13:20:48 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:20:48 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:20:48 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:20:49 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 13:20:49 http] view->run: End for addon/module - "user". File - "login.view.php".
+[21-07-2023 13:20:49 http] user_addon->load_template: There are no template file "user.login" to load.
+[21-07-2023 13:20:49 http] app->run: Template file "user.login" not detected
+[21-07-2023 13:20:49 http] app->output: Running hooks before output
+[21-07-2023 13:20:49 http] app->output: Output compressed content
+[21-07-2023 13:20:49 http] app->output: Running hooks after output
+[21-07-2023 13:20:49 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:20:49 http] app->run: Running application hooks (after)
+[21-07-2023 13:20:49 http] app->run: End
+[21-07-2023 13:20:49 http] Loader: Runtime duration: 2.202 seconds
+[21-07-2023 13:20:49 http] :===================== END =====================: 
+[21-07-2023 02:20:59 http] :==================== START ====================: 
+[21-07-2023 02:20:59 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:20:59 http] Loader: Loading app instance
+[21-07-2023 02:20:59 http] app::instance: Start
+[21-07-2023 02:20:59 http] app::instance: Loaded "config" object
+[21-07-2023 02:20:59 http] app::instance: Loaded "log" object
+[21-07-2023 02:20:59 http] app::instance: Running in HTTP mode
+[21-07-2023 02:20:59 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:20:59 http] app::instance: Cleaning URL
+[21-07-2023 02:20:59 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:20:59 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:20:59 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:20:59 http] url_lib->init: Params not detected 
+[21-07-2023 02:20:59 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:20:59 http] app::instance: Loaded "language" object
+[21-07-2023 13:20:59 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:20:59 http] app::instance: End
+[21-07-2023 13:20:59 http] app->run: Start
+[21-07-2023 13:20:59 http] app->run: Loaded "hooks" object
+[21-07-2023 13:20:59 http] app->run: Running application hooks (before)
+[21-07-2023 13:20:59 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:20:59 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:20:59 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:20:59 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 13:20:59 http] view->run: End for addon/module - "user". File - "login.view.php".
+[21-07-2023 13:20:59 http] user_addon->load_template: There are no template file "user.login" to load.
+[21-07-2023 13:20:59 http] app->run: Template file "user.login" not detected
+[21-07-2023 13:20:59 http] app->output: Running hooks before output
+[21-07-2023 13:20:59 http] app->output: Output compressed content
+[21-07-2023 13:20:59 http] app->output: Running hooks after output
+[21-07-2023 13:20:59 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:20:59 http] app->run: Running application hooks (after)
+[21-07-2023 13:20:59 http] app->run: End
+[21-07-2023 13:20:59 http] Loader: Runtime duration: 0.213 seconds
+[21-07-2023 13:20:59 http] :===================== END =====================: 
+[21-07-2023 02:21:38 http] :==================== START ====================: 
+[21-07-2023 02:21:38 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:21:38 http] Loader: Loading app instance
+[21-07-2023 02:21:38 http] app::instance: Start
+[21-07-2023 02:21:38 http] app::instance: Loaded "config" object
+[21-07-2023 02:21:38 http] app::instance: Loaded "log" object
+[21-07-2023 02:21:38 http] app::instance: Running in HTTP mode
+[21-07-2023 02:21:38 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:21:38 http] app::instance: Cleaning URL
+[21-07-2023 02:21:38 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:21:38 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:21:38 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:21:38 http] url_lib->init: Params not detected 
+[21-07-2023 02:21:38 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:21:38 http] app::instance: Loaded "language" object
+[21-07-2023 13:21:38 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:21:38 http] app::instance: End
+[21-07-2023 13:21:38 http] app->run: Start
+[21-07-2023 13:21:38 http] app->run: Loaded "hooks" object
+[21-07-2023 13:21:38 http] app->run: Running application hooks (before)
+[21-07-2023 13:21:38 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:21:38 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:21:38 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:21:38 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 13:21:38 http] view->run: End for addon/module - "user". File - "login.view.php".
+[21-07-2023 13:21:38 http] user_addon->load_template: There are no template file "user.login" to load.
+[21-07-2023 13:21:38 http] app->run: Template file "user.login" not detected
+[21-07-2023 13:21:38 http] app->output: Running hooks before output
+[21-07-2023 13:21:38 http] app->output: Output compressed content
+[21-07-2023 13:21:38 http] app->output: Running hooks after output
+[21-07-2023 13:21:38 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:21:38 http] app->run: Running application hooks (after)
+[21-07-2023 13:21:38 http] app->run: End
+[21-07-2023 13:21:38 http] Loader: Runtime duration: 0.2 seconds
+[21-07-2023 13:21:38 http] :===================== END =====================: 
+[21-07-2023 02:59:17 http] :==================== START ====================: 
+[21-07-2023 02:59:17 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:59:17 http] Loader: Loading app instance
+[21-07-2023 02:59:17 http] app::instance: Start
+[21-07-2023 02:59:17 http] app::instance: Loaded "config" object
+[21-07-2023 02:59:17 http] app::instance: Loaded "log" object
+[21-07-2023 02:59:17 http] app::instance: Running in HTTP mode
+[21-07-2023 02:59:17 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:59:17 http] app::instance: Cleaning URL
+[21-07-2023 02:59:17 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:59:17 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:59:17 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:59:17 http] url_lib->init: Params not detected 
+[21-07-2023 02:59:17 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:59:17 http] app::instance: Loaded "language" object
+[21-07-2023 13:59:17 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:59:17 http] app::instance: End
+[21-07-2023 13:59:17 http] app->run: Start
+[21-07-2023 13:59:17 http] app->run: Loaded "hooks" object
+[21-07-2023 13:59:17 http] app->run: Running application hooks (before)
+[21-07-2023 13:59:17 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:59:17 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:59:17 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:59:17 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 13:59:17 http] view->run: End for addon/module - "user". File - "login.view.php".
+[21-07-2023 13:59:17 http] user_addon->load_template: There are no template file "user.login" to load.
+[21-07-2023 13:59:17 http] app->run: Template file "user.login" not detected
+[21-07-2023 13:59:17 http] app->output: Running hooks before output
+[21-07-2023 13:59:17 http] app->output: Output compressed content
+[21-07-2023 13:59:17 http] app->output: Running hooks after output
+[21-07-2023 13:59:17 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:59:17 http] app->run: Running application hooks (after)
+[21-07-2023 13:59:17 http] app->run: End
+[21-07-2023 13:59:17 http] Loader: Runtime duration: 0.327 seconds
+[21-07-2023 13:59:17 http] :===================== END =====================: 
+[21-07-2023 02:59:22 http] :==================== START ====================: 
+[21-07-2023 02:59:22 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:59:22 http] Loader: Loading app instance
+[21-07-2023 02:59:22 http] app::instance: Start
+[21-07-2023 02:59:22 http] app::instance: Loaded "config" object
+[21-07-2023 02:59:22 http] app::instance: Loaded "log" object
+[21-07-2023 02:59:22 http] app::instance: Running in HTTP mode
+[21-07-2023 02:59:22 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:59:22 http] app::instance: Cleaning URL
+[21-07-2023 02:59:22 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:59:22 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:59:22 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:59:22 http] url_lib->init: Params not detected 
+[21-07-2023 02:59:22 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:59:22 http] app::instance: Loaded "language" object
+[21-07-2023 13:59:22 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:59:22 http] app::instance: End
+[21-07-2023 13:59:22 http] app->run: Start
+[21-07-2023 13:59:22 http] app->run: Loaded "hooks" object
+[21-07-2023 13:59:22 http] app->run: Running application hooks (before)
+[21-07-2023 13:59:22 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:59:22 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:59:22 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:59:22 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 13:59:22 http] view->run: End for addon/module - "user". File - "login.view.php".
+[21-07-2023 13:59:22 http] user_addon->load_template: There are no template file "user.login" to load.
+[21-07-2023 13:59:22 http] app->run: Template file "user.login" not detected
+[21-07-2023 13:59:22 http] app->output: Running hooks before output
+[21-07-2023 13:59:22 http] app->output: Output compressed content
+[21-07-2023 13:59:22 http] app->output: Running hooks after output
+[21-07-2023 13:59:22 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:59:22 http] app->run: Running application hooks (after)
+[21-07-2023 13:59:22 http] app->run: End
+[21-07-2023 13:59:22 http] Loader: Runtime duration: 0.236 seconds
+[21-07-2023 13:59:22 http] :===================== END =====================: 
+[21-07-2023 02:59:35 http] :==================== START ====================: 
+[21-07-2023 02:59:35 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:59:35 http] Loader: Loading app instance
+[21-07-2023 02:59:35 http] app::instance: Start
+[21-07-2023 02:59:35 http] app::instance: Loaded "config" object
+[21-07-2023 02:59:35 http] app::instance: Loaded "log" object
+[21-07-2023 02:59:35 http] app::instance: Running in HTTP mode
+[21-07-2023 02:59:35 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:59:35 http] app::instance: Cleaning URL
+[21-07-2023 02:59:35 http] url_lib->init: Start with query string - "tokernel_params=owners"
+[21-07-2023 02:59:35 http] url_lib->init: Set default language prefix - "en" 
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: Detected aliasing word "owners"
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: Set id_addon - "user" from aliasing
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: Set action - "login" from aliasing
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: Template not defined in aliasing
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: Params not defined in aliasing
+[21-07-2023 02:59:35 http] url_lib->set_aliasing: End with alias - "owners" 
+[21-07-2023 02:59:35 http] url_lib->init: Params not detected 
+[21-07-2023 02:59:35 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:59:35 http] app::instance: Loaded "language" object
+[21-07-2023 13:59:35 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:59:35 http] app::instance: End
+[21-07-2023 13:59:35 http] app->run: Start
+[21-07-2023 13:59:35 http] app->run: Loaded "hooks" object
+[21-07-2023 13:59:35 http] app->run: Running application hooks (before)
+[21-07-2023 13:59:36 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:59:36 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:59:36 http] app->run: Call addon's action - "user->action_login"
+[21-07-2023 13:59:36 http] user_addon->load_view: "login" from application path with params - ""
+[21-07-2023 02:59:36 http] :==================== START ====================: 
+[21-07-2023 02:59:36 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:59:36 http] Loader: Loading app instance
+[21-07-2023 02:59:36 http] app::instance: Start
+[21-07-2023 02:59:36 http] app::instance: Loaded "config" object
+[21-07-2023 02:59:36 http] app::instance: Loaded "log" object
+[21-07-2023 02:59:36 http] app::instance: Running in HTTP mode
+[21-07-2023 02:59:36 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:59:36 http] app::instance: Cleaning URL
+[21-07-2023 02:59:36 http] url_lib->init: Start with query string - "tokernel_params=en/user/index/"
+[21-07-2023 02:59:36 http] url_lib->init: Detected language prefix - "en" 
+[21-07-2023 02:59:36 http] url_lib->set_aliasing: Aliasing by word "user" not detected
+[21-07-2023 02:59:36 http] url_lib->init: Detected id_addon - "user" 
+[21-07-2023 02:59:36 http] url_lib->init: Detected action - "index" 
+[21-07-2023 02:59:36 http] url_lib->init: Set template - "user.index" 
+[21-07-2023 02:59:36 http] url_lib->init: Params not detected 
+[21-07-2023 02:59:36 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:59:36 http] app::instance: Loaded "language" object
+[21-07-2023 13:59:36 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:59:36 http] app::instance: End
+[21-07-2023 13:59:36 http] app->run: Start
+[21-07-2023 13:59:36 http] app->run: Loaded "hooks" object
+[21-07-2023 13:59:36 http] app->run: Running application hooks (before)
+[21-07-2023 13:59:36 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:59:36 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:59:36 http] app->run: Call addon's action - "user->action_index"
+[21-07-2023 13:59:36 http] user_addon->load_view: "dashboard" from application path with params - ""
+[21-07-2023 13:59:36 http] view->run: End for addon/module - "user". File - "dashboard.view.php".
+[21-07-2023 13:59:36 http] user_addon->load_template: There are no template file "dashboard" to load.
+[21-07-2023 13:59:36 http] app->run: Template file "dashboard" not detected
+[21-07-2023 13:59:36 http] app->output: Running hooks before output
+[21-07-2023 13:59:36 http] app->output: Output compressed content
+[21-07-2023 13:59:36 http] app->output: Running hooks after output
+[21-07-2023 13:59:36 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:59:36 http] app->run: Running application hooks (after)
+[21-07-2023 13:59:36 http] app->run: End
+[21-07-2023 13:59:36 http] Loader: Runtime duration: 0.217 seconds
+[21-07-2023 13:59:36 http] :===================== END =====================: 
+[21-07-2023 02:59:50 http] :==================== START ====================: 
+[21-07-2023 02:59:50 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 02:59:50 http] Loader: Loading app instance
+[21-07-2023 02:59:50 http] app::instance: Start
+[21-07-2023 02:59:50 http] app::instance: Loaded "config" object
+[21-07-2023 02:59:50 http] app::instance: Loaded "log" object
+[21-07-2023 02:59:50 http] app::instance: Running in HTTP mode
+[21-07-2023 02:59:50 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 02:59:50 http] app::instance: Cleaning URL
+[21-07-2023 02:59:50 http] url_lib->init: Start with query string - "tokernel_params=en/info/add_info_q/"
+[21-07-2023 02:59:50 http] url_lib->init: Detected language prefix - "en" 
+[21-07-2023 02:59:50 http] url_lib->set_aliasing: Aliasing by word "info" not detected
+[21-07-2023 02:59:50 http] url_lib->init: Detected id_addon - "info" 
+[21-07-2023 02:59:50 http] url_lib->init: Detected action - "add_info_q" 
+[21-07-2023 02:59:50 http] url_lib->init: Set template - "info.add_info_q" 
+[21-07-2023 02:59:50 http] url_lib->init: Params not detected 
+[21-07-2023 02:59:50 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 13:59:50 http] app::instance: Loaded "language" object
+[21-07-2023 13:59:50 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 13:59:50 http] app::instance: End
+[21-07-2023 13:59:50 http] app->run: Start
+[21-07-2023 13:59:50 http] app->run: Loaded "hooks" object
+[21-07-2023 13:59:50 http] app->run: Running application hooks (before)
+[21-07-2023 13:59:50 http] app->run: Running HTTP hooks (before)
+[21-07-2023 13:59:50 http] addons_lib->load: "info" from app path  with params - ""
+[21-07-2023 13:59:50 http] app->run: Call addon's action - "info->action_add_info_q"
+[21-07-2023 13:59:50 http] addons_lib->load: "user" from app path  with params - ""
+[21-07-2023 13:59:50 http] info_addon->load_view: "info/add_info_q" from application path with params - ""
+[21-07-2023 13:59:50 http] view->run: End for addon/module - "info". File - "add_info_q.view.php".
+[21-07-2023 13:59:50 http] info_addon->load_template: Start "info/add_info_type"
+[21-07-2023 13:59:50 http] info_addon->load_template: End with size: - 12394 bytes.
+[21-07-2023 13:59:50 http] template_lib->interpret: Start
+[21-07-2023 13:59:50 http] template_lib->interpret: Appending (main) addon result of __THIS__ info->add_info_q() .
+[21-07-2023 13:59:50 http] template_lib->interpret: End with running - 0 widgets.
+[21-07-2023 13:59:50 http] app->output: Running hooks before output
+[21-07-2023 13:59:50 http] app->output: Output compressed content
+[21-07-2023 13:59:50 http] app->output: Running hooks after output
+[21-07-2023 13:59:50 http] app->run: Running HTTP hooks (after)
+[21-07-2023 13:59:50 http] app->run: Running application hooks (after)
+[21-07-2023 13:59:50 http] app->run: End
+[21-07-2023 13:59:50 http] Loader: Runtime duration: 0.466 seconds
+[21-07-2023 13:59:50 http] :===================== END =====================: 
+[21-07-2023 03:00:31 http] :==================== START ====================: 
+[21-07-2023 03:00:31 http] Loader: Configured Error Exception/Handler mode
+[21-07-2023 03:00:31 http] Loader: Loading app instance
+[21-07-2023 03:00:31 http] app::instance: Start
+[21-07-2023 03:00:31 http] app::instance: Loaded "config" object
+[21-07-2023 03:00:31 http] app::instance: Loaded "log" object
+[21-07-2023 03:00:31 http] app::instance: Running in HTTP mode
+[21-07-2023 03:00:31 http] app::instance: Cleaning $GLOBALS
+[21-07-2023 03:00:31 http] app::instance: Cleaning URL
+[21-07-2023 03:00:31 http] url_lib->init: Start with query string - ""
+[21-07-2023 03:00:31 http] url_lib->init: Set default language prefix - "en" by default
+[21-07-2023 03:00:31 http] url_lib->init: Set id_addon - "tours" by default 
+[21-07-2023 03:00:31 http] url_lib->init: Set action - "home" by default 
+[21-07-2023 03:00:31 http] url_lib->init: Set template - "tours.home" 
+[21-07-2023 03:00:31 http] url_lib->init: Params not detected 
+[21-07-2023 03:00:31 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[21-07-2023 14:00:31 http] app::instance: Loaded "language" object
+[21-07-2023 14:00:31 http] app::instance: Configured Error Exception/Handler data
+[21-07-2023 14:00:31 http] app::instance: End
+[21-07-2023 14:00:31 http] app->run: Start
+[21-07-2023 14:00:31 http] app->run: Loaded "hooks" object
+[21-07-2023 14:00:31 http] app->run: Running application hooks (before)
+[21-07-2023 14:00:31 http] app->run: Running HTTP hooks (before)
+[21-07-2023 14:00:32 http] addons_lib->load: "tours" from app path  with params - ""
+[21-07-2023 14:00:32 http] app->run: Call addon's action - "tours->action_home"
+[21-07-2023 14:00:32 http] tours_addon->load_view: "home/home" from application path with params - ""
+[21-07-2023 14:00:32 http] addons_lib->load: "sys" from app path  with params - ""
+[21-07-2023 14:00:32 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[21-07-2023 14:00:32 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[21-07-2023 14:00:32 http] sys_addon->load_view: "contacts" from application path with params - ""
+[21-07-2023 14:00:32 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[21-07-2023 14:00:32 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[21-07-2023 14:00:32 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[21-07-2023 14:00:32 http] view->run: End for addon/module - "tours". File - "home.view.php".
+[21-07-2023 14:00:32 http] tours_addon->load_template: Start "home/home"
+[21-07-2023 14:00:32 http] tours_addon->load_template: End with size: - 54041 bytes.
+[21-07-2023 14:00:32 http] template_lib->interpret: Start
+[21-07-2023 14:00:32 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->home() .
+[21-07-2023 14:00:32 http] template_lib->interpret: End with running - 0 widgets.
+[21-07-2023 14:00:32 http] app->output: Running hooks before output
+[21-07-2023 14:00:32 http] app->output: Output compressed content
+[21-07-2023 14:00:32 http] app->output: Running hooks after output
+[21-07-2023 14:00:32 http] app->run: Running HTTP hooks (after)
+[21-07-2023 14:00:32 http] app->run: Running application hooks (after)
+[21-07-2023 14:00:32 http] app->run: End
+[21-07-2023 14:00:32 http] Loader: Runtime duration: 1.035 seconds
+[21-07-2023 14:00:32 http] :===================== END =====================: 
+[05-08-2025 05:20:32 http] :==================== START ====================: 
+[05-08-2025 05:20:32 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:20:32 http] Loader: Loading app instance
+[05-08-2025 05:20:32 http] app::instance: Start
+[05-08-2025 05:20:32 http] app::instance: Loaded "config" object
+[05-08-2025 05:20:32 http] app::instance: Loaded "log" object
+[05-08-2025 05:20:32 http] app::instance: Running in HTTP mode
+[05-08-2025 05:20:32 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:20:33 http] app::instance: Cleaning URL
+[05-08-2025 05:20:33 http] url_lib->init: Start with query string - ""
+[05-08-2025 05:20:33 http] url_lib->init: Set default language prefix - "en" by default
+[05-08-2025 05:20:33 http] url_lib->init: Set id_addon - "tours" by default 
+[05-08-2025 05:20:33 http] url_lib->init: Set action - "home" by default 
+[05-08-2025 05:20:33 http] url_lib->init: Set template - "tours.home" 
+[05-08-2025 05:20:33 http] url_lib->init: Params not detected 
+[05-08-2025 05:20:33 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:20:33 http] app::instance: Loaded "language" object
+[05-08-2025 16:20:33 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:20:33 http] app::instance: End
+[05-08-2025 16:20:33 http] app->run: Start
+[05-08-2025 16:20:33 http] app->run: Loaded "hooks" object
+[05-08-2025 16:20:33 http] app->run: Running application hooks (before)
+[05-08-2025 16:20:33 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:20:34 http] addons_lib->load: "tours" from app path  with params - ""
+[05-08-2025 16:20:34 http] app->run: Call addon's action - "tours->action_home"
+[05-08-2025 16:20:34 http] tours_addon->load_view: "home/home" from application path with params - ""
+[05-08-2025 16:20:34 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:20:34 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[05-08-2025 16:20:35 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[05-08-2025 16:20:35 http] sys_addon->load_view: "contacts" from application path with params - ""
+[05-08-2025 16:20:35 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[05-08-2025 16:20:35 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[05-08-2025 16:20:35 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[05-08-2025 16:20:35 http] view->run: End for addon/module - "tours". File - "home.view.php".
+[05-08-2025 16:20:35 http] tours_addon->load_template: Start "home/home"
+[05-08-2025 16:20:35 http] tours_addon->load_template: End with size: - 54041 bytes.
+[05-08-2025 16:20:35 http] template_lib->interpret: Start
+[05-08-2025 16:20:35 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->home() .
+[05-08-2025 16:20:35 http] template_lib->interpret: End with running - 0 widgets.
+[05-08-2025 16:20:35 http] app->output: Running hooks before output
+[05-08-2025 16:20:35 http] app->output: Output compressed content
+[05-08-2025 16:20:35 http] app->output: Running hooks after output
+[05-08-2025 16:20:35 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:20:36 http] app->run: Running application hooks (after)
+[05-08-2025 16:20:36 http] app->run: End
+[05-08-2025 16:20:36 http] Loader: Runtime duration: 4.055 seconds
+[05-08-2025 16:20:36 http] :===================== END =====================: 
+[05-08-2025 05:21:07 http] :==================== START ====================: 
+[05-08-2025 05:21:07 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:21:07 http] Loader: Loading app instance
+[05-08-2025 05:21:07 http] app::instance: Start
+[05-08-2025 05:21:07 http] app::instance: Loaded "config" object
+[05-08-2025 05:21:07 http] app::instance: Loaded "log" object
+[05-08-2025 05:21:07 http] app::instance: Running in HTTP mode
+[05-08-2025 05:21:07 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:21:07 http] app::instance: Cleaning URL
+[05-08-2025 05:21:07 http] url_lib->init: Start with query string - "tokernel_params=en/Gallery"
+[05-08-2025 05:21:07 http] url_lib->init: Detected language prefix - "en" 
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Detected aliasing word "Gallery"
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Set id_addon - "info" from aliasing
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Set language_prefix - "en" from aliasing
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Set action - "gallery" from aliasing
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Template not defined in aliasing
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: Params not defined in aliasing
+[05-08-2025 05:21:07 http] url_lib->set_aliasing: End with alias - "Gallery" 
+[05-08-2025 05:21:07 http] url_lib->init: Params not detected 
+[05-08-2025 05:21:07 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:21:07 http] app::instance: Loaded "language" object
+[05-08-2025 16:21:07 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:21:07 http] app::instance: End
+[05-08-2025 16:21:07 http] app->run: Start
+[05-08-2025 16:21:07 http] app->run: Loaded "hooks" object
+[05-08-2025 16:21:07 http] app->run: Running application hooks (before)
+[05-08-2025 16:21:07 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:21:07 http] addons_lib->load: "info" from app path  with params - ""
+[05-08-2025 16:21:07 http] app->run: Call addon's action - "info->action_gallery"
+[05-08-2025 16:21:07 http] info_addon->load_view: "info/gallery" from application path with params - ""
+[05-08-2025 16:21:08 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:21:08 http] sys_addon->load_view: "headers/gallery" from application path with params - ""
+[05-08-2025 16:21:08 http] view->run: End for addon/module - "sys". File - "gallery.view.php".
+[05-08-2025 16:21:08 http] view->run: End for addon/module - "info". File - "gallery.view.php".
+[05-08-2025 16:21:08 http] info_addon->load_template: Start "info/gallery"
+[05-08-2025 16:21:08 http] info_addon->load_template: End with size: - 29142 bytes.
+[05-08-2025 16:21:08 http] template_lib->interpret: Start
+[05-08-2025 16:21:08 http] template_lib->interpret: Appending (main) addon result of __THIS__ info->gallery() .
+[05-08-2025 16:21:08 http] template_lib->interpret: End with running - 0 widgets.
+[05-08-2025 16:21:08 http] app->output: Running hooks before output
+[05-08-2025 16:21:08 http] app->output: Output compressed content
+[05-08-2025 16:21:08 http] app->output: Running hooks after output
+[05-08-2025 16:21:08 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:21:08 http] app->run: Running application hooks (after)
+[05-08-2025 16:21:08 http] app->run: End
+[05-08-2025 16:21:08 http] Loader: Runtime duration: 1.546 seconds
+[05-08-2025 16:21:08 http] :===================== END =====================: 
+[05-08-2025 05:21:14 http] :==================== START ====================: 
+[05-08-2025 05:21:14 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:21:14 http] Loader: Loading app instance
+[05-08-2025 05:21:14 http] app::instance: Start
+[05-08-2025 05:21:14 http] app::instance: Loaded "config" object
+[05-08-2025 05:21:14 http] app::instance: Loaded "log" object
+[05-08-2025 05:21:14 http] app::instance: Running in HTTP mode
+[05-08-2025 05:21:14 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:21:14 http] app::instance: Cleaning URL
+[05-08-2025 05:21:14 http] url_lib->init: Start with query string - "tokernel_params=en/Offers/"
+[05-08-2025 05:21:14 http] url_lib->init: Detected language prefix - "en" 
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Detected aliasing word "Offers"
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Set id_addon - "tours" from aliasing
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Set language_prefix - "en" from aliasing
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Set action - "offers" from aliasing
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Template not defined in aliasing
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: Set params - "id/offers" from aliasing
+[05-08-2025 05:21:14 http] url_lib->set_aliasing: End with alias - "Offers" 
+[05-08-2025 05:21:14 http] url_lib->init: Params not detected 
+[05-08-2025 05:21:14 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:21:14 http] app::instance: Loaded "language" object
+[05-08-2025 16:21:14 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:21:14 http] app::instance: End
+[05-08-2025 16:21:14 http] app->run: Start
+[05-08-2025 16:21:14 http] app->run: Loaded "hooks" object
+[05-08-2025 16:21:14 http] app->run: Running application hooks (before)
+[05-08-2025 16:21:14 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:21:14 http] addons_lib->load: "tours" from app path  with params - ""
+[05-08-2025 16:21:14 http] app->run: Call addon's action - "tours->action_offers"
+[05-08-2025 16:21:14 http] tours_addon->load_view: "home/offers" from application path with params - ""
+[05-08-2025 16:21:15 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:21:15 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[05-08-2025 16:21:15 http] sys_addon->load_view: "social_widgets/offers" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "offers.view.php".
+[05-08-2025 16:21:15 http] sys_addon->load_view: "offers_1" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "offers_1.view.php".
+[05-08-2025 16:21:15 http] sys_addon->load_view: "offers_1" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "offers_1.view.php".
+[05-08-2025 16:21:15 http] sys_addon->load_view: "contacts" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[05-08-2025 16:21:15 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[05-08-2025 16:21:15 http] view->run: End for addon/module - "tours". File - "offers.view.php".
+[05-08-2025 16:21:15 http] tours_addon->load_template: Start "home/home"
+[05-08-2025 16:21:15 http] tours_addon->load_template: End with size: - 53101 bytes.
+[05-08-2025 16:21:15 http] template_lib->interpret: Start
+[05-08-2025 16:21:15 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->offers(offers) .
+[05-08-2025 16:21:15 http] template_lib->interpret: End with running - 0 widgets.
+[05-08-2025 16:21:15 http] app->output: Running hooks before output
+[05-08-2025 16:21:15 http] app->output: Output compressed content
+[05-08-2025 16:21:15 http] app->output: Running hooks after output
+[05-08-2025 16:21:15 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:21:15 http] app->run: Running application hooks (after)
+[05-08-2025 16:21:15 http] app->run: End
+[05-08-2025 16:21:15 http] Loader: Runtime duration: 1.629 seconds
+[05-08-2025 16:21:15 http] :===================== END =====================: 
+[05-08-2025 05:32:25 http] :==================== START ====================: 
+[05-08-2025 05:32:25 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:32:25 http] Loader: Loading app instance
+[05-08-2025 05:32:25 http] app::instance: Start
+[05-08-2025 05:32:25 http] app::instance: Loaded "config" object
+[05-08-2025 05:32:25 http] app::instance: Loaded "log" object
+[05-08-2025 05:32:25 http] app::instance: Running in HTTP mode
+[05-08-2025 05:32:25 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:32:25 http] app::instance: Cleaning URL
+[05-08-2025 05:32:25 http] url_lib->init: Start with query string - ""
+[05-08-2025 05:32:25 http] url_lib->init: Set default language prefix - "en" by default
+[05-08-2025 05:32:25 http] url_lib->init: Set id_addon - "tours" by default 
+[05-08-2025 05:32:25 http] url_lib->init: Set action - "home" by default 
+[05-08-2025 05:32:25 http] url_lib->init: Set template - "tours.home" 
+[05-08-2025 05:32:25 http] url_lib->init: Params not detected 
+[05-08-2025 05:32:25 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:32:25 http] app::instance: Loaded "language" object
+[05-08-2025 16:32:25 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:32:25 http] app::instance: End
+[05-08-2025 16:32:25 http] app->run: Start
+[05-08-2025 16:32:25 http] app->run: Loaded "hooks" object
+[05-08-2025 16:32:25 http] app->run: Running application hooks (before)
+[05-08-2025 16:32:25 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:32:26 http] addons_lib->load: "tours" from app path  with params - ""
+[05-08-2025 16:32:26 http] app->run: Call addon's action - "tours->action_home"
+[05-08-2025 16:32:26 http] tours_addon->load_view: "home/home" from application path with params - ""
+[05-08-2025 16:32:26 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:32:26 http] sys_addon->load_view: "headers/home_new" from application path with params - ""
+[05-08-2025 16:32:26 http] view->run: End for addon/module - "sys". File - "home_new.view.php".
+[05-08-2025 16:32:26 http] sys_addon->load_view: "contacts" from application path with params - ""
+[05-08-2025 16:32:26 http] view->run: End for addon/module - "sys". File - "contacts.view.php".
+[05-08-2025 16:32:26 http] sys_addon->load_view: "footer/main" from application path with params - ""
+[05-08-2025 16:32:26 http] view->run: End for addon/module - "sys". File - "main.view.php".
+[05-08-2025 16:32:26 http] view->run: End for addon/module - "tours". File - "home.view.php".
+[05-08-2025 16:32:26 http] tours_addon->load_template: Start "home/home"
+[05-08-2025 16:32:26 http] tours_addon->load_template: End with size: - 54041 bytes.
+[05-08-2025 16:32:26 http] template_lib->interpret: Start
+[05-08-2025 16:32:26 http] template_lib->interpret: Appending (main) addon result of __THIS__ tours->home() .
+[05-08-2025 16:32:26 http] template_lib->interpret: End with running - 0 widgets.
+[05-08-2025 16:32:26 http] app->output: Running hooks before output
+[05-08-2025 16:32:26 http] app->output: Output compressed content
+[05-08-2025 16:32:26 http] app->output: Running hooks after output
+[05-08-2025 16:32:26 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:32:26 http] app->run: Running application hooks (after)
+[05-08-2025 16:32:26 http] app->run: End
+[05-08-2025 16:32:26 http] Loader: Runtime duration: 0.377 seconds
+[05-08-2025 16:32:26 http] :===================== END =====================: 
+[05-08-2025 05:32:45 http] :==================== START ====================: 
+[05-08-2025 05:32:45 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:32:45 http] Loader: Loading app instance
+[05-08-2025 05:32:45 http] app::instance: Start
+[05-08-2025 05:32:45 http] app::instance: Loaded "config" object
+[05-08-2025 05:32:45 http] app::instance: Loaded "log" object
+[05-08-2025 05:32:45 http] app::instance: Running in HTTP mode
+[05-08-2025 05:32:45 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:32:45 http] app::instance: Cleaning URL
+[05-08-2025 05:32:45 http] url_lib->init: Start with query string - "tokernel_params=en/Transfers-in-Georgia/"
+[05-08-2025 05:32:45 http] url_lib->init: Detected language prefix - "en" 
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Detected aliasing word "Transfers-in-Georgia"
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Set id_addon - "info" from aliasing
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Set language_prefix - "en" from aliasing
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Set action - "answers" from aliasing
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Template not defined in aliasing
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: Set params - "id/110" from aliasing
+[05-08-2025 05:32:45 http] url_lib->set_aliasing: End with alias - "Transfers-in-Georgia" 
+[05-08-2025 05:32:45 http] url_lib->init: Params not detected 
+[05-08-2025 05:32:45 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:32:45 http] app::instance: Loaded "language" object
+[05-08-2025 16:32:45 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:32:45 http] app::instance: End
+[05-08-2025 16:32:45 http] app->run: Start
+[05-08-2025 16:32:45 http] app->run: Loaded "hooks" object
+[05-08-2025 16:32:45 http] app->run: Running application hooks (before)
+[05-08-2025 16:32:45 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:32:45 http] addons_lib->load: "info" from app path  with params - ""
+[05-08-2025 16:32:45 http] app->run: Call addon's action - "info->action_answers"
+[05-08-2025 16:32:45 http] info_addon->load_view: "info/answers" from application path with params - ""
+[05-08-2025 16:32:45 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:32:45 http] sys_addon->load_view: "headers/answers" from application path with params - ""
+[05-08-2025 16:32:45 http] view->run: End for addon/module - "sys". File - "answers.view.php".
+[05-08-2025 16:32:45 http] info_addon->load_view: "info/price_client" from application path with params - ""
+[05-08-2025 16:32:45 http] view->run: End for addon/module - "info". File - "price_client.view.php".
+[05-08-2025 16:32:45 http] view->run: End for addon/module - "info". File - "answers.view.php".
+[05-08-2025 16:32:45 http] info_addon->load_template: Start "info/answers"
+[05-08-2025 16:32:45 http] info_addon->load_template: End with size: - 28827 bytes.
+[05-08-2025 16:32:45 http] template_lib->interpret: Start
+[05-08-2025 16:32:45 http] template_lib->interpret: Appending (main) addon result of __THIS__ info->answers(110) .
+[05-08-2025 16:32:45 http] template_lib->interpret: End with running - 0 widgets.
+[05-08-2025 16:32:45 http] app->output: Running hooks before output
+[05-08-2025 16:32:45 http] app->output: Output compressed content
+[05-08-2025 16:32:45 http] app->output: Running hooks after output
+[05-08-2025 16:32:45 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:32:45 http] app->run: Running application hooks (after)
+[05-08-2025 16:32:45 http] app->run: End
+[05-08-2025 16:32:45 http] Loader: Runtime duration: 0.671 seconds
+[05-08-2025 16:32:45 http] :===================== END =====================: 
+[05-08-2025 05:33:00 http] :==================== START ====================: 
+[05-08-2025 05:33:00 http] Loader: Configured Error Exception/Handler mode
+[05-08-2025 05:33:00 http] Loader: Loading app instance
+[05-08-2025 05:33:00 http] app::instance: Start
+[05-08-2025 05:33:00 http] app::instance: Loaded "config" object
+[05-08-2025 05:33:00 http] app::instance: Loaded "log" object
+[05-08-2025 05:33:00 http] app::instance: Running in HTTP mode
+[05-08-2025 05:33:00 http] app::instance: Cleaning $GLOBALS
+[05-08-2025 05:33:00 http] app::instance: Cleaning URL
+[05-08-2025 05:33:00 http] url_lib->init: Start with query string - "tokernel_params=en/sys/check_out/"
+[05-08-2025 05:33:00 http] url_lib->init: Detected language prefix - "en" 
+[05-08-2025 05:33:00 http] url_lib->set_aliasing: Aliasing by word "sys" not detected
+[05-08-2025 05:33:00 http] url_lib->init: Detected id_addon - "sys" 
+[05-08-2025 05:33:00 http] url_lib->init: Detected action - "check_out" 
+[05-08-2025 05:33:00 http] url_lib->init: Set template - "sys.check_out" 
+[05-08-2025 05:33:00 http] url_lib->init: Params not detected 
+[05-08-2025 05:33:00 http] url_lib->init: End with base url - "http://localhost/tbilisifreetours/" 
+[05-08-2025 16:33:00 http] app::instance: Loaded "language" object
+[05-08-2025 16:33:00 http] app::instance: Configured Error Exception/Handler data
+[05-08-2025 16:33:00 http] app::instance: End
+[05-08-2025 16:33:00 http] app->run: Start
+[05-08-2025 16:33:00 http] app->run: Loaded "hooks" object
+[05-08-2025 16:33:00 http] app->run: Running application hooks (before)
+[05-08-2025 16:33:00 http] app->run: Running HTTP hooks (before)
+[05-08-2025 16:33:00 http] addons_lib->load: "sys" from app path  with params - ""
+[05-08-2025 16:33:00 http] app->run: Call addon's action - "sys->action_ax_check_out"
+[05-08-2025 16:33:00 http] sys_addon->load_template: There are no template file "sys.check_out" to load.
+[05-08-2025 16:33:00 http] app->run: Template file "sys.check_out" not detected
+[05-08-2025 16:33:00 http] app->output: Running hooks before output
+[05-08-2025 16:33:00 http] app->output: Output compressed content
+[05-08-2025 16:33:00 http] app->output: Running hooks after output
+[05-08-2025 16:33:00 http] app->run: Running HTTP hooks (after)
+[05-08-2025 16:33:00 http] app->run: Running application hooks (after)
+[05-08-2025 16:33:00 http] app->run: End
+[05-08-2025 16:33:00 http] Loader: Runtime duration: 0.302 seconds
+[05-08-2025 16:33:00 http] :===================== END =====================: 

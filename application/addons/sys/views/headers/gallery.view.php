@@ -1,0 +1,158 @@
+<?
+
+
+if($this->app->language() == 'ru') {
+	$size = '440px';
+} else {
+	$size = '340px';
+}
+
+?>
+
+
+<style>
+.dropbtn {
+    background-color: #ec8238!important;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ec8238;
+    min-width: <?=$size;?>;
+     box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+	text-align: left;
+}
+
+.dropdown-content span {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content span:hover {background-color: #ec8238}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #ec8238;
+}
+
+.dropdown-content {
+}
+</style>
+
+
+<?
+// overlay-contentN Style
+	if ($this->app->language() == 'ru'){
+		$style = 'width:100%; margin-left: -2%; ';
+	} else {
+		$style = 'margin-right: 3%;';
+	}
+?>
+
+	
+				
+	<div style="float: left; position: fixed; z-index: 2; margin-left: 1%;">
+		<span  id="logo" title="<?=$this->app->language('home');?>">
+			<img   alt="<?=$this->app->language('tbilisi_free_tours');?>" src="<?=$this->app->theme_url()?>images/small/logo.png" style="width:100px" >
+		</span>
+	</div>
+		
+	
+	<div style="width:100%; float: right; position: fixed;  z-index: 1;">
+<div  id="myNav" class="overlayN AutoScroll" style=" 
+	// opacity: 0.8; filter: alpha(opacity=80);
+    padding-top: 2.5%;
+    padding-bottom: 2.5%;
+    background-color: rgb(236, 130, 56) !important;
+    display: block;">
+
+  <div class="overlay-contentN" style="z-index:3;<?=$style;?>">
+
+  
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('book1');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('book_a_free_tour');?></a>      
+			
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('about_url');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('about');?></a>      
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('venue_url');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('venue');?></a>      
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('contacts_url');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('contacts');?></a>      
+			
+			
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('useful_tips_url');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('useful_tips');?></a>      
+			<a data-role="none" class="menu_anchor" target="_blank" href="<?=$this->lib->url->url().$this->app->language('our_friends_url');?>"	style="font-size: 120%; text-shadow: none; color: white!important" ><?=$this->app->language('our_friends');?></a>      
+
+   
+  
+  
+  
+
+  
+  
+  
+<?			
+if ($this->app->language() == "en") {
+?>			
+			
+				<span style="padding: 0px;" class="lang-new" >	
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="tr" class="language" title="<?=$this->app->language('turkish');?>" src="<?=$this->app->theme_url()?>images/small/flag_tr.png" style="" >
+				</span>	
+
+				<span style="padding: 0px;" class="lang-new" >	
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="ru" class="language" title="<?=$this->app->language('russian');?>" src="<?=$this->app->theme_url()?>images/small/flag_ru.png" style="" >
+				</span>	
+					
+<?	
+}
+
+if ($this->app->language() == "ru") {
+?>
+				<span style="padding: 0px;" class="lang-new" >
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="tr" class="language" title="<?=$this->app->language('turkish');?>" src="<?=$this->app->theme_url()?>images/small/flag_tr.png" style="" >
+				</span>
+				<span style="padding: 0px;" class="lang-new" >
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="en" class="language" title="<?=$this->app->language('english');?>" src="<?=$this->app->theme_url()?>images/small/flag_en.png" style="" >
+				</span>
+<?	
+}if ($this->app->language() == "tr") {
+?>
+				<span style="padding: 0px;" class="lang-new" >
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="en" class="language" title="<?=$this->app->language('english');?>" src="<?=$this->app->theme_url()?>images/small/flag_en.png" style="" >
+				</span>
+				<span style="padding: 0px;" class="lang-new" >
+					<img data-textonly="true" data-textvisible="true" data-msgtext="Loading..." value="ru" class="language" title="<?=$this->app->language('russian');?>" src="<?=$this->app->theme_url()?>images/small/flag_ru.png" style="" >
+				</span>
+<?	
+} 
+?>			
+			</div>
+  
+</div>
+			</div>
+			
+
+
+				
+			<div id="myLang" class="overlayPL" style="margin-left: 93%; ">
+				
+
+
+				<span style="margin-top: 0%;">
+					<img id="menuS" title="<?=$this->app->language('menu');?>"  src="<?=$this->app->theme_url()?>images/small/manu.png" style="width: 80%; padding-bottom: 30%; display: none;" >
+				</span>
+
+			</div>
