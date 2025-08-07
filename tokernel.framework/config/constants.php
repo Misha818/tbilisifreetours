@@ -62,7 +62,7 @@ define('TK_PNEXT', '&#8594;');
 define('TK_COPY', '&copy;');
 
 /* Copyright symbol */
-define('TK_GMAP_KEY', 'AIzaSyCmCkfT0_WsrKx6Xd0NtQIHXnxM1p4OYpk');
+define('TK_GMAP_KEY', 'Your_Secret_Key');
 
 /* End of file */
 ?>
